@@ -1,0 +1,29 @@
+/* Preguntar a la literatura abierta */
+#form-abi { margin-bottom: 1rem; }
+.abi-antes > * + * { margin-top: .8rem; }
+.abi-campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: .8rem; }
+.abi-antes .campo input { width: 100%; }
+.abi-bases { border: 0; padding: 0; margin-inline: 0; display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+.abi-bases legend { font-size: .86rem; font-weight: 600; color: var(--tenue); padding: 0; margin-bottom: .3rem; }
+.abi-salen code { display: block; margin-top: .25rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.abi-salen .lista > li { padding: .45rem 0; }
+.abi-estados { list-style: none; padding: 0; margin: .5rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem .9rem; }
+.abi-balance { margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--borde); }
+.abi-balance h4 { margin: 0 0 .5rem; }
+.abi-grupo { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-bottom: .5rem; }
+.abi-numero { border: 1px solid var(--campo); border-left-width: 4px; background: var(--panel); border-radius: 10px; padding: .4rem .75rem; }
+.abi-numero b { font-size: 1.15rem; }
+.abi-numero.apoya { border-left-color: var(--ok); } .abi-numero.no_apoya { border-left-color: var(--error); } .abi-numero.mixto { border-left-color: var(--aviso); }
+.abi-numero.activo { background: var(--acento-suave); color: var(--acento); }
+.abi-numero:disabled { opacity: .6; }
+.abi-titulo { margin-top: 1.2rem; }
+.abi-lista > li { scroll-margin-top: 5rem; }
+.abi-lista > li > * + * { margin-top: .35rem; margin-bottom: 0; }
+.abi-lista > li:focus-visible { outline: 2px solid var(--acento); outline-offset: 4px; border-radius: 6px; }
+.abi-lista .fila > strong { overflow-wrap: anywhere; }
+.abi-frase { margin: 0; padding-left: .8rem; border-left: 3px solid var(--borde); }
+.abi-tachado { text-decoration: line-through; }
+.abi-metodo { margin-top: .8rem; }
+#form-abi textarea { field-sizing: content; max-height: 12rem; }
+a.cita { display: inline-block; text-align: center; text-decoration: none; line-height: 24px; }
+.abi-frase + p .ico, #abi-t1 .ico, #abi-t2 .ico, .abi-balance p .ico { vertical-align: -.2em; }

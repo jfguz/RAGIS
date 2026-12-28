@@ -1,0 +1,5 @@
+{
+  "nombre": { "message": "Guardar en RAGIS" },
+  "descripcion": { "message": "Guarda el artículo que estás viendo en tu RAGIS, que está en este equipo. Solo lee la página cuando pulsas el icono." },
+  "boton": { "message": "Guardar en RAGIS" }
+}

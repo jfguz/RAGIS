@@ -1,0 +1,8 @@
+{"data": [{"id": "10.5555/ragis.dc.1", "type": "dois", "attributes": {"doi": "10.5555/RAGIS.DC.1",
+  "titles": [{"lang": "es", "title": "Tesis inventada sobre la hemodiálisis"}], "creators": [{"name": "Rebeca Muestra", "nameType": "Personal"}],
+  "publisher": "Universidad Imaginaria", "container": {}, "publicationYear": 2011, "language": "es",
+  "types": {"resourceTypeGeneral": "Dissertation"},
+  "descriptions": [{"descriptionType": "Other", "description": "Nota inventada."}, {"descriptionType": "Abstract", "description": "Resumen inventado de DataCite."}],
+  "url": "https://ejemplo.invalid/dc/uno", "citationCount": 0}},
+ {"id": "x", "type": "dois", "attributes": {"doi": "10.5555/x", "titles": []}}],
+ "meta": {"total": 519, "totalPages": 52, "page": 1}}

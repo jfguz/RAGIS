@@ -1,0 +1,825 @@
+{
+ "descripcion": "Preguntas que piden dos o tres cosas a la vez, para medir si Preguntar las divide, busca cada parte y dice cuál falta. Las de ajuste las escribió la IA que desarrolla RAGIS antes de programar el ciclo; las reservadas las unió un guion, sin leerlas.",
+ "como_se_puntua": "una parte está contestada si la respuesta contiene una variante de cada grupo de hechos (sin acentos; coma decimal igual que punto; sin separador de miles); una parte con «falta» está bien si la respuesta dice que no está",
+ "preguntas": [
+  {
+   "id": "c01",
+   "particion": "ajuste",
+   "tipo": "dos artículos",
+   "pregunta": "¿Cuántos adultos incluyó el estudio de soledad, propósito y mortalidad, y cuántas personas se analizaron en el estudio de 28 años sobre propósito y salud cognitiva?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "8351"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "4632"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "particion": "ajuste",
+   "tipo": "comparar",
+   "pregunta": "Compara cómo se asoció el propósito en la vida con la carga alostática y qué pasó con su asociación con la mortalidad al medir mejor la salud basal.",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "invers",
+       "negativ",
+       "menos",
+       "menor"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "atenu",
+       "reduc",
+       "debilit",
+       "disminu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "particion": "ajuste",
+   "tipo": "dos artículos",
+   "pregunta": "¿Qué alfa de Cronbach tuvo la versión turca de 13 ítems de la escala de autorrealización y qué RMSEA tuvo el análisis factorial confirmatorio de cuatro factores del estudio de perfeccionismo y compromiso académico?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "0.82",
+       " .82"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "0.074",
+       " .074"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "particion": "ajuste",
+   "tipo": "dos artículos",
+   "pregunta": "¿Cuántos participantes tuvo la versión española de la escala de autocompetencia para el trabajo en final de vida, y qué escala se usó para medir las actitudes ante el cuidado de personas moribundas?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "106"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "fatcod",
+       "frommelt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "particion": "ajuste",
+   "tipo": "dos artículos",
+   "pregunta": "¿Cuántos ítems tiene el PIL y qué ítems del MLQ forman la subescala de presencia de sentido?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "20"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "1"
+      ],
+      [
+       "4"
+      ],
+      [
+       "5"
+      ],
+      [
+       "6"
+      ],
+      [
+       "9"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "particion": "ajuste",
+   "tipo": "dos artículos",
+   "pregunta": "¿Qué prevalencia de ideación suicida en el último año se estimó en adultos jóvenes y cómo predijo la exclusión social el sentido de la vida?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "10.6"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "negativ",
+       "invers"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "particion": "ajuste",
+   "tipo": "tres datos",
+   "pregunta": "¿Cuántos participantes tenían las dos cohortes de MIDUS del estudio sobre propósito y desconexión digital, y qué entropía tuvo la solución de tres perfiles del estudio de adicción a vídeos cortos?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "2864"
+      ],
+      [
+       "2522"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "0.977",
+       " .977"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "particion": "ajuste",
+   "tipo": "tres artículos",
+   "pregunta": "Para un cuadro de muestras: ¿cuántas personas tuvo el estudio de CrossFit, cuántas tenían datos de genotipado de APOE en el de deterioro cognitivo y cuántos adultos jóvenes participaron en el ensayo ucraniano sobre traumas?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "107"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "11017"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "146"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "particion": "ajuste",
+   "tipo": "dos artículos",
+   "pregunta": "¿Qué porcentaje de pacientes con cáncer desea ayuda de naturaleza espiritual y qué porcentaje de estudiantes de educación superior mostró vacío existencial?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "40"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "21"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "particion": "ajuste",
+   "tipo": "falta una parte",
+   "pregunta": "¿Cuántas veces más probabilidad de morir tenían quienes tenían el propósito más bajo, y qué dosis de sertralina se recomienda en adultos mayores con depresión?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "3.15"
+      ]
+     ]
+    },
+    {
+     "falta": true
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "particion": "ajuste",
+   "tipo": "falta una parte",
+   "pregunta": "¿Qué valor de F tuvo la interacción clase por tiempo sobre los síntomas depresivos (IDS), y qué efecto tuvo la logoterapia en la presión arterial de pacientes hipertensos?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "11.02"
+      ]
+     ]
+    },
+    {
+     "falta": true
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "particion": "ajuste",
+   "tipo": "falta una parte",
+   "pregunta": "¿De qué proyecto longitudinal salen los datos sobre sentido de vida y burnout en trabajadores de primera línea, y cuántos participantes japoneses tuvo la cuarta ola del Global Flourishing Study?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "cv19"
+      ]
+     ]
+    },
+    {
+     "falta": true
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "particion": "ajuste",
+   "tipo": "falta todo",
+   "pregunta": "¿Qué gen se asoció con el sentido de la vida en el estudio de gemelos daneses y qué dosis de psilocibina se usó para aumentarlo en pacientes oncológicos?",
+   "partes": [
+    {
+     "falta": true
+    },
+    {
+     "falta": true
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "particion": "ajuste",
+   "tipo": "encadenada",
+   "pregunta": "¿Qué instrumento se usó para medir el sentido de la vida en mujeres uruguayas y cuántos ítems tiene ese instrumento?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "pil",
+       "purpose in life"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "20"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "particion": "ajuste",
+   "tipo": "encadenada",
+   "pregunta": "En el estudio que relaciona la soledad con la mortalidad a través del propósito, ¿qué parte de esa relación explica el propósito y qué edad media tenían sus participantes?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "88"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "67.9"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "particion": "ajuste",
+   "tipo": "dos artículos",
+   "pregunta": "¿Con qué grupo racial se asoció un mayor propósito en el estudio con aprendizaje automático, y predijeron los cambios en la esperanza la mejora del crecimiento postraumático en la intervención narrativa?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "negr",
+       "afro",
+       "black"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "0.062",
+       "0.166",
+       "no signific",
+       "no predij",
+       "no se asoci",
+       "no predec",
+       "no fueron predictor",
+       "no hubo correlacion"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r01",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Qué hazard ratio tuvo la puntuación funcional para la longevidad en los años 1 a 4 del Modelo 2? Y además: ¿Qué relación documentaron Sias et al. entre el deterioro de la salud y el propósito en el mismo período de cuatro años?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "1.23"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "declin",
+       "deterior",
+       "disminu",
+       "descens",
+       "caida"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q10",
+    "q30"
+   ]
+  },
+  {
+   "id": "r02",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Cómo cambió la angustia por la dignidad tras la intervención narrativa de historia de vida? Y además: En el Global Flourishing Study, ¿cómo cambió la media del índice SFI entre las olas 1 y 2?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "75.02"
+      ],
+      [
+       "disminu",
+       "descend",
+       "reduj",
+       "baj"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "7.14"
+      ],
+      [
+       "7.04"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q28",
+    "q24"
+   ]
+  },
+  {
+   "id": "r03",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Qué pone a prueba el estudio de Sutin et al. sobre el propósito en la vida en la adolescencia tardía? Y además: En la entrevista sobre amar el bien, la verdad y la belleza, ¿a partir de qué filósofo se dice que las humanidades empiezan a ser descalificadas en la modernidad?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "depresi"
+      ],
+      [
+       "10",
+       "diez"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "Descartes"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q40",
+    "q68"
+   ]
+  },
+  {
+   "id": "r04",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Qué algoritmo de aprendizaje automático se usó para identificar los correlatos del propósito en la vida en la cohorte diversa? Y además: ¿Qué porcentaje de la varianza explica el factor «Afrontamiento de las incertidumbres» de la escala de autocompetencia?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "elastic"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "23.38"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q32",
+    "q08"
+   ]
+  },
+  {
+   "id": "r05",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿A cuántas personas mayores deprimidas se entrevistó en el estudio de ideación suicida a seis años? Y además: ¿Qué rango de edad abarca el suplemento de transición a la adultez (TAS) usado en el estudio sobre propósito y depresión?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "378"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "18"
+      ],
+      [
+       "28"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q18",
+    "q60"
+   ]
+  },
+  {
+   "id": "r06",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Cuántos participantes tuvo el estudio sobre sentido de vida y regulación emocional en adultos que hacen ejercicio? Y además: ¿Qué tamaños de muestra se usaron para el análisis factorial exploratorio y el confirmatorio de la CSAS turca?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "107"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "273"
+      ],
+      [
+       "130"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q62",
+    "q26"
+   ]
+  },
+  {
+   "id": "r07",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Cuántos sujetos tuvo la muestra clínica del estudio de fiabilidad y validez del PIL? Y además: ¿Qué escala se desarrolló en el estudio realizado en Yemen y para qué población?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "400"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "vacio existencial",
+       "existential vacuum"
+      ],
+      [
+       "cieg",
+       "blind"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q58",
+    "q54"
+   ]
+  },
+  {
+   "id": "r08",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "Al estudiar el burnout, ¿qué dos formas de sentido en la vida se distinguen? Y además: ¿Qué papel cumple el sentido de la vida entre los síntomas depresivos y la ideación suicida en estudiantes universitarios?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "presencia",
+       "presence"
+      ],
+      [
+       "busqueda",
+       "search",
+       "buscar"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "media",
+       "amortigu",
+       "protec"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q38",
+    "q20"
+   ]
+  },
+  {
+   "id": "r09",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "En el estudio del PIL-Test con mujeres uruguayas, ¿cómo varía el puntaje de sentido de vida según la crisis normativa? Y además: En el estudio prospectivo de 28 años, ¿cuántos participantes tenían una puntuación TICSm en rango de demencia en la ronda 7?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "aument",
+       "increment",
+       "mayor"
+      ],
+      [
+       "edad"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "411"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q06",
+    "q14"
+   ]
+  },
+  {
+   "id": "r10",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "En la revisión sobre espiritualidad en personas con enfermedad, ¿qué país presentó el mayor número de estudios? Y además: ¿Qué correlación hubo entre la adicción a vídeos cortos y la depresión en el estudio de perfiles de apoyo social?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "Estados Unidos",
+       "EE. UU",
+       "EEUU",
+       "United States"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "0.344"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q50",
+    "q66"
+   ]
+  },
+  {
+   "id": "r11",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Qué proporción de la asociación entre soledad y riesgo de mortalidad explica el propósito en la vida? Y además: ¿Qué hazard ratio de deterioro cognitivo se asoció con un mayor propósito en la vida en la cohorte poblacional de Estados Unidos?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "88"
+      ]
+     ]
+    },
+    {
+     "hechos": [
+      [
+       "0.87"
+      ]
+     ]
+    }
+   ],
+   "de": [
+    "q02",
+    "q12"
+   ]
+  },
+  {
+   "id": "r12",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Qué tres dimensiones del significado distinguen Martela y Steger (2016)? Y además: ¿Cuál fue el coste por paciente de la intervención narrativa de historia de vida?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "coherencia"
+      ],
+      [
+       "proposito"
+      ],
+      [
+       "significatividad",
+       "importa"
+      ]
+     ]
+    },
+    {
+     "falta": true
+    }
+   ],
+   "de": [
+    "q34",
+    "q46"
+   ]
+  },
+  {
+   "id": "r13",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "Según el artículo sobre orientación vocacional desde la narratividad, ¿cuántos años de existencia tiene la orientación vocacional como disciplina? Y además: ¿Qué tasa de respuesta obtuvo la encuesta sobre sentido de vida aplicada a docentes universitarios en México?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "120"
+      ]
+     ]
+    },
+    {
+     "falta": true
+    }
+   ],
+   "de": [
+    "q56",
+    "q70"
+   ]
+  },
+  {
+   "id": "r14",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Qué correlación parcial hubo entre el orden perfeccionista adaptativo y el sentido de la vida en estudiantes? Y además: ¿Qué efecto tiene la logoterapia sobre la presión arterial de pacientes hipertensos?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "0.369",
+       "0.37"
+      ]
+     ]
+    },
+    {
+     "falta": true
+    }
+   ],
+   "de": [
+    "q22",
+    "q42"
+   ]
+  },
+  {
+   "id": "r15",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "En la evaluación del propósito en la vida con inteligencia artificial, ¿qué variable mostró una correlación positiva moderada con la puntuación del PIL? Y además: ¿Qué correlación se encontró entre el sentido de vida y el rendimiento en matemáticas de escolares de primaria?",
+   "partes": [
+    {
+     "hechos": [
+      [
+       "famil"
+      ]
+     ]
+    },
+    {
+     "falta": true
+    }
+   ],
+   "de": [
+    "q04",
+    "q72"
+   ]
+  },
+  {
+   "id": "r16",
+   "particion": "reservada",
+   "tipo": "unidas",
+   "pregunta": "¿Cuál es la capital de Australia? Y además: ¿Qué correlación hay entre el sentido de vida y el rendimiento en matemáticas en escolares de primaria de Chile?",
+   "partes": [
+    {
+     "falta": true
+    },
+    {
+     "falta": true
+    }
+   ],
+   "de": [
+    "q48",
+    "q44"
+   ]
+  }
+ ]
+}

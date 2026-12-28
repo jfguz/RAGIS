@@ -1,0 +1,491 @@
+RAGIS
+Copyright (C) 2026 José Fernando Guzmán Madrid
+Licencia: AGPL-3.0-or-later (LICENSE)
+Desarrollo: Claude (Anthropic). Creación, investigación y seguimiento: José Fernando Guzmán Madrid.
+
+RAGIS lleva dentro, o usa, el trabajo de otras personas. Cada parte conserva su licencia.
+
+== Dentro del programa ==
+PDFium · The PDFium Authors · BSD-3-Clause y Apache-2.0 · https://pdfium.googlesource.com/pdfium/
+  (con FreeType, ICU, OpenJPEG, libjpeg-turbo y otras: sus textos van en licencias-pdfium/)
+SQLite · D. Richard Hipp y colaboradores · dominio público · https://sqlite.org
+Estilos de cita · Citation Style Language · CC BY-SA 3.0 · https://citationstyles.org
+  (los que trae Hayagriva, y los que la persona elige del repositorio oficial, con sus autores y su licencia dentro del
+  archivo. Se guardan sin cambios; al usarlos, RAGIS completa los que no dicen cómo se escriben los autores)
+
+== Programas y modelos aparte, si la persona los instala ==
+Ollama · MIT · https://ollama.com
+BGE-M3 · BAAI · MIT · https://huggingface.co/BAAI/bge-m3
+Whisper (large-v3-turbo y small) · OpenAI · MIT y Apache-2.0 · https://huggingface.co/openai/whisper-large-v3-turbo https://huggingface.co/openai/whisper-small
+Python · PSF · https://www.python.org
+NumPy, SciPy, pandas, statsmodels · BSD-3-Clause · https://numpy.org https://scipy.org https://pandas.pydata.org https://www.statsmodels.org
+Office.js · Microsoft · de Microsoft, no va dentro de RAGIS: lo baja Word al abrir el panel de citas · https://github.com/OfficeDev/office-js
+Tesseract OCR · Apache-2.0 · https://github.com/tesseract-ocr/tesseract
+Poppler · GPL-2.0-or-later · https://poppler.freedesktop.org
+
+== Ideas de otros proyectos (sin copiar su código) ==
+claude-scholar · Copyright (c) 2026 Gaorui Zhang · MIT · https://github.com/Galaxy-Dawn/claude-scholar
+  Los recorridos para responder a los revisores, la ficha de la pregunta de investigación, no afirmar más que la fuente y
+  el lienzo de Obsidian con la literatura.
+affectUI · Copyright (c) 2026 Florian Höller (adfects) · MIT · https://github.com/flohoeller/affectui
+  Los pasos que se abren, las fases del trabajo, lo que espera una decisión, la ficha al pasar por una cita y los filtros en etiquetas.
+statcheck · Michèle B. Nuijten, Sacha Epskamp · GPL-3.0 · https://github.com/MicheleNuijten/statcheck
+  Volver a calcular los valores p que publica un artículo.
+scrutiny · Lukas Jung · MIT · https://github.com/lhdjung/scrutiny
+  Comprobar si un porcentaje es posible con esa muestra.
+Zotero · Corporation for Digital Scholarship · AGPL-3.0 · https://github.com/zotero/zotero
+  El formato de los campos de cita en Word: un documento de RAGIS vale en Zotero, y al revés.
+ODDPub · QUEST Center · AGPL-3.0 · https://github.com/quest-bih/oddpub
+rtransparent · Stylianos Serghiou · GPL-3.0 · https://github.com/serghiou/rtransparent
+  Encontrar qué declara un artículo: datos, código, registro, financiación y conflictos de interés.
+robvis · Luke McGuinness · MIT · https://github.com/mcguinlu/robvis
+  Las figuras del riesgo de sesgo y las columnas de su tabla.
+ASReview · The ASReview Authors · Apache-2.0 · https://github.com/asreview/asreview
+  Ordenar el cribado según las decisiones ya tomadas.
+REFI-QDA · https://www.qdasoftware.org · formato de intercambio de análisis cualitativo
+
+metafor · Wolfgang Viechtbauer · GPL-2.0-or-later · https://www.metafor-project.org
+  Los resultados con los que se compara el metaanálisis; sus datos de ejemplo están en tests/datos/metafor.json.
+
+== Métodos y guías que RAGIS sigue, explicados con palabras propias ==
+PRISMA 2020 · Page y otros, 2021 · CC BY 4.0 · https://www.prisma-statement.org
+PRISMA-P · Moher, Shamseer y otros, 2015 · CC BY 4.0 · PRISMA-S · Rethlefsen y otros, 2021 · CC BY 4.0
+STROBE · von Elm y otros, 2007 · https://www.strobe-statement.org
+COSMIN · Mokkink, Terwee, Prinsen y otros · https://www.cosmin.nl
+SRQR · O'Brien y otros, 2014
+COREQ · Tong, Sainsbury y Craig, 2007
+RoB 2 · Sterne y otros, 2019 · ROBINS-I · Sterne y otros, 2016 · https://www.riskofbias.info
+QUADAS-2 · Whiting y otros, 2011 · QUIPS · Hayden y otros, 2013
+GRADE · The GRADE Working Group · https://www.gradeworkinggroup.org
+Plantillas de prerregistro · Center for Open Science · https://osf.io
+
+== Datos de los artículos, en el momento de buscarlos ==
+OpenAlex, Crossref, PubMed, Europe PMC, DataCite, DOAJ, arXiv, Unpaywall y Open Library.
+Gracias a arXiv por su acceso abierto e interoperable.
+Scopus y Web of Science, solo con la clave de cada persona y según las condiciones de quien la da.
+
+== Bibliotecas de Rust (424) ==
+adler2 2.0.1 · Jonas Schievink, oyvindln · 0BSD OR MIT OR Apache-2.0 · https://github.com/oyvindln/adler2
+adobe-cmap-parser 0.4.1 · Jeff Muizelaar · MIT · https://github.com/jrmuizel/adobe-cmap-parser
+aes 0.8.4 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/block-ciphers
+ahash 0.8.16 · Tom Kaitchuck · MIT OR Apache-2.0 · https://github.com/tkaitchuck/ahash
+aho-corasick 1.1.5 · Andrew Gallant · Unlicense OR MIT · https://github.com/BurntSushi/aho-corasick
+allocator-api2 0.2.22 · Zakarum · MIT OR Apache-2.0 · https://github.com/zakarumych/allocator-api2
+arbitrary 1.5.0 · The Rust-Fuzz Project Developers, Nick Fitzgerald, Manish Goregaokar · MIT OR Apache-2.0 · https://github.com/rust-fuzz/arbitrary/
+argon2 0.5.3 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/password-hashes/tree/master/argon2
+asn1-rs 0.7.2 · Pierre Chifflier · MIT OR Apache-2.0 · https://github.com/rusticata/asn1-rs.git
+asn1-rs-derive 0.6.0 · Pierre Chifflier · MIT OR Apache-2.0 · https://github.com/rusticata/asn1-rs.git
+asn1-rs-impl 0.2.0 · Pierre Chifflier · MIT/Apache-2.0 · https://github.com/rusticata/asn1-rs.git
+atomic-waker 1.1.2 · Stjepan Glavina, Contributors to futures-rs · Apache-2.0 OR MIT · https://github.com/smol-rs/atomic-waker
+autocfg 1.5.1 · Josh Stone · Apache-2.0 OR MIT · https://github.com/cuviper/autocfg
+axum 0.8.9 · MIT · https://github.com/tokio-rs/axum
+axum-core 0.5.6 · MIT · https://github.com/tokio-rs/axum
+base64 0.13.1 · Alice Maz, Marshall Pierce · MIT/Apache-2.0 · https://github.com/marshallpierce/rust-base64
+base64 0.22.1 · Marshall Pierce · MIT OR Apache-2.0 · https://github.com/marshallpierce/rust-base64
+base64 0.23.1 · Marshall Pierce · MIT OR Apache-2.0 · https://github.com/marshallpierce/rust-base64
+base64ct 1.8.3 · RustCrypto Developers · Apache-2.0 OR MIT · https://github.com/RustCrypto/formats
+biblatex 0.12.0 · Martin Haug · MIT OR Apache-2.0 · https://github.com/typst/biblatex
+bit-set 0.8.0 · Alexis Beingessner · Apache-2.0 OR MIT · https://github.com/contain-rs/bit-set
+bit-vec 0.8.0 · Alexis Beingessner · Apache-2.0 OR MIT · https://github.com/contain-rs/bit-vec
+bit-vec 0.9.1 · Alexis Beingessner · Apache-2.0 OR MIT · https://github.com/contain-rs/bit-vec
+bitflags 2.13.2 · The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/bitflags/bitflags
+blake2 0.10.6 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/hashes
+block-buffer 0.10.4 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/utils
+block-padding 0.3.3 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/utils
+block2 0.6.2 · Mads Marquart · MIT · https://github.com/madsmtm/objc2
+bumpalo 3.20.4 · Nick Fitzgerald · MIT OR Apache-2.0 · https://github.com/fitzgen/bumpalo
+bytemuck 1.25.2 · Lokathor · Zlib OR Apache-2.0 OR MIT · https://github.com/Lokathor/bytemuck
+bytemuck_derive 1.12.1 · Lokathor · Zlib OR Apache-2.0 OR MIT · https://github.com/Lokathor/bytemuck
+byteorder 1.5.1 · Andrew Gallant · Unlicense OR MIT · https://github.com/BurntSushi/byteorder
+byteorder-lite 0.1.0 · Unlicense OR MIT · https://github.com/image-rs/byteorder-lite
+bytes 1.12.2 · Carl Lerche, Sean McArthur · MIT · https://github.com/tokio-rs/bytes
+candle-core 0.11.1 · MIT OR Apache-2.0 · https://github.com/huggingface/candle
+candle-metal-kernels 0.11.1 · MIT OR Apache-2.0 · https://github.com/huggingface/candle
+candle-nn 0.11.1 · MIT OR Apache-2.0 · https://github.com/huggingface/candle
+candle-transformers 0.11.1 · MIT OR Apache-2.0 · https://github.com/huggingface/candle
+castaway 0.2.4 · Stephen M. Coakley · MIT · https://github.com/sagebind/castaway
+cbc 0.1.2 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/block-modes
+cc 1.13.0 · MIT OR Apache-2.0 · https://github.com/rust-lang/cc-rs
+cff-parser 0.2.0 · Evgeniy Reizner, Jeff Muizelaar · MIT OR Apache-2.0 · https://github.com/jrmuizel/cff-parser
+cfg-if 1.0.5 · Alex Crichton · MIT OR Apache-2.0 · https://github.com/rust-lang/cfg-if
+cfg_aliases 0.2.2 · Zicklag · MIT · https://github.com/katharostech/cfg_aliases
+chacha20 0.10.2 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/stream-ciphers
+ciborium 0.2.2 · Nathaniel McCallum · Apache-2.0 · https://github.com/enarx/ciborium
+ciborium-io 0.2.2 · Nathaniel McCallum · Apache-2.0 · https://github.com/enarx/ciborium
+ciborium-ll 0.2.2 · Nathaniel McCallum · Apache-2.0 · https://github.com/enarx/ciborium
+cipher 0.4.4 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/traits
+citationberg 0.7.0 · Martin Haug · MIT OR Apache-2.0 · https://github.com/typst/citationberg
+compact_str 0.9.1 · Parker Timmerman · MIT · https://github.com/ParkMyCar/compact_str
+console_error_panic_hook 0.1.7 · Nick Fitzgerald · Apache-2.0/MIT · https://github.com/rustwasm/console_error_panic_hook
+console_log 1.1.0 · Matthew Nicholson · MIT/Apache-2.0 · https://github.com/iamcodemaker/console_log
+constant_time_eq 0.6.2 · Cesar Eduardo Barros · CC0-1.0 OR MIT-0 OR Apache-2.0 · https://codeberg.org/cesarb/constant_time_eq
+cookie 0.18.4 · Sergio Benitez, Alex Crichton · MIT OR Apache-2.0 · https://github.com/SergioBenitez/cookie-rs
+cookie_store 0.22.1 · Patrick Fernie · MIT OR Apache-2.0 · https://github.com/pfernie/cookie_store
+core_detect 1.0.0 · Thom Chiovoloni · MIT/Apache-2.0 · https://github.com/thomcc/core_detect
+cpufeatures 0.2.17 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/utils
+cpufeatures 0.3.2 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/utils
+crc32fast 1.5.6 · Sam Rijs, Alex Crichton · MIT OR Apache-2.0 · https://github.com/srijs/rust-crc32fast
+crossbeam-deque 0.8.8 · MIT OR Apache-2.0 · https://github.com/crossbeam-rs/crossbeam
+crossbeam-epoch 0.9.21 · MIT OR Apache-2.0 · https://github.com/crossbeam-rs/crossbeam
+crossbeam-utils 0.8.23 · MIT OR Apache-2.0 · https://github.com/crossbeam-rs/crossbeam
+crunchy 0.2.4 · Eira Fransham · MIT · https://github.com/eira-fransham/crunchy
+crypto-common 0.1.7 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/traits
+daachorse 3.0.3 · Koichi Akabe, Shunsuke Kanda · MIT OR Apache-2.0 · https://github.com/daac-tools/daachorse
+darling 0.20.11 · Ted Driggs · MIT · https://github.com/TedDriggs/darling
+darling_core 0.20.11 · Ted Driggs · MIT · https://github.com/TedDriggs/darling
+darling_macro 0.20.11 · Ted Driggs · MIT · https://github.com/TedDriggs/darling
+dary_heap 0.3.9 · Han Mertens · MIT OR Apache-2.0 · https://github.com/hanmertens/dary_heap
+data-encoding 2.11.1 · MIT · https://github.com/ia0/data-encoding
+der-parser 10.0.0 · Pierre Chifflier · MIT OR Apache-2.0 · https://github.com/rusticata/der-parser.git
+deranged 0.5.9 · Jacob Pratt · MIT OR Apache-2.0 · https://github.com/jhpratt/deranged
+derive_arbitrary 1.5.0 · The Rust-Fuzz Project Developers, Nick Fitzgerald, Manish Goregaokar · MIT OR Apache-2.0 · https://github.com/rust-fuzz/arbitrary
+derive_builder 0.20.2 · Colin Kiegel, Pascal Hertleif, Jan-Erik Rediger · MIT OR Apache-2.0 · https://github.com/colin-kiegel/rust-derive-builder
+derive_builder_core 0.20.2 · Colin Kiegel, Pascal Hertleif, Jan-Erik Rediger · MIT OR Apache-2.0 · https://github.com/colin-kiegel/rust-derive-builder
+derive_builder_macro 0.20.2 · Colin Kiegel, Pascal Hertleif, Jan-Erik Rediger · MIT OR Apache-2.0 · https://github.com/colin-kiegel/rust-derive-builder
+digest 0.10.7 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/traits
+dispatch2 0.3.1 · Mads Marquart, Mary · Zlib OR Apache-2.0 OR MIT · https://github.com/madsmtm/objc2
+displaydoc 0.2.7 · Jane Lusby · MIT OR Apache-2.0 · https://github.com/yaahc/displaydoc
+document-features 0.2.12 · Slint Developers · MIT OR Apache-2.0 · https://github.com/slint-ui/document-features
+dyn-stack 0.13.2 · sarah · MIT · https://codeberg.org/sarah-quinones/dyn-stack
+dyn-stack-macros 0.1.3 · sarah · MIT · https://github.com/kitegi/dynstack/
+ecb 0.1.2 · RustCrypto Developers, magic-akari · MIT · https://github.com/magic-akari/ecb
+either 1.19.0 · MIT OR Apache-2.0 · https://github.com/rayon-rs/either
+encoding_rs 0.8.44 · Henri Sivonen · (Apache-2.0 OR MIT) AND BSD-3-Clause · https://github.com/hsivonen/encoding_rs
+enum-as-inner 0.6.1 · Benjamin Fry · MIT/Apache-2.0 · https://github.com/bluejekyll/enum-as-inner
+equivalent 1.0.3 · Apache-2.0 OR MIT · https://github.com/indexmap-rs/equivalent
+errno 0.3.15 · Chris Wong, Dan Gohman · MIT OR Apache-2.0 · https://github.com/lambda-fairy/rust-errno
+esaxx-rs 0.1.10 · Nicolas Patry · Apache-2.0 · https://github.com/Narsil/esaxx-rs
+euclid 0.20.14 · The Servo Project Developers · MIT / Apache-2.0 · https://github.com/servo/euclid
+extended 0.1.0 · Dietrich Epp · MIT · https://github.com/depp/extended-rs
+fallible-iterator 0.3.0 · Steven Fackler · MIT/Apache-2.0 · https://github.com/sfackler/rust-fallible-iterator
+fallible-streaming-iterator 0.1.9 · Steven Fackler · MIT/Apache-2.0 · https://github.com/sfackler/fallible-streaming-iterator
+fancy-regex 0.17.0 · Raph Levien, Robin Stocker, Keith Hall · MIT · https://github.com/fancy-regex/fancy-regex
+fancy-regex 0.19.2 · Raph Levien, Robin Stocker, Keith Hall · MIT · https://github.com/fancy-regex/fancy-regex
+fastrand 2.5.0 · Stjepan Glavina · Apache-2.0 OR MIT · https://github.com/smol-rs/fastrand
+fdeflate 0.3.7 · The image-rs Developers · MIT OR Apache-2.0 · https://github.com/image-rs/fdeflate
+find-msvc-tools 0.1.17 · MIT OR Apache-2.0 · https://github.com/rust-lang/cc-rs
+flate2 1.1.11 · Alex Crichton, Josh Triplett · MIT OR Apache-2.0 · https://github.com/rust-lang/flate2-rs
+float8 0.7.0 · MIT · https://github.com/EricLBuehler/float8
+fnv 1.0.7 · Alex Crichton · Apache-2.0 / MIT · https://github.com/servo/rust-fnv
+foldhash 0.2.0 · Orson Peters · Zlib · https://github.com/orlp/foldhash
+form_urlencoded 1.2.3 · The rust-url developers · MIT OR Apache-2.0 · https://github.com/servo/rust-url
+futures-channel 0.3.34 · MIT OR Apache-2.0 · https://github.com/rust-lang/futures-rs
+futures-core 0.3.34 · MIT OR Apache-2.0 · https://github.com/rust-lang/futures-rs
+futures-io 0.3.34 · MIT OR Apache-2.0 · https://github.com/rust-lang/futures-rs
+futures-macro 0.3.34 · MIT OR Apache-2.0 · https://github.com/rust-lang/futures-rs
+futures-sink 0.3.34 · MIT OR Apache-2.0 · https://github.com/rust-lang/futures-rs
+futures-task 0.3.34 · MIT OR Apache-2.0 · https://github.com/rust-lang/futures-rs
+futures-util 0.3.34 · MIT OR Apache-2.0 · https://github.com/rust-lang/futures-rs
+gemm 0.19.0 · sarah · MIT · https://github.com/sarah-ek/gemm/
+gemm-c32 0.19.0 · sarah · MIT · https://github.com/sarah-ek/gemm/
+gemm-c64 0.19.0 · sarah · MIT · https://github.com/sarah-ek/gemm/
+gemm-common 0.19.0 · sarah · MIT · https://github.com/sarah-ek/gemm/
+gemm-f16 0.19.0 · sarah · MIT · https://github.com/sarah-ek/gemm/
+gemm-f32 0.19.0 · sarah · MIT · https://github.com/sarah-ek/gemm/
+gemm-f64 0.19.0 · sarah · MIT · https://github.com/sarah-ek/gemm/
+generic-array 0.14.7 · Bartłomiej Kamiński, Aaron Trent · MIT · https://github.com/fizyk20/generic-array.git
+getrandom 0.2.17 · The Rand Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/getrandom
+getrandom 0.3.4 · The Rand Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/getrandom
+getrandom 0.4.4 · The Rand Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/getrandom
+half 2.7.1 · Kathryn Long · MIT OR Apache-2.0 · https://github.com/VoidStarKat/half-rs
+hashbrown 0.16.1 · Amanieu d'Antras · MIT OR Apache-2.0 · https://github.com/rust-lang/hashbrown
+hashbrown 0.17.2 · MIT OR Apache-2.0 · https://github.com/rust-lang/hashbrown
+hashlink 0.12.3 · MIT OR Apache-2.0 · https://github.com/djc/hashlink
+hayagriva 0.10.1 · Martin Haug · MIT OR Apache-2.0 · https://github.com/typst/hayagriva
+heck 0.5.0 · MIT OR Apache-2.0 · https://github.com/withoutboats/heck
+hermit-abi 0.5.3 · MIT OR Apache-2.0 · https://github.com/hermit-os/hermit-rs
+http 1.6.0 · Alex Crichton, Carl Lerche, Sean McArthur · MIT OR Apache-2.0 · https://github.com/hyperium/http
+http-body 1.1.0 · Carl Lerche, Lucio Franco, Sean McArthur · MIT · https://github.com/hyperium/http-body
+http-body-util 0.1.5 · Carl Lerche, Lucio Franco, Sean McArthur · MIT · https://github.com/hyperium/http-body
+httparse 1.10.1 · Sean McArthur · MIT OR Apache-2.0 · https://github.com/seanmonstar/httparse
+httpdate 1.0.3 · Pyfisch · MIT OR Apache-2.0 · https://github.com/pyfisch/httpdate
+hyper 1.13.1 · Sean McArthur · MIT · https://github.com/hyperium/hyper
+hyper-rustls 0.27.10 · Apache-2.0 OR ISC OR MIT · https://github.com/rustls/hyper-rustls
+hyper-util 0.1.21 · Sean McArthur · MIT · https://github.com/hyperium/hyper-util
+icu_collator 2.4.1 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_collator_data 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_collections 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_locale 2.4.1 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_locale_core 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_locale_data 2.4.1 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_locale_fallback 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_locale_fallback_data 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_normalizer 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_normalizer_data 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_properties 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_properties_data 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+icu_provider 2.4.0 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+ident_case 1.0.1 · Ted Driggs · MIT/Apache-2.0 · https://github.com/TedDriggs/ident_case
+idna 1.1.0 · The rust-url developers · MIT OR Apache-2.0 · https://github.com/servo/rust-url/
+idna_adapter 1.2.2 · The rust-url developers · Apache-2.0 OR MIT · https://github.com/hsivonen/idna_adapter
+image 0.25.10 · The image-rs Developers · MIT OR Apache-2.0 · https://github.com/image-rs/image
+indexmap 2.14.2 · Apache-2.0 OR MIT · https://github.com/indexmap-rs/indexmap
+inout 0.1.4 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/utils
+ipnet 2.12.3 · Kris Price · MIT OR Apache-2.0 · https://github.com/krisprice/ipnet
+itertools 0.14.0 · bluss · MIT OR Apache-2.0 · https://github.com/rust-itertools/itertools
+itertools 0.16.0 · bluss · MIT OR Apache-2.0 · https://github.com/rust-itertools/itertools
+itoa 1.0.19 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/itoa
+js-sys 0.3.107 · The wasm-bindgen Developers · MIT OR Apache-2.0 · https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys
+lazy_static 1.5.1 · Marvin Löbel · MIT OR Apache-2.0 · https://github.com/rust-lang-nursery/lazy-static.rs
+libc 0.2.191 · MIT OR Apache-2.0 · https://github.com/rust-lang/libc
+libloading 0.9.1 · Simonas Kazlauskas · ISC · https://github.com/nagisa/rust_libloading/
+libm 0.2.16 · Alex Crichton, Amanieu d'Antras, Jorge Aparicio · MIT · https://github.com/rust-lang/compiler-builtins
+libsqlite3-sys 0.41.0 · The rusqlite developers · MIT · https://github.com/rusqlite/rusqlite
+linux-raw-sys 0.12.1 · Dan Gohman · Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT · https://github.com/sunfishcode/linux-raw-sys
+litemap 0.8.3 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+litrs 1.1.0 · Lukas Kalbertodt · MIT OR Apache-2.0 · https://github.com/LukasKalbertodt/litrs
+lock_api 0.4.14 · Amanieu d'Antras · MIT OR Apache-2.0 · https://github.com/Amanieu/parking_lot
+log 0.4.35 · The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/rust-lang/log
+lopdf 0.42.0 · Junfeng Liu, Emulator · MIT · https://github.com/J-F-Liu/lopdf.git
+lru-slab 0.1.3 · Benjamin Saunders · MIT OR Apache-2.0 OR Zlib · https://github.com/Ralith/lru-slab
+macro_rules_attribute 0.2.3 · Daniel Henry-Mantilla · Apache-2.0 OR MIT OR Zlib · https://github.com/danielhenrymantilla/macro_rules_attribute-rs
+macro_rules_attribute-proc_macro 0.2.3 · Daniel Henry-Mantilla · Apache-2.0 OR MIT OR Zlib · https://github.com/danielhenrymantilla/macro_rules_attribute-rs
+matchit 0.8.4 · Ibraheem Ahmed · MIT AND BSD-3-Clause · https://github.com/ibraheemdev/matchit
+maybe-owned 0.3.4 · Philipp korber, darkstalker, daboross · MIT OR Apache-2.0 · https://github.com/rustonaut/maybe-owned
+md-5 0.10.6 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/hashes
+memchr 2.8.4 · Andrew Gallant, bluss · Unlicense OR MIT · https://github.com/BurntSushi/memchr
+memmap2 0.9.12 · Dan Burkert, Yevhenii Reizner, The Contributors · MIT OR Apache-2.0 · https://github.com/RazrFalcon/memmap2-rs
+mime 0.3.18 · Sean McArthur · MIT OR Apache-2.0 · https://github.com/hyperium/mime
+minimal-lexical 0.2.1 · Alex Huszagh · MIT/Apache-2.0 · https://github.com/Alexhuszagh/minimal-lexical
+miniz_oxide 0.8.9 · Frommi, oyvindln, Rich Geldreich · MIT OR Zlib OR Apache-2.0 · https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
+miniz_oxide 0.9.1 · Frommi, oyvindln, Rich Geldreich · MIT OR Zlib OR Apache-2.0 · https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
+mio 1.2.5 · Carl Lerche, Thomas de Zeeuw, Tokio Contributors · MIT · https://github.com/tokio-rs/mio
+monostate 0.1.18 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/monostate
+monostate-impl 0.1.18 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/monostate
+moxcms 0.8.2 · Radzivon Bartoshyk · BSD-3-Clause OR Apache-2.0 · https://github.com/awxkee/moxcms.git
+multer 3.1.0 · Rousan Ali · MIT · https://github.com/rwf2/multer
+multiversion_no_op 1.0.0 · Henri Sivonen · Apache-2.0 OR MIT · https://github.com/hsivonen/multiversion_no_op
+nix 0.32.0 · MIT · https://github.com/nix-rust/nix
+nom 7.1.3 · MIT · https://github.com/Geal/nom
+nom 8.0.0 · MIT · https://github.com/rust-bakery/nom
+num-bigint 0.4.8 · The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/rust-num/num-bigint
+num-complex 0.4.6 · The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/rust-num/num-complex
+num-conv 0.2.2 · Jacob Pratt · MIT OR Apache-2.0 · https://github.com/jhpratt/num-conv
+num-integer 0.1.47 · The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/rust-num/num-integer
+num-traits 0.2.19 · The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/rust-num/num-traits
+num_cpus 1.17.0 · Sean McArthur · MIT OR Apache-2.0 · https://github.com/seanmonstar/num_cpus
+objc2 0.6.5 · Mads Marquart · MIT · https://github.com/madsmtm/objc2
+objc2-core-foundation 0.3.2 · Zlib OR Apache-2.0 OR MIT · https://github.com/madsmtm/objc2
+objc2-encode 4.1.0 · Mads Marquart · MIT · https://github.com/madsmtm/objc2
+objc2-foundation 0.3.2 · MIT · https://github.com/madsmtm/objc2
+objc2-metal 0.3.2 · Zlib OR Apache-2.0 OR MIT · https://github.com/madsmtm/objc2
+oid-registry 0.8.1 · Pierre Chifflier · MIT OR Apache-2.0 · https://github.com/rusticata/oid-registry.git
+once_cell 1.21.4 · Aleksey Kladov · MIT OR Apache-2.0 · https://github.com/matklad/once_cell
+parking_lot 0.12.5 · Amanieu d'Antras · MIT OR Apache-2.0 · https://github.com/Amanieu/parking_lot
+parking_lot_core 0.9.12 · Amanieu d'Antras · MIT OR Apache-2.0 · https://github.com/Amanieu/parking_lot
+password-hash 0.5.0 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/traits/tree/master/password-hash
+paste 1.0.15 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/paste
+pastey 0.2.3 · Aditya Kumar, David Tolnay · MIT OR Apache-2.0 · https://github.com/as1100k/pastey
+pdf-extract 0.12.1 · Jeff Muizelaar · MIT · https://github.com/jrmuizel/pdf-extract
+pdfium-render 0.9.7 · Alastair Carey · MIT OR Apache-2.0 · https://github.com/ajrcarey/pdfium-render
+pem 4.0.1 · Jonathan Creekmore · MIT · https://github.com/jcreekmore/pem-rs.git
+percent-encoding 2.3.2 · The rust-url developers · MIT OR Apache-2.0 · https://github.com/servo/rust-url/
+pin-project-lite 0.2.19 · Apache-2.0 OR MIT · https://github.com/taiki-e/pin-project-lite
+piston-float 1.0.1 · bvssvni · MIT · https://github.com/pistondevelopers/float.git
+pkg-config 0.3.34 · Alex Crichton · MIT OR Apache-2.0 · https://github.com/rust-lang/pkg-config-rs
+png 0.18.1 · The image-rs Developers · MIT OR Apache-2.0 · https://github.com/image-rs/image-png
+pom 1.1.0 · Junfeng Liu · MIT · https://github.com/J-F-Liu/pom.git
+postscript 0.14.1 · Ivan Ukhov · Apache-2.0/MIT · https://github.com/bodoni/postscript
+potential_utf 0.1.6 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+powerfmt 0.2.1 · Jacob Pratt · MIT OR Apache-2.0 · https://github.com/jhpratt/powerfmt
+ppv-lite86 0.2.21 · The CryptoCorrosion Contributors · MIT OR Apache-2.0 · https://github.com/cryptocorrosion/cryptocorrosion
+primal-check 0.3.4 · Huon Wilson · MIT OR Apache-2.0 · https://github.com/huonw/primal
+proc-macro-hack 0.5.20+deprecated · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/proc-macro-hack
+proc-macro2 1.0.107 · David Tolnay, Alex Crichton · MIT OR Apache-2.0 · https://github.com/dtolnay/proc-macro2
+psl-types 2.0.11 · rushmorem · MIT/Apache-2.0 · https://github.com/addr-rs/psl-types
+publicsuffix 2.3.0 · rushmorem · MIT/Apache-2.0 · https://github.com/rushmorem/publicsuffix
+pulp 0.22.3 · sarah quiñones · MIT · https://github.com/sarah-quinones/pulp/
+pulp-wasm-simd-flag 0.1.1 · sarah quiñones · MIT · https://github.com/sarah-quinones/pulp/
+pxfm 0.2.2 · Radzivon Bartoshyk · BSD-3-Clause OR Apache-2.0 · https://github.com/awxkee/pxfm
+quick-xml 0.38.4 · MIT · https://github.com/tafia/quick-xml
+quinn 0.11.12 · MIT OR Apache-2.0 · https://github.com/quinn-rs/quinn
+quinn-proto 0.11.19 · MIT OR Apache-2.0 · https://github.com/quinn-rs/quinn
+quinn-udp 0.5.16 · MIT OR Apache-2.0 · https://github.com/quinn-rs/quinn
+quote 1.0.47 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/quote
+r-efi 5.3.0 · MIT OR Apache-2.0 OR LGPL-2.1-or-later · https://github.com/r-efi/r-efi
+r-efi 7.2.0 · MIT OR Apache-2.0 OR LGPL-2.1-or-later · https://github.com/r-efi/r-efi
+rand 0.10.5 · The Rand Project Developers, The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/rand
+rand 0.9.5 · The Rand Project Developers, The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/rand
+rand_chacha 0.9.0 · The Rand Project Developers, The Rust Project Developers, The CryptoCorrosion Contributors · MIT OR Apache-2.0 · https://github.com/rust-random/rand
+rand_core 0.10.1 · The Rand Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/rand_core
+rand_core 0.6.4 · The Rand Project Developers, The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/rand
+rand_core 0.9.5 · The Rand Project Developers, The Rust Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/rand
+rand_distr 0.5.1 · The Rand Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/rand_distr
+rand_pcg 0.10.3 · The Rand Project Developers · MIT OR Apache-2.0 · https://github.com/rust-random/rngs
+rangemap 1.9.0 · Jeff Parsons · MIT/Apache-2.0 · https://github.com/jeffparsons/rangemap
+raw-cpuid 11.6.0 · Gerd Zellweger · MIT · https://github.com/gz/rust-cpuid
+rayon 1.12.0 · MIT OR Apache-2.0 · https://github.com/rayon-rs/rayon
+rayon-cond 0.4.0 · Josh Stone · Apache-2.0/MIT · https://github.com/cuviper/rayon-cond
+rayon-core 1.13.0 · MIT OR Apache-2.0 · https://github.com/rayon-rs/rayon
+rcgen 0.14.12 · MIT OR Apache-2.0 · https://github.com/rustls/rcgen
+reborrow 0.5.5 · sarah · MIT · https://github.com/sarah-ek/reborrow/
+redox_syscall 0.5.18 · Jeremy Soller · MIT · https://gitlab.redox-os.org/redox-os/syscall
+regex 1.13.2 · The Rust Project Developers, Andrew Gallant · MIT OR Apache-2.0 · https://github.com/rust-lang/regex
+regex-automata 0.4.19 · The Rust Project Developers, Andrew Gallant · MIT OR Apache-2.0 · https://github.com/rust-lang/regex
+regex-lite 0.1.9 · The Rust Project Developers, Andrew Gallant · MIT OR Apache-2.0 · https://github.com/rust-lang/regex
+regex-syntax 0.8.12 · The Rust Project Developers, Andrew Gallant · MIT OR Apache-2.0 · https://github.com/rust-lang/regex
+reqwest 0.12.28 · Sean McArthur · MIT OR Apache-2.0 · https://github.com/seanmonstar/reqwest
+ring 0.17.14 · Apache-2.0 AND ISC · https://github.com/briansmith/ring
+roman-numerals-rs 3.1.0 · Adam Turner · 0BSD OR CC0-1.0 · https://github.com/AA-Turner/roman-numerals/
+rsqlite-vfs 0.2.0 · MIT · https://github.com/Spxg/sqlite-wasm-rs
+rusqlite 0.44.0 · The rusqlite developers · MIT · https://github.com/rusqlite/rusqlite
+rustc-hash 2.1.4 · The Rust Project Developers · Apache-2.0 OR MIT · https://github.com/rust-lang/rustc-hash
+rustfft 6.4.1 · Allen Welkie, Elliott Mahler · MIT OR Apache-2.0 · https://github.com/ejmahler/RustFFT
+rusticata-macros 4.1.0 · Pierre Chifflier · MIT/Apache-2.0 · https://github.com/rusticata/rusticata-macros.git
+rustix 1.1.6 · Dan Gohman, Jakub Konka · Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT · https://github.com/bytecodealliance/rustix
+rustls 0.23.49 · Apache-2.0 OR ISC OR MIT · https://github.com/rustls/rustls
+rustls-pki-types 1.16.0 · MIT OR Apache-2.0 · https://github.com/rustls/pki-types
+rustls-webpki 0.103.17 · ISC · https://github.com/rustls/webpki
+rustversion 1.0.23 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/rustversion
+ryu 1.0.23 · David Tolnay · Apache-2.0 OR BSL-1.0 · https://github.com/dtolnay/ryu
+safetensors 0.8.0 · Apache-2.0 · https://github.com/huggingface/safetensors
+same-file 1.0.6 · Andrew Gallant · Unlicense/MIT · https://github.com/BurntSushi/same-file
+scopeguard 1.2.0 · bluss · MIT OR Apache-2.0 · https://github.com/bluss/scopeguard
+seq-macro 0.3.6 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/seq-macro
+serde 1.0.230 · Erick Tryzelaar, David Tolnay · MIT OR Apache-2.0 · https://github.com/serde-rs/serde
+serde_core 1.0.230 · Erick Tryzelaar, David Tolnay · MIT OR Apache-2.0 · https://github.com/serde-rs/serde
+serde_derive 1.0.230 · Erick Tryzelaar, David Tolnay · MIT OR Apache-2.0 · https://github.com/serde-rs/serde
+serde_json 1.0.157 · MIT OR Apache-2.0 · https://github.com/serde-rs/json
+serde_path_to_error 0.1.20 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/path-to-error
+serde_plain 1.0.2 · Armin Ronacher · MIT/Apache-2.0 · https://github.com/mitsuhiko/serde-plain
+serde_urlencoded 0.7.1 · Anthony Ramine · MIT/Apache-2.0 · https://github.com/nox/serde_urlencoded
+serde_yaml 0.9.34+deprecated · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/serde-yaml
+sha2 0.10.9 · RustCrypto Developers · MIT OR Apache-2.0 · https://github.com/RustCrypto/hashes
+shlex 2.0.1 · comex, Fenhl, Adrian Taylor · MIT OR Apache-2.0 · https://github.com/comex/rust-shlex
+signal-hook-registry 1.4.9 · Michal 'vorner' Vaner, Masaki Hara · MIT OR Apache-2.0 · https://github.com/vorner/signal-hook
+simd-adler32 0.3.10 · Marvin Countryman · MIT · https://github.com/mcountryman/simd-adler32
+simdutf8 0.1.5 · Hans Kratz · MIT OR Apache-2.0 · https://github.com/rusticstuff/simdutf8
+slab 0.4.12 · Carl Lerche · MIT · https://github.com/tokio-rs/slab
+smallvec 1.16.6 · The Servo Project Developers · MIT OR Apache-2.0 · https://github.com/smallvec/smallvec
+socket2 0.6.5 · Alex Crichton, Thomas de Zeeuw · MIT OR Apache-2.0 · https://github.com/rust-lang/socket2
+spin 0.9.9 · Mathijs van de Nes, John Ericson, Joshua Barretto · MIT · https://github.com/mvdnes/spin-rs.git
+spm_precompiled 0.1.4 · Nicolas Patry · Apache-2.0 · https://github.com/huggingface/spm_precompiled
+sqlite-wasm-rs 0.7.1 · Spxg · MIT · https://github.com/Spxg/sqlite-wasm-rs
+stable_deref_trait 1.2.1 · Robert Grosse · MIT OR Apache-2.0 · https://github.com/storyyeller/stable_deref_trait
+static_assertions 1.1.0 · Nikolai Vazquez · MIT OR Apache-2.0 · https://github.com/nvzqz/static-assertions-rs
+strength_reduce 0.2.4 · Elliott Mahler · MIT OR Apache-2.0 · http://github.com/ejmahler/strength_reduce
+stringprep 0.1.5 · Steven Fackler · MIT/Apache-2.0 · https://github.com/sfackler/rust-stringprep
+strsim 0.11.1 · Danny Guo, maxbachmann · MIT · https://github.com/rapidfuzz/strsim-rs
+strum 0.27.2 · Peter Glotfelty · MIT · https://github.com/Peternator7/strum
+strum_macros 0.27.2 · Peter Glotfelty · MIT · https://github.com/Peternator7/strum
+subtle 2.6.1 · Isis Lovecruft, Henry de Valence · BSD-3-Clause · https://github.com/dalek-cryptography/subtle
+symphonia 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-bundle-flac 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-bundle-mp3 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-codec-aac 0.6.1 · Philip Deljanov, Kostya Shishkov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-codec-alac 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-codec-pcm 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-codec-vorbis 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-common 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-core 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-format-isomp4 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-format-ogg 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-format-riff 0.6.1 · Philip Deljanov, dedobbin · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+symphonia-metadata 0.6.1 · Philip Deljanov · MPL-2.0 · https://github.com/pdeljanov/Symphonia
+syn 2.0.119 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/syn
+syn 3.0.10 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/syn
+sync_wrapper 1.0.3 · Actyx AG · Apache-2.0 · https://github.com/Actyx/sync_wrapper
+synstructure 0.13.2 · Nika Layzell · MIT · https://github.com/mystor/synstructure
+synstructure 0.14.0 · Nika Layzell · MIT · https://github.com/mystor/synstructure
+sysctl 0.6.0 · Johannes Lundberg, Ivan Temchenko, Fabian Freyer · MIT · https://github.com/johalun/sysctl-rs
+tempfile 3.27.0 · Steven Allen, The Rust Project Developers, Ashley Mannix · MIT OR Apache-2.0 · https://github.com/Stebalien/tempfile
+thiserror 1.0.69 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/thiserror
+thiserror 2.0.21 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/thiserror
+thiserror-impl 1.0.69 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/thiserror
+thiserror-impl 2.0.21 · David Tolnay · MIT OR Apache-2.0 · https://github.com/dtolnay/thiserror
+time 0.3.55 · Jacob Pratt, Time contributors · MIT OR Apache-2.0 · https://github.com/time-rs/time
+time-core 0.1.9 · Jacob Pratt, Time contributors · MIT OR Apache-2.0 · https://github.com/time-rs/time
+time-macros 0.2.32 · Jacob Pratt, Time contributors · MIT OR Apache-2.0 · https://github.com/time-rs/time
+tinystr 0.8.5 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+tinyvec 1.13.3 · Lokathor · Zlib OR Apache-2.0 OR MIT · https://github.com/Lokathor/tinyvec
+tokenizers 0.23.2 · Anthony MOI, Nicolas Patry · Apache-2.0 · https://github.com/huggingface/tokenizers
+tokio 1.54.1 · Tokio Contributors · MIT · https://github.com/tokio-rs/tokio
+tokio-macros 2.7.2 · Tokio Contributors · MIT · https://github.com/tokio-rs/tokio
+tokio-rustls 0.26.6 · MIT OR Apache-2.0 · https://github.com/rustls/tokio-rustls
+tokio-stream 0.1.19 · Tokio Contributors · MIT · https://github.com/tokio-rs/tokio
+tokio-util 0.7.20 · Tokio Contributors · MIT · https://github.com/tokio-rs/tokio
+tower 0.5.3 · Tower Maintainers · MIT · https://github.com/tower-rs/tower
+tower-http 0.6.11 · Tower Maintainers · MIT · https://github.com/tower-rs/tower-http
+tower-layer 0.3.3 · Tower Maintainers · MIT · https://github.com/tower-rs/tower
+tower-service 0.3.3 · Tower Maintainers · MIT · https://github.com/tower-rs/tower
+tracing 0.1.44 · Eliza Weisman, Tokio Contributors · MIT · https://github.com/tokio-rs/tracing
+tracing-attributes 0.1.32 · Tokio Contributors, Eliza Weisman, David Barsky · MIT · https://github.com/tokio-rs/tracing
+tracing-core 0.1.36 · Tokio Contributors · MIT · https://github.com/tokio-rs/tracing
+transpose 0.2.3 · Elliott Mahler · MIT OR Apache-2.0 · https://github.com/ejmahler/transpose
+try-lock 0.2.5 · Sean McArthur · MIT · https://github.com/seanmonstar/try-lock
+ttf-parser 0.25.1 · Caleb Maclennan, Laurenz Stampfl, Yevhenii Reizner · MIT OR Apache-2.0 · https://github.com/harfbuzz/ttf-parser
+type1-encoding-parser 0.1.1 · Jeff Muizelaar · MIT · https://github.com/jrmuizel/type1-encoding-parser
+typed-path 0.13.0 · Chip Senkbeil · MIT OR Apache-2.0 · https://github.com/chipsenkbeil/typed-path
+typenum 1.20.1 · MIT OR Apache-2.0 · https://github.com/paholg/typenum
+unic-langid 0.9.6 · Zibi Braniecki · MIT OR Apache-2.0 · https://github.com/zbraniecki/unic-locale
+unic-langid-impl 0.9.6 · Zibi Braniecki · MIT OR Apache-2.0 · https://github.com/zbraniecki/unic-locale
+unic-langid-macros 0.9.6 · Zibi Braniecki · MIT OR Apache-2.0 · https://github.com/zbraniecki/unic-locale
+unic-langid-macros-impl 0.9.6 · Zibi Braniecki · MIT OR Apache-2.0 · https://github.com/zbraniecki/unic-locale
+unicode-bidi 0.3.18 · The Servo Project Developers · MIT OR Apache-2.0 · https://github.com/servo/unicode-bidi
+unicode-ident 1.0.27 · David Tolnay · (MIT OR Apache-2.0) AND Unicode-3.0 · https://github.com/dtolnay/unicode-ident
+unicode-normalization 0.1.26 · kwantam, Manish Goregaokar · (MIT OR Apache-2.0) AND Unicode-3.0 · https://github.com/unicode-rs/unicode-normalization
+unicode-normalization-alignments 0.1.12 · Anthony MOI · MIT/Apache-2.0 · https://github.com/n1t0/unicode-normalization
+unicode-properties 0.1.5 · Charles Lew, Manish Goregaokar · (MIT OR Apache-2.0) AND Unicode-3.0 · https://github.com/unicode-rs/unicode-properties
+unicode-segmentation 1.14.0 · kwantam, Manish Goregaokar · MIT OR Apache-2.0 · https://github.com/unicode-rs/unicode-segmentation
+unicode_categories 0.1.1 · Sean Gillespie · MIT OR Apache-2.0 · https://github.com/swgillespie/unicode-categories
+unsafe-libyaml 0.2.11 · David Tolnay · MIT · https://github.com/dtolnay/unsafe-libyaml
+unscanny 0.1.0 · Laurenz · MIT OR Apache-2.0 · https://github.com/typst/unscanny
+untrusted 0.9.0 · Brian Smith · ISC · https://github.com/briansmith/untrusted
+url 2.5.9 · The rust-url developers · MIT OR Apache-2.0 · https://github.com/servo/rust-url
+utf16_iter 1.1.0 · Henri Sivonen · Apache-2.0 OR MIT · https://github.com/hsivonen/utf16_iter
+utf16string 0.2.0 · Floris Bruynooghe, Sentry · MIT OR Apache-2.0 · https://github.com/getsentry/utf16string
+utf8_iter 1.1.0 · Henri Sivonen · Apache-2.0 OR MIT · https://github.com/hsivonen/utf8_iter
+utf_types 1.0.0 · Henri Sivonen · Apache-2.0 OR MIT · https://github.com/hsivonen/utf_types
+vcpkg 0.2.15 · Jim McGrath · MIT/Apache-2.0 · https://github.com/mcgoo/vcpkg-rs
+vecmath 1.0.0 · bvssvni · MIT · https://github.com/pistondevelopers/vecmath.git
+version_check 0.9.5 · Sergio Benitez · MIT/Apache-2.0 · https://github.com/SergioBenitez/version_check
+walkdir 2.5.1 · Andrew Gallant · Unlicense/MIT · https://github.com/BurntSushi/walkdir
+want 0.3.2 · Sean McArthur · MIT · https://github.com/seanmonstar/want
+wasi 0.11.1+wasi-snapshot-preview1 · The Cranelift Project Developers · Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT · https://github.com/bytecodealliance/wasi
+wasip2 1.0.4+wasi-0.2.12 · Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT · https://github.com/bytecodealliance/wasi-rs
+wasm-bindgen 0.2.130 · The wasm-bindgen Developers · MIT OR Apache-2.0 · https://github.com/wasm-bindgen/wasm-bindgen
+wasm-bindgen-futures 0.4.80 · The wasm-bindgen Developers · MIT OR Apache-2.0 · https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures
+wasm-bindgen-macro 0.2.130 · The wasm-bindgen Developers · MIT OR Apache-2.0 · https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro
+wasm-bindgen-macro-support 0.2.130 · The wasm-bindgen Developers · MIT OR Apache-2.0 · https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support
+wasm-bindgen-shared 0.2.130 · The wasm-bindgen Developers · MIT OR Apache-2.0 · https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared
+wasm-streams 0.4.2 · Mattias Buelens · MIT OR Apache-2.0 · https://github.com/MattiasBuelens/wasm-streams/
+web-sys 0.3.107 · The wasm-bindgen Developers · MIT OR Apache-2.0 · https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys
+web-time 1.1.0 · MIT OR Apache-2.0 · https://github.com/daxpedda/web-time
+webpki-roots 1.0.12 · CDLA-Permissive-2.0 · https://github.com/rustls/webpki-roots
+weezl 0.1.12 · The image-rs Developers · MIT OR Apache-2.0 · https://github.com/image-rs/weezl
+winapi-util 0.1.11 · Andrew Gallant · Unlicense OR MIT · https://github.com/BurntSushi/winapi-util
+windows-link 0.2.1 · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows-sys 0.52.0 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows-sys 0.61.2 · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows-targets 0.52.6 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows_aarch64_gnullvm 0.52.6 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows_aarch64_msvc 0.52.6 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows_i686_gnu 0.52.6 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows_i686_gnullvm 0.52.6 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows_i686_msvc 0.52.6 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows_x86_64_gnu 0.52.6 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows_x86_64_gnullvm 0.52.6 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+windows_x86_64_msvc 0.52.6 · Microsoft · MIT OR Apache-2.0 · https://github.com/microsoft/windows-rs
+wit-bindgen 0.57.1 · Alex Crichton · Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT · https://github.com/bytecodealliance/wit-bindgen
+write16 1.0.0 · Apache-2.0 OR MIT · https://github.com/hsivonen/write16
+writeable 0.6.4 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+x509-parser 0.18.1 · Pierre Chifflier · MIT OR Apache-2.0 · https://github.com/rusticata/x509-parser.git
+yasna 0.6.0 · Masaki Hara · MIT OR Apache-2.0 · https://github.com/qnighy/yasna.rs
+yoke 0.8.4 · Manish Goregaokar · Unicode-3.0 · https://github.com/unicode-org/icu4x
+yoke-derive 0.8.4 · Manish Goregaokar · Unicode-3.0 · https://github.com/unicode-org/icu4x
+zerocopy 0.8.66 · BSD-2-Clause OR Apache-2.0 OR MIT · https://github.com/google/zerocopy
+zerocopy-derive 0.8.66 · BSD-2-Clause OR Apache-2.0 OR MIT · https://github.com/google/zerocopy
+zerofrom 0.1.8 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+zerofrom-derive 0.1.8 · Manish Goregaokar · Unicode-3.0 · https://github.com/unicode-org/icu4x
+zeroize 1.9.2 · The RustCrypto Project Developers · Apache-2.0 OR MIT · https://github.com/RustCrypto/utils
+zeroize_derive 1.5.0 · The RustCrypto Project Developers · Apache-2.0 OR MIT · https://github.com/RustCrypto/utils
+zerotrie 0.2.5 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+zerovec 0.11.9 · The ICU4X Project Developers · Unicode-3.0 · https://github.com/unicode-org/icu4x
+zerovec-derive 0.11.7 · Manish Goregaokar · Unicode-3.0 · https://github.com/unicode-org/icu4x
+zip 2.6.1 · Mathijs van de Nes, Marli Frost, Ryan Levick · MIT · https://github.com/zip-rs/zip2.git
+zip 9.10.0 · Mathijs van de Nes, Marli Frost, Ryan Levick · MIT · https://github.com/zip-rs/zip2
+zlib-rs 0.6.9 · Zlib · https://github.com/trifectatechfoundation/zlib-rs
+zmij 1.0.23 · David Tolnay · MIT · https://github.com/dtolnay/zmij
+zopfli 0.8.4 · Apache-2.0 · https://github.com/zopfli-rs/zopfli
+zune-core 0.5.5 · MIT OR Apache-2.0 OR Zlib · https://github.com/etemesi254/zune-image
+zune-jpeg 0.5.17 · caleb · MIT OR Apache-2.0 OR Zlib · https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg

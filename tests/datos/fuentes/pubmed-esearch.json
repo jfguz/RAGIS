@@ -1,0 +1,3 @@
+{"header": {"type": "esearch", "version": "0.3"}, "esearchresult": {"count": "20965", "retmax": "3", "retstart": "0", "idlist": ["1001", "1002", "1003"],
+ "translationset": [{"from": "older adults", "to": "\"aged\"[MeSH Terms] OR \"older adults\"[All Fields]"}],
+ "querytranslation": "(\"meaning\"[All Fields]) AND (\"aged\"[MeSH Terms] OR \"older adults\"[All Fields])"}}

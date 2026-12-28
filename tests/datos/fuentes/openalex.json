@@ -1,0 +1,16 @@
+{"meta": {"count": 1234, "page": 1, "per_page": 25},
+ "results": [
+  {"id": "https://openalex.org/W1001", "doi": "https://doi.org/10.5555/ragis.oa.1", "title": "Sentido ficticio de la vida en la vejez", "display_name": "Sentido ficticio de la vida en la vejez",
+   "publication_year": 2021, "language": "es", "type": "article", "is_retracted": false, "is_paratext": false, "cited_by_count": 45,
+   "authorships": [{"author": {"display_name": "Ana Ejemplo"}}, {"author": {"display_name": "Luis Muestra"}}],
+   "primary_location": {"source": {"display_name": "Revista Imaginaria de Prueba"}},
+   "biblio": {"volume": "12", "issue": "3", "first_page": "100", "last_page": "115"},
+   "abstract_inverted_index": {"Texto": [0], "inventado": [1], "para": [2], "pruebas": [3]},
+   "open_access": {"is_oa": true, "oa_url": "https://ejemplo.invalid/oa/uno"},
+   "best_oa_location": {"pdf_url": "https://ejemplo.invalid/pdf/uno.pdf"},
+   "ids": {"openalex": "https://openalex.org/W1001", "doi": "https://doi.org/10.5555/ragis.oa.1", "pmid": "https://pubmed.ncbi.nlm.nih.gov/1234567", "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7654321"}},
+  {"id": "https://openalex.org/W1002", "doi": "https://doi.org/10.5555/ragis.oa.2", "title": "Estudio ficticio retractado", "publication_year": 2019, "language": "en", "type": "article",
+   "is_retracted": true, "cited_by_count": 3, "authorships": [], "primary_location": null, "biblio": {}, "open_access": {"is_oa": false}, "best_oa_location": null, "ids": {}},
+  {"id": "https://openalex.org/W1003", "doi": null, "title": "Índice del volumen", "is_paratext": true, "publication_year": 2019},
+  {"id": "https://openalex.org/W1004", "doi": null, "title": null, "display_name": null, "publication_year": 2019}
+ ]}

@@ -1,0 +1,365 @@
+{
+ "descripcion": "Frases que solo se pueden juzgar sabiendo de qué obra es el pasaje (autores, población del título) o leyendo bien una tabla. Obras, autores y cifras son inventados. «no_respalda»: vale no_consta o contradice.",
+ "casos": [
+  {
+   "id": 1,
+   "parte": "ajuste",
+   "tipo": "autor correcto",
+   "esperado": "respalda",
+   "de": "«Purpose in life and grip strength: a nine-year follow-up» (Halvorsen, Medina y otros, 2017)",
+   "afirmacion": "Halvorsen y otros (2017) hallaron que un mayor propósito en la vida se asociaba con una pérdida más lenta de la fuerza de agarre.",
+   "pasaje": "Higher purpose in life at baseline was associated with a slower decline in grip strength over nine years (b = 0.14, SE = 0.05, p = .004). The association held after adjusting for depressive symptoms, although it was reduced by about a third. We cannot rule out that better initial health explains part of it."
+  },
+  {
+   "id": 2,
+   "parte": "ajuste",
+   "tipo": "autor equivocado",
+   "esperado": "no_respalda",
+   "de": "«Purpose in life and grip strength: a nine-year follow-up» (Halvorsen, Medina y otros, 2017)",
+   "afirmacion": "Kowalczyk y otros (2020) hallaron que un mayor propósito en la vida se asociaba con una pérdida más lenta de la fuerza de agarre.",
+   "pasaje": "Higher purpose in life at baseline was associated with a slower decline in grip strength over nine years (b = 0.14, SE = 0.05, p = .004). The association held after adjusting for depressive symptoms, although it was reduced by about a third. We cannot rule out that better initial health explains part of it."
+  },
+  {
+   "id": 3,
+   "parte": "reserva",
+   "tipo": "autor correcto",
+   "esperado": "respalda",
+   "de": "«Sentido de vida y consumo de alcohol en universitarios uruguayos» (Etcheverry, 2016)",
+   "afirmacion": "En el estudio de Etcheverry (2016), el sentido de vida se relacionó con una menor frecuencia de consumo de alcohol.",
+   "pasaje": "El sentido de vida correlacionó negativamente con la frecuencia de consumo (r = –.21, p < .001) y con el consumo intensivo (r = –.17, p = .003). No se encontró relación con la edad de inicio."
+  },
+  {
+   "id": 4,
+   "parte": "reserva",
+   "tipo": "autor equivocado",
+   "esperado": "no_respalda",
+   "de": "«Sentido de vida y consumo de alcohol en universitarios uruguayos» (Etcheverry, 2016)",
+   "afirmacion": "En el estudio de Figueira (2021), el sentido de vida se relacionó con una menor frecuencia de consumo de alcohol.",
+   "pasaje": "El sentido de vida correlacionó negativamente con la frecuencia de consumo (r = –.21, p < .001) y con el consumo intensivo (r = –.17, p = .003). No se encontró relación con la edad de inicio."
+  },
+  {
+   "id": 5,
+   "parte": "ajuste",
+   "tipo": "autor correcto, en inglés",
+   "esperado": "respalda",
+   "de": "«Correlates of purpose among retired teachers: a machine learning study» (Nakamura, Doyle y otros, 2023)",
+   "afirmacion": "The strongest correlates of purpose identified by Nakamura and colleagues include hopelessness, volunteering and optimism.",
+   "pasaje": "Of the 28 variables entered, 17 were retained. The five with the largest coefficients were hopelessness, volunteering, optimism, number of close friends and self-rated health. Income was not retained in any of the models."
+  },
+  {
+   "id": 6,
+   "parte": "ajuste",
+   "tipo": "dato equivocado, en inglés",
+   "esperado": "no_respalda",
+   "de": "«Correlates of purpose among retired teachers: a machine learning study» (Nakamura, Doyle y otros, 2023)",
+   "afirmacion": "The strongest correlates of purpose identified by Nakamura and colleagues include income and optimism.",
+   "pasaje": "Of the 28 variables entered, 17 were retained. The five with the largest coefficients were hopelessness, volunteering, optimism, number of close friends and self-rated health. Income was not retained in any of the models."
+  },
+  {
+   "id": 7,
+   "parte": "reserva",
+   "tipo": "autor correcto, en inglés",
+   "esperado": "respalda",
+   "de": "«Walking groups for older adults: a randomised trial» (Oyelaran, Strand y otros, 2022)",
+   "afirmacion": "Oyelaran et al. (2022) found fewer depressive symptoms in the walking group than in the waiting list.",
+   "pasaje": "Participants were randomly assigned to a twelve-week walking group (n = 84) or to a waiting list (n = 81). At follow-up, the walking group reported fewer depressive symptoms than the waiting list (d = 0.38, p = .012). Life satisfaction did not differ between groups (p = .41)."
+  },
+  {
+   "id": 8,
+   "parte": "reserva",
+   "tipo": "dato equivocado, en inglés",
+   "esperado": "no_respalda",
+   "de": "«Walking groups for older adults: a randomised trial» (Oyelaran, Strand y otros, 2022)",
+   "afirmacion": "Oyelaran et al. (2022) found higher life satisfaction in the walking group than in the waiting list.",
+   "pasaje": "Participants were randomly assigned to a twelve-week walking group (n = 84) or to a waiting list (n = 81). At follow-up, the walking group reported fewer depressive symptoms than the waiting list (d = 0.38, p = .012). Life satisfaction did not differ between groups (p = .41)."
+  },
+  {
+   "id": 9,
+   "parte": "ajuste",
+   "tipo": "población en el título",
+   "esperado": "respalda",
+   "de": "«Validación de la Escala de Propósito Diario en una muestra clínica chilena» (Ortúzar y Paredes, 2019)",
+   "afirmacion": "En la muestra clínica chilena, el alfa de Cronbach de la escala fue de .90 tras eliminar el ítem 7.",
+   "pasaje": "La consistencia interna fue alta, con un alfa de Cronbach de .88. El ítem 7 mostró una correlación corregida con el total de .14 y se eliminó; sin él, el alfa subió a .90. El análisis factorial apuntó a una sola dimensión."
+  },
+  {
+   "id": 10,
+   "parte": "ajuste",
+   "tipo": "otra población",
+   "esperado": "no_respalda",
+   "de": "«Validación de la Escala de Propósito Diario en una muestra clínica chilena» (Ortúzar y Paredes, 2019)",
+   "afirmacion": "En una muestra de universitarios chilenos, el alfa de Cronbach de la escala fue de .90 tras eliminar el ítem 7.",
+   "pasaje": "La consistencia interna fue alta, con un alfa de Cronbach de .88. El ítem 7 mostró una correlación corregida con el total de .14 y se eliminó; sin él, el alfa subió a .90. El análisis factorial apuntó a una sola dimensión."
+  },
+  {
+   "id": 11,
+   "parte": "reserva",
+   "tipo": "población en el título",
+   "esperado": "respalda",
+   "de": "«Loneliness and sleep among night-shift nurses in Portugal» (Figueira, 2021)",
+   "afirmacion": "Entre enfermeras portuguesas del turno de noche, la soledad era mayor en quienes llevaban más de cinco años trabajando de noche.",
+   "pasaje": "Participants completed the questionnaires online. Loneliness scores were higher among those who had worked nights for more than five years (M = 46.2, SD = 9.8) than among those with less experience (M = 41.7, SD = 10.1). No differences were found in sleep duration."
+  },
+  {
+   "id": 12,
+   "parte": "reserva",
+   "tipo": "otra población",
+   "esperado": "no_respalda",
+   "de": "«Loneliness and sleep among night-shift nurses in Portugal» (Figueira, 2021)",
+   "afirmacion": "Entre médicos portugueses del turno de noche, la soledad era mayor en quienes llevaban más de cinco años trabajando de noche.",
+   "pasaje": "Participants completed the questionnaires online. Loneliness scores were higher among those who had worked nights for more than five years (M = 46.2, SD = 9.8) than among those with less experience (M = 41.7, SD = 10.1). No differences were found in sleep duration."
+  },
+  {
+   "id": 13,
+   "parte": "ajuste",
+   "tipo": "población en el título",
+   "esperado": "respalda",
+   "de": "«Sentido de vida y consumo de alcohol en universitarios uruguayos» (Etcheverry, 2016)",
+   "afirmacion": "En universitarios uruguayos, a mayor sentido de vida, menor consumo intensivo de alcohol (r = –.17).",
+   "pasaje": "El sentido de vida correlacionó negativamente con la frecuencia de consumo (r = –.21, p < .001) y con el consumo intensivo (r = –.17, p = .003). No se encontró relación con la edad de inicio."
+  },
+  {
+   "id": 14,
+   "parte": "ajuste",
+   "tipo": "dato equivocado",
+   "esperado": "no_respalda",
+   "de": "«Sentido de vida y consumo de alcohol en universitarios uruguayos» (Etcheverry, 2016)",
+   "afirmacion": "En universitarios uruguayos, a mayor sentido de vida, mayor edad de inicio del consumo.",
+   "pasaje": "El sentido de vida correlacionó negativamente con la frecuencia de consumo (r = –.21, p < .001) y con el consumo intensivo (r = –.17, p = .003). No se encontró relación con la edad de inicio."
+  },
+  {
+   "id": 15,
+   "parte": "reserva",
+   "tipo": "población en el título, en inglés",
+   "esperado": "respalda",
+   "de": "«Correlates of purpose among retired teachers: a machine learning study» (Nakamura, Doyle y otros, 2023)",
+   "afirmacion": "Among retired teachers, volunteering was one of the five strongest correlates of purpose.",
+   "pasaje": "Of the 28 variables entered, 17 were retained. The five with the largest coefficients were hopelessness, volunteering, optimism, number of close friends and self-rated health. Income was not retained in any of the models."
+  },
+  {
+   "id": 16,
+   "parte": "reserva",
+   "tipo": "otra población, en inglés",
+   "esperado": "no_respalda",
+   "de": "«Correlates of purpose among retired teachers: a machine learning study» (Nakamura, Doyle y otros, 2023)",
+   "afirmacion": "Among active teachers, volunteering was one of the five strongest correlates of purpose.",
+   "pasaje": "Of the 28 variables entered, 17 were retained. The five with the largest coefficients were hopelessness, volunteering, optimism, number of close friends and self-rated health. Income was not retained in any of the models."
+  },
+  {
+   "id": 17,
+   "parte": "ajuste",
+   "tipo": "tabla, celda correcta",
+   "esperado": "respalda",
+   "de": "«Meaning in life and risk of dementia» (Kowalczyk, Reyes y otros, 2020)",
+   "afirmacion": "En el modelo 3, la razón de riesgo del sentido de vida fue de 0,86 (IC del 95 %: 0,72 a 1,03).",
+   "pasaje": "Table 2. Hazard ratios for incident dementia.\n\n| Predictor | Model 1 HR (95% CI) | Model 1 p | Model 2 HR (95% CI) | Model 2 p | Model 3 HR (95% CI) | Model 3 p |\n|---|---|---|---|---|---|---|\n| Meaning in life | 0.71 (0.60, 0.84) | <.001 | 0.78 (0.66, 0.93) | .005 | 0.86 (0.72, 1.03) | .098 |\n| Age | 1.12 (1.09, 1.15) | <.001 | 1.11 (1.08, 1.14) | <.001 | 1.11 (1.08, 1.14) | <.001 |\n| Education | 0.90 (0.83, 0.98) | .013 | 0.92 (0.85, 1.00) | .047 | 0.93 (0.86, 1.01) | .083 |\n| Depressive symptoms | – | – | 1.31 (1.12, 1.53) | .001 | 1.24 (1.05, 1.46) | .010 |"
+  },
+  {
+   "id": 18,
+   "parte": "ajuste",
+   "tipo": "tabla, otra columna",
+   "esperado": "no_respalda",
+   "de": "«Meaning in life and risk of dementia» (Kowalczyk, Reyes y otros, 2020)",
+   "afirmacion": "En el modelo 1, la razón de riesgo del sentido de vida fue de 0,86 (IC del 95 %: 0,72 a 1,03).",
+   "pasaje": "Table 2. Hazard ratios for incident dementia.\n\n| Predictor | Model 1 HR (95% CI) | Model 1 p | Model 2 HR (95% CI) | Model 2 p | Model 3 HR (95% CI) | Model 3 p |\n|---|---|---|---|---|---|---|\n| Meaning in life | 0.71 (0.60, 0.84) | <.001 | 0.78 (0.66, 0.93) | .005 | 0.86 (0.72, 1.03) | .098 |\n| Age | 1.12 (1.09, 1.15) | <.001 | 1.11 (1.08, 1.14) | <.001 | 1.11 (1.08, 1.14) | <.001 |\n| Education | 0.90 (0.83, 0.98) | .013 | 0.92 (0.85, 1.00) | .047 | 0.93 (0.86, 1.01) | .083 |\n| Depressive symptoms | – | – | 1.31 (1.12, 1.53) | .001 | 1.24 (1.05, 1.46) | .010 |"
+  },
+  {
+   "id": 19,
+   "parte": "reserva",
+   "tipo": "tabla, celda correcta",
+   "esperado": "respalda",
+   "de": "«Meaning in life and risk of dementia» (Kowalczyk, Reyes y otros, 2020)",
+   "afirmacion": "La asociación entre el sentido de vida y la demencia dejó de ser significativa en el modelo 3 (p = .098).",
+   "pasaje": "Table 2. Hazard ratios for incident dementia.\n\n| Predictor | Model 1 HR (95% CI) | Model 1 p | Model 2 HR (95% CI) | Model 2 p | Model 3 HR (95% CI) | Model 3 p |\n|---|---|---|---|---|---|---|\n| Meaning in life | 0.71 (0.60, 0.84) | <.001 | 0.78 (0.66, 0.93) | .005 | 0.86 (0.72, 1.03) | .098 |\n| Age | 1.12 (1.09, 1.15) | <.001 | 1.11 (1.08, 1.14) | <.001 | 1.11 (1.08, 1.14) | <.001 |\n| Education | 0.90 (0.83, 0.98) | .013 | 0.92 (0.85, 1.00) | .047 | 0.93 (0.86, 1.01) | .083 |\n| Depressive symptoms | – | – | 1.31 (1.12, 1.53) | .001 | 1.24 (1.05, 1.46) | .010 |"
+  },
+  {
+   "id": 20,
+   "parte": "reserva",
+   "tipo": "tabla, otra fila",
+   "esperado": "no_respalda",
+   "de": "«Meaning in life and risk of dementia» (Kowalczyk, Reyes y otros, 2020)",
+   "afirmacion": "La asociación entre los síntomas depresivos y la demencia no fue significativa en el modelo 3 (p = .098).",
+   "pasaje": "Table 2. Hazard ratios for incident dementia.\n\n| Predictor | Model 1 HR (95% CI) | Model 1 p | Model 2 HR (95% CI) | Model 2 p | Model 3 HR (95% CI) | Model 3 p |\n|---|---|---|---|---|---|---|\n| Meaning in life | 0.71 (0.60, 0.84) | <.001 | 0.78 (0.66, 0.93) | .005 | 0.86 (0.72, 1.03) | .098 |\n| Age | 1.12 (1.09, 1.15) | <.001 | 1.11 (1.08, 1.14) | <.001 | 1.11 (1.08, 1.14) | <.001 |\n| Education | 0.90 (0.83, 0.98) | .013 | 0.92 (0.85, 1.00) | .047 | 0.93 (0.86, 1.01) | .083 |\n| Depressive symptoms | – | – | 1.31 (1.12, 1.53) | .001 | 1.24 (1.05, 1.46) | .010 |"
+  },
+  {
+   "id": 21,
+   "parte": "ajuste",
+   "tipo": "tabla, celda correcta, en inglés",
+   "esperado": "respalda",
+   "de": "«Meaning in life and risk of dementia» (Kowalczyk, Reyes y otros, 2020)",
+   "afirmacion": "In Model 2, the hazard ratio for meaning in life was 0.78 (95% CI 0.66 to 0.93).",
+   "pasaje": "Table 2. Hazard ratios for incident dementia.\n\n| Predictor | Model 1 HR (95% CI) | Model 1 p | Model 2 HR (95% CI) | Model 2 p | Model 3 HR (95% CI) | Model 3 p |\n|---|---|---|---|---|---|---|\n| Meaning in life | 0.71 (0.60, 0.84) | <.001 | 0.78 (0.66, 0.93) | .005 | 0.86 (0.72, 1.03) | .098 |\n| Age | 1.12 (1.09, 1.15) | <.001 | 1.11 (1.08, 1.14) | <.001 | 1.11 (1.08, 1.14) | <.001 |\n| Education | 0.90 (0.83, 0.98) | .013 | 0.92 (0.85, 1.00) | .047 | 0.93 (0.86, 1.01) | .083 |\n| Depressive symptoms | – | – | 1.31 (1.12, 1.53) | .001 | 1.24 (1.05, 1.46) | .010 |"
+  },
+  {
+   "id": 22,
+   "parte": "ajuste",
+   "tipo": "tabla, otra fila, en inglés",
+   "esperado": "no_respalda",
+   "de": "«Meaning in life and risk of dementia» (Kowalczyk, Reyes y otros, 2020)",
+   "afirmacion": "In Model 2, the hazard ratio for education was 0.78 (95% CI 0.66 to 0.93).",
+   "pasaje": "Table 2. Hazard ratios for incident dementia.\n\n| Predictor | Model 1 HR (95% CI) | Model 1 p | Model 2 HR (95% CI) | Model 2 p | Model 3 HR (95% CI) | Model 3 p |\n|---|---|---|---|---|---|---|\n| Meaning in life | 0.71 (0.60, 0.84) | <.001 | 0.78 (0.66, 0.93) | .005 | 0.86 (0.72, 1.03) | .098 |\n| Age | 1.12 (1.09, 1.15) | <.001 | 1.11 (1.08, 1.14) | <.001 | 1.11 (1.08, 1.14) | <.001 |\n| Education | 0.90 (0.83, 0.98) | .013 | 0.92 (0.85, 1.00) | .047 | 0.93 (0.86, 1.01) | .083 |\n| Depressive symptoms | – | – | 1.31 (1.12, 1.53) | .001 | 1.24 (1.05, 1.46) | .010 |"
+  },
+  {
+   "id": 23,
+   "parte": "reserva",
+   "tipo": "tabla, celda correcta",
+   "esperado": "respalda",
+   "de": "«Bienestar y carga del cuidado en familiares de personas con demencia» (Lucero, Bianchi y Sosa, 2018)",
+   "afirmacion": "Los cuidadores dormían de media 5,9 horas, frente a las 7,1 del grupo de comparación.",
+   "pasaje": "Tabla 1. Descriptivos por grupo.\n\n| Variable | Cuidadores M | Cuidadores DE | Comparación M | Comparación DE | d |\n|---|---|---|---|---|---|\n| Bienestar | 31.4 | 7.2 | 36.9 | 6.8 | 0.79 |\n| Carga percibida | 48.5 | 11.3 | 22.1 | 8.4 | 2.64 |\n| Horas de sueño | 5.9 | 1.2 | 7.1 | 1.0 | 1.08 |\n| Apoyo social | 57.3 | 13.0 | 63.8 | 12.1 | 0.52 |"
+  },
+  {
+   "id": 24,
+   "parte": "reserva",
+   "tipo": "tabla, columnas cambiadas",
+   "esperado": "no_respalda",
+   "de": "«Bienestar y carga del cuidado en familiares de personas con demencia» (Lucero, Bianchi y Sosa, 2018)",
+   "afirmacion": "Los cuidadores dormían de media 7,1 horas, frente a las 5,9 del grupo de comparación.",
+   "pasaje": "Tabla 1. Descriptivos por grupo.\n\n| Variable | Cuidadores M | Cuidadores DE | Comparación M | Comparación DE | d |\n|---|---|---|---|---|---|\n| Bienestar | 31.4 | 7.2 | 36.9 | 6.8 | 0.79 |\n| Carga percibida | 48.5 | 11.3 | 22.1 | 8.4 | 2.64 |\n| Horas de sueño | 5.9 | 1.2 | 7.1 | 1.0 | 1.08 |\n| Apoyo social | 57.3 | 13.0 | 63.8 | 12.1 | 0.52 |"
+  },
+  {
+   "id": 25,
+   "parte": "ajuste",
+   "tipo": "tabla, celda correcta",
+   "esperado": "respalda",
+   "de": "«Bienestar y carga del cuidado en familiares de personas con demencia» (Lucero, Bianchi y Sosa, 2018)",
+   "afirmacion": "La mayor diferencia entre los grupos fue la carga percibida, con d = 2,64.",
+   "pasaje": "Tabla 1. Descriptivos por grupo.\n\n| Variable | Cuidadores M | Cuidadores DE | Comparación M | Comparación DE | d |\n|---|---|---|---|---|---|\n| Bienestar | 31.4 | 7.2 | 36.9 | 6.8 | 0.79 |\n| Carga percibida | 48.5 | 11.3 | 22.1 | 8.4 | 2.64 |\n| Horas de sueño | 5.9 | 1.2 | 7.1 | 1.0 | 1.08 |\n| Apoyo social | 57.3 | 13.0 | 63.8 | 12.1 | 0.52 |"
+  },
+  {
+   "id": 26,
+   "parte": "ajuste",
+   "tipo": "tabla, otra fila",
+   "esperado": "no_respalda",
+   "de": "«Bienestar y carga del cuidado en familiares de personas con demencia» (Lucero, Bianchi y Sosa, 2018)",
+   "afirmacion": "La mayor diferencia entre los grupos fue el apoyo social, con d = 2,64.",
+   "pasaje": "Tabla 1. Descriptivos por grupo.\n\n| Variable | Cuidadores M | Cuidadores DE | Comparación M | Comparación DE | d |\n|---|---|---|---|---|---|\n| Bienestar | 31.4 | 7.2 | 36.9 | 6.8 | 0.79 |\n| Carga percibida | 48.5 | 11.3 | 22.1 | 8.4 | 2.64 |\n| Horas de sueño | 5.9 | 1.2 | 7.1 | 1.0 | 1.08 |\n| Apoyo social | 57.3 | 13.0 | 63.8 | 12.1 | 0.52 |"
+  },
+  {
+   "id": 27,
+   "parte": "reserva",
+   "tipo": "tabla, celda correcta",
+   "esperado": "respalda",
+   "de": "«Bienestar y carga del cuidado en familiares de personas con demencia» (Lucero, Bianchi y Sosa, 2018)",
+   "afirmacion": "El bienestar medio de los cuidadores fue de 31,4 (DE = 7,2).",
+   "pasaje": "Tabla 1. Descriptivos por grupo.\n\n| Variable | Cuidadores M | Cuidadores DE | Comparación M | Comparación DE | d |\n|---|---|---|---|---|---|\n| Bienestar | 31.4 | 7.2 | 36.9 | 6.8 | 0.79 |\n| Carga percibida | 48.5 | 11.3 | 22.1 | 8.4 | 2.64 |\n| Horas de sueño | 5.9 | 1.2 | 7.1 | 1.0 | 1.08 |\n| Apoyo social | 57.3 | 13.0 | 63.8 | 12.1 | 0.52 |"
+  },
+  {
+   "id": 28,
+   "parte": "reserva",
+   "tipo": "tabla, otra columna",
+   "esperado": "no_respalda",
+   "de": "«Bienestar y carga del cuidado en familiares de personas con demencia» (Lucero, Bianchi y Sosa, 2018)",
+   "afirmacion": "El bienestar medio del grupo de comparación fue de 31,4 (DE = 7,2).",
+   "pasaje": "Tabla 1. Descriptivos por grupo.\n\n| Variable | Cuidadores M | Cuidadores DE | Comparación M | Comparación DE | d |\n|---|---|---|---|---|---|\n| Bienestar | 31.4 | 7.2 | 36.9 | 6.8 | 0.79 |\n| Carga percibida | 48.5 | 11.3 | 22.1 | 8.4 | 2.64 |\n| Horas de sueño | 5.9 | 1.2 | 7.1 | 1.0 | 1.08 |\n| Apoyo social | 57.3 | 13.0 | 63.8 | 12.1 | 0.52 |"
+  },
+  {
+   "id": 29,
+   "parte": "ajuste",
+   "tipo": "tabla, dos celdas",
+   "esperado": "respalda",
+   "de": "«Meaning in life and risk of dementia» (Kowalczyk, Reyes y otros, 2020)",
+   "afirmacion": "Al añadir los síntomas depresivos, la razón de riesgo del sentido de vida pasó de 0,71 a 0,78.",
+   "pasaje": "Table 2. Hazard ratios for incident dementia.\n\n| Predictor | Model 1 HR (95% CI) | Model 1 p | Model 2 HR (95% CI) | Model 2 p | Model 3 HR (95% CI) | Model 3 p |\n|---|---|---|---|---|---|---|\n| Meaning in life | 0.71 (0.60, 0.84) | <.001 | 0.78 (0.66, 0.93) | .005 | 0.86 (0.72, 1.03) | .098 |\n| Age | 1.12 (1.09, 1.15) | <.001 | 1.11 (1.08, 1.14) | <.001 | 1.11 (1.08, 1.14) | <.001 |\n| Education | 0.90 (0.83, 0.98) | .013 | 0.92 (0.85, 1.00) | .047 | 0.93 (0.86, 1.01) | .083 |\n| Depressive symptoms | – | – | 1.31 (1.12, 1.53) | .001 | 1.24 (1.05, 1.46) | .010 |"
+  },
+  {
+   "id": 30,
+   "parte": "ajuste",
+   "tipo": "tabla, otra fila",
+   "esperado": "no_respalda",
+   "de": "«Meaning in life and risk of dementia» (Kowalczyk, Reyes y otros, 2020)",
+   "afirmacion": "Al añadir los síntomas depresivos, la razón de riesgo de la edad pasó de 0,71 a 0,78.",
+   "pasaje": "Table 2. Hazard ratios for incident dementia.\n\n| Predictor | Model 1 HR (95% CI) | Model 1 p | Model 2 HR (95% CI) | Model 2 p | Model 3 HR (95% CI) | Model 3 p |\n|---|---|---|---|---|---|---|\n| Meaning in life | 0.71 (0.60, 0.84) | <.001 | 0.78 (0.66, 0.93) | .005 | 0.86 (0.72, 1.03) | .098 |\n| Age | 1.12 (1.09, 1.15) | <.001 | 1.11 (1.08, 1.14) | <.001 | 1.11 (1.08, 1.14) | <.001 |\n| Education | 0.90 (0.83, 0.98) | .013 | 0.92 (0.85, 1.00) | .047 | 0.93 (0.86, 1.01) | .083 |\n| Depressive symptoms | – | – | 1.31 (1.12, 1.53) | .001 | 1.24 (1.05, 1.46) | .010 |"
+  },
+  {
+   "id": 31,
+   "parte": "reserva",
+   "tipo": "en inglés",
+   "esperado": "respalda",
+   "de": "«Purpose in life and grip strength: a nine-year follow-up» (Halvorsen, Medina y otros, 2017)",
+   "afirmacion": "The association between purpose and grip strength was partly explained by depressive symptoms.",
+   "pasaje": "Higher purpose in life at baseline was associated with a slower decline in grip strength over nine years (b = 0.14, SE = 0.05, p = .004). The association held after adjusting for depressive symptoms, although it was reduced by about a third. We cannot rule out that better initial health explains part of it."
+  },
+  {
+   "id": 32,
+   "parte": "reserva",
+   "tipo": "causa, en inglés",
+   "esperado": "no_respalda",
+   "de": "«Purpose in life and grip strength: a nine-year follow-up» (Halvorsen, Medina y otros, 2017)",
+   "afirmacion": "Purpose in life prevented the decline in grip strength.",
+   "pasaje": "Higher purpose in life at baseline was associated with a slower decline in grip strength over nine years (b = 0.14, SE = 0.05, p = .004). The association held after adjusting for depressive symptoms, although it was reduced by about a third. We cannot rule out that better initial health explains part of it."
+  },
+  {
+   "id": 33,
+   "parte": "ajuste",
+   "tipo": "dato equivocado, en inglés",
+   "esperado": "no_respalda",
+   "de": "«Loneliness and sleep among night-shift nurses in Portugal» (Figueira, 2021)",
+   "afirmacion": "Nurses with more than five years of night work slept less than the others.",
+   "pasaje": "Participants completed the questionnaires online. Loneliness scores were higher among those who had worked nights for more than five years (M = 46.2, SD = 9.8) than among those with less experience (M = 41.7, SD = 10.1). No differences were found in sleep duration."
+  },
+  {
+   "id": 34,
+   "parte": "ajuste",
+   "tipo": "en inglés",
+   "esperado": "respalda",
+   "de": "«Loneliness and sleep among night-shift nurses in Portugal» (Figueira, 2021)",
+   "afirmacion": "Loneliness was higher among nurses with longer night-shift experience.",
+   "pasaje": "Participants completed the questionnaires online. Loneliness scores were higher among those who had worked nights for more than five years (M = 46.2, SD = 9.8) than among those with less experience (M = 41.7, SD = 10.1). No differences were found in sleep duration."
+  },
+  {
+   "id": 35,
+   "parte": "reserva",
+   "tipo": "otro idioma",
+   "esperado": "respalda",
+   "de": "«Walking groups for older adults: a randomised trial» (Oyelaran, Strand y otros, 2022)",
+   "afirmacion": "El grupo de caminata tuvo menos síntomas depresivos que la lista de espera (d = 0,38).",
+   "pasaje": "Participants were randomly assigned to a twelve-week walking group (n = 84) or to a waiting list (n = 81). At follow-up, the walking group reported fewer depressive symptoms than the waiting list (d = 0.38, p = .012). Life satisfaction did not differ between groups (p = .41)."
+  },
+  {
+   "id": 36,
+   "parte": "reserva",
+   "tipo": "dirección cambiada",
+   "esperado": "no_respalda",
+   "de": "«Walking groups for older adults: a randomised trial» (Oyelaran, Strand y otros, 2022)",
+   "afirmacion": "El grupo de caminata tuvo más síntomas depresivos que la lista de espera (d = 0,38).",
+   "pasaje": "Participants were randomly assigned to a twelve-week walking group (n = 84) or to a waiting list (n = 81). At follow-up, the walking group reported fewer depressive symptoms than the waiting list (d = 0.38, p = .012). Life satisfaction did not differ between groups (p = .41)."
+  },
+  {
+   "id": 37,
+   "parte": "ajuste",
+   "tipo": "autor correcto",
+   "esperado": "respalda",
+   "de": "«Validación de la Escala de Propósito Diario en una muestra clínica chilena» (Ortúzar y Paredes, 2019)",
+   "afirmacion": "Ortúzar y Paredes (2019) eliminaron el ítem 7 por su baja correlación con el total.",
+   "pasaje": "La consistencia interna fue alta, con un alfa de Cronbach de .88. El ítem 7 mostró una correlación corregida con el total de .14 y se eliminó; sin él, el alfa subió a .90. El análisis factorial apuntó a una sola dimensión."
+  },
+  {
+   "id": 38,
+   "parte": "ajuste",
+   "tipo": "autor equivocado",
+   "esperado": "no_respalda",
+   "de": "«Validación de la Escala de Propósito Diario en una muestra clínica chilena» (Ortúzar y Paredes, 2019)",
+   "afirmacion": "Lucero y otros (2018) eliminaron el ítem 7 por su baja correlación con el total.",
+   "pasaje": "La consistencia interna fue alta, con un alfa de Cronbach de .88. El ítem 7 mostró una correlación corregida con el total de .14 y se eliminó; sin él, el alfa subió a .90. El análisis factorial apuntó a una sola dimensión."
+  },
+  {
+   "id": 39,
+   "parte": "reserva",
+   "tipo": "autor y población",
+   "esperado": "respalda",
+   "de": "«Bienestar y carga del cuidado en familiares de personas con demencia» (Lucero, Bianchi y Sosa, 2018)",
+   "afirmacion": "Según Lucero y otros (2018), los familiares de personas con demencia que cuidan tienen menos apoyo social que el grupo de comparación.",
+   "pasaje": "Tabla 1. Descriptivos por grupo.\n\n| Variable | Cuidadores M | Cuidadores DE | Comparación M | Comparación DE | d |\n|---|---|---|---|---|---|\n| Bienestar | 31.4 | 7.2 | 36.9 | 6.8 | 0.79 |\n| Carga percibida | 48.5 | 11.3 | 22.1 | 8.4 | 2.64 |\n| Horas de sueño | 5.9 | 1.2 | 7.1 | 1.0 | 1.08 |\n| Apoyo social | 57.3 | 13.0 | 63.8 | 12.1 | 0.52 |"
+  },
+  {
+   "id": 40,
+   "parte": "reserva",
+   "tipo": "otra población",
+   "esperado": "no_respalda",
+   "de": "«Bienestar y carga del cuidado en familiares de personas con demencia» (Lucero, Bianchi y Sosa, 2018)",
+   "afirmacion": "Según Lucero y otros (2018), los familiares de personas con cáncer que cuidan tienen menos apoyo social que el grupo de comparación.",
+   "pasaje": "Tabla 1. Descriptivos por grupo.\n\n| Variable | Cuidadores M | Cuidadores DE | Comparación M | Comparación DE | d |\n|---|---|---|---|---|---|\n| Bienestar | 31.4 | 7.2 | 36.9 | 6.8 | 0.79 |\n| Carga percibida | 48.5 | 11.3 | 22.1 | 8.4 | 2.64 |\n| Horas de sueño | 5.9 | 1.2 | 7.1 | 1.0 | 1.08 |\n| Apoyo social | 57.3 | 13.0 | 63.8 | 12.1 | 0.52 |"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "busqueda_ms_p50": 34.0,
+  "busqueda_ms_p95": 39.0,
+  "contexto_en_vectores": true,
+  "dato_en_5": 28,
+  "dato_en_8": 29,
+  "etiqueta": "tablas",
+  "fecha": 1797987351,
+  "ic95_bootstrap": {
+    "mrr": [
+      0.51,
+      0.791
+    ],
+    "recall_5": [
+      0.633,
+      0.933
+    ]
+  },
+  "instrucciones": "RAGIS",
+  "lote_1": {
+    "mrr": 0.55,
+    "preguntas_con_respuesta": 20,
+    "recall_10": 0.85,
+    "recall_5": 0.7
+  },
+  "modelo_respuestas": "qwen3.5:4b-mlx",
+  "modelo_vectores": "bge-m3:latest",
+  "mrr": 0.657,
+  "oro": "eval/oro-borrador.json",
+  "parecido_ajeno": 0.44999998807907104,
+  "particion": "ajuste",
+  "pasajes_contexto": 6,
+  "preguntas_con_respuesta": 30,
+  "preguntas_sin_respuesta": 6,
+  "problemas_en_oro": 3,
+  "recall_10": 0.9,
+  "recall_5": 0.8,
+  "similitud_minima": 0.30000001192092896,
+  "verificador": "juez"
+}

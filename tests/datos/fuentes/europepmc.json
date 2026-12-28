@@ -1,0 +1,9 @@
+{"version": "6.9", "hitCount": 777, "request": {"queryString": "inventado", "page": 2}, "resultList": {"result": [
+ {"id": "2000001", "source": "MED", "pmid": "2000001", "pmcid": "PMC2000001", "doi": "10.5555/RAGIS.EP.1", "title": "Estudio inventado de Europe PMC.",
+  "authorString": "Ejemplar RM, Imaginario T.", "authorList": {"author": [{"fullName": "Ejemplar RM", "firstName": "Rosa M", "lastName": "Ejemplar", "initials": "RM"}, {"fullName": "Imaginario T", "firstName": "Tomás", "lastName": "Imaginario"}]},
+  "journalInfo": {"volume": "5", "issue": "2", "yearOfPublication": 2022, "journal": {"title": "Revista Imaginaria de Prueba"}}, "pubYear": "2022", "pageInfo": "100-8",
+  "abstractText": "<h4>Resumen</h4> Resumen inventado con <i>cursiva</i>.", "isOpenAccess": "Y", "citedByCount": 12, "language": "eng",
+  "fullTextUrlList": {"fullTextUrl": [{"availability": "Subscription required", "availabilityCode": "S", "documentStyle": "doi", "url": "https://doi.org/10.5555/ragis.ep.1"},
+   {"availability": "Open access", "availabilityCode": "OA", "documentStyle": "pdf", "site": "Europe_PMC", "url": "https://ejemplo.invalid/ep/uno.pdf"}]}},
+ {"id": "PPR3", "source": "PPR", "title": "Preprint inventado", "authorString": "Borrador E, Solo J.", "pubYear": "2024", "isOpenAccess": "Y", "citedByCount": 0}
+]}}

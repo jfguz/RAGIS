@@ -1,0 +1,9 @@
+{
+  "title": "RAGIS: biblioteca de investigación local con respuestas citadas y verificadas",
+  "upload_type": "software",
+  "description": "RAGIS es una biblioteca de investigación que funciona en el propio equipo con modelos locales de Ollama: importa artículos, responde preguntas citando el pasaje y la página, comprueba frase por frase que cada cita respalde lo que afirma, arma matrices de evidencia, verifica manuscritos y busca literatura en bases abiertas. Incluye ética y prerregistro, revisión sistemática con PRISMA 2020 y GRADE, metaanálisis, análisis estadístico con guiones de Python y R, análisis cualitativo, plan de investigación, bibliografía en 28 estilos y un modo para equipos.",
+  "license": "AGPL-3.0-or-later",
+  "creators": [{"name": "Guzmán Madrid, José Fernando"}],
+  "keywords": ["retrieval-augmented generation", "research library", "systematic review", "evidence table", "citation verification", "local LLM"],
+  "language": "spa"
+}

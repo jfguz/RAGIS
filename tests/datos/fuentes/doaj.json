@@ -1,0 +1,8 @@
+{"total": 15355, "page": 1, "pageSize": 10, "results": [
+ {"id": "abc123", "bibjson": {"title": "Resiliencia inventada de una comunidad", "year": "2017", "month": "3",
+  "author": [{"name": "Marta Ejemplo"}, {"name": "Juan Carlos Prueba", "affiliation": "Universidad Imaginaria"}],
+  "journal": {"title": "Revista Imaginaria Abierta", "volume": "4", "number": "1", "language": ["ES"]}, "start_page": "96", "end_page": "110",
+  "identifier": [{"id": "10.5555/RAGIS.DJ.1", "type": "doi"}, {"id": "1234-5678", "type": "eissn"}],
+  "link": [{"url": "https://ejemplo.invalid/dj/uno", "type": "fulltext"}], "abstract": "Resumen inventado de DOAJ."}},
+ {"id": "sin-titulo", "bibjson": {"year": "2017"}}
+]}

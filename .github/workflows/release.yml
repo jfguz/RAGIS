@@ -1,0 +1,39 @@
+name: Release
+
+# Se ejecuta al subir una etiqueta «v0.x.y». Crea los paquetes, sus sumas SHA-256 y los adjunta a la release.
+# Los paquetes NO están firmados: el paso de firma está preparado
+# pero apagado (`if: false`) hasta que haya certificados.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch: # a mano: hace los paquetes para comprobarlos y no publica nada
+
+permissions:
+  contents: write
+
+jobs:
+  paquete:
+    name: Paquete (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel, ubuntu-latest] # Apple Silicon, Intel y Linux; Windows no se ha probado nunca
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: Probar, compilar y empaquetar
+        run: sh scripts/empaquetar.sh
+      - name: Firmar (apagado, sin certificados todavía)
+        if: false
+        run: echo "Aquí iría la firma de macOS (codesign + notarización)."
+      - uses: softprops/action-gh-release@v3
+        if: github.ref_type == 'tag'
+        with:
+          prerelease: ${{ contains(github.ref_name, '-') }} # v0.1.0-beta sale como versión de prueba
+          files: |
+            dist/*.tar.gz
+            dist/*.tar.gz.sha256

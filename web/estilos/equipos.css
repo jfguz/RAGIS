@@ -1,0 +1,42 @@
+/* RAGIS · servidor de equipos: la entrada, la administración y, dentro de un proyecto, quién soy y qué no puedo hacer */
+.cabeza-equipos { display: flex; align-items: center; gap: 1rem; padding: .6rem 1.2rem; border-bottom: 1px solid var(--borde); background: var(--panel); position: sticky; top: 0; z-index: 20; }
+.cabeza-equipos .marca { flex: none; padding: 0; }
+.cabeza-equipos nav { display: flex; gap: .2rem; flex: 1; min-width: 0; overflow-x: auto; }
+.cabeza-equipos nav a { display: inline-flex; align-items: center; gap: .4rem; padding: .45rem .7rem; border-radius: 9px; color: var(--tenue); text-decoration: none; white-space: nowrap; font-size: .92rem; }
+.cabeza-equipos nav a:hover { background: var(--fondo-2); color: var(--texto); }
+.cabeza-equipos nav a.activo { background: var(--acento-suave); color: var(--acento); font-weight: 600; }
+.equipos #vista { display: block; max-width: 1040px; margin: 0 auto; padding: 1.6rem 1.2rem 4rem; }
+.opcion-grande { display: flex; flex-direction: column; gap: .25rem; color: inherit; text-decoration: none; }
+.opcion-grande:hover, .opcion-grande:focus-visible { border-color: var(--acento); }
+.acciones-fila { text-align: right; white-space: nowrap; }
+.acciones-fila .btn { margin-left: .3rem; }
+#per-nueva .btn { align-self: end; }
+.direccion { display: block; padding: .7rem .8rem; background: var(--fondo-2); border-radius: 10px; overflow-wrap: anywhere; user-select: all; }
+.permisos { border: 0; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.permisos legend { font-weight: 600; font-size: .86rem; color: var(--tenue); padding-bottom: .4rem; }
+.permisos .opcion-datos:has(input:disabled) { opacity: .6; }
+
+.en-equipo { margin: 0 0 .6rem; }
+.en-equipo .desplegable { display: block; }
+.en-equipo summary { display: flex; align-items: center; gap: .55rem; padding: .45rem .6rem; border: 1px solid var(--borde); border-radius: 10px; cursor: pointer; }
+.en-equipo summary:hover { border-color: var(--acento-borde); }
+.en-equipo summary span { min-width: 0; line-height: 1.25; }
+.en-equipo summary strong { display: block; font-size: .86rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.en-equipo summary small { font-size: .74rem; color: var(--tenue); }
+
+/* en un servidor compartido no se abren carpetas ni programas del servidor */
+[data-proyecto] :is([data-accion="bib-carpeta"], [data-accion="bib-zotero"], [data-accion="bib-vincular"], [data-accion="ini-carpeta"], [data-accion="ini-zotero"], [data-accion="obsidian"], [data-accion="motor-preparar"], [data-accion="esc-modo"]) { display: none; }
+/* lo que pide un permiso que esta persona no tiene en este proyecto */
+[data-sin~="datos"] #menu a[href="#analisis"],
+[data-sin~="ia"] :is(#menu a[href="#preguntar"], #form-inicio, [data-accion="ideas-sacar"], [data-accion="mat-rellenar"]),
+[data-sin~="exportar"] a[download],
+[data-sin~="biblioteca"] :is(.desplegable:has([data-accion="bib-doi"]), [data-accion="ini-oficiales"], [data-accion="doc-diferencias"], [data-accion="bib-abiertos"], [data-accion="bib-dois"], [data-accion="bib-fichas"]) { display: none; }
+
+@media (max-width: 760px) {
+  .cabeza-equipos { flex-wrap: wrap; gap: .5rem; padding: .5rem .8rem; }
+  .cabeza-equipos nav { order: 3; flex-basis: 100%; }
+  .cabeza-equipos > .tenue { margin-left: auto; }
+  .permisos { grid-template-columns: minmax(0, 1fr); }
+  .acciones-fila { white-space: normal; }
+  .acciones-fila .btn { margin: 0 0 .3rem .3rem; }
+}

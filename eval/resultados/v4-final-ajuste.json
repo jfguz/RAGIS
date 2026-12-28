@@ -1,0 +1,73 @@
+{
+  "abstencion_correcta": 1.0,
+  "abstencion_indebida": 0.033,
+  "busqueda_ms_p50": 50.0,
+  "busqueda_ms_p95": 113.0,
+  "busqueda_preguntar_s_p50": 0.03,
+  "carga_s_p50": 0.0,
+  "cita_la_evidencia": 0.7,
+  "contexto_en_vectores": true,
+  "correccion_media": 0.917,
+  "dato_en_5": 29,
+  "dato_en_8": 30,
+  "etiqueta": "v4-juez2",
+  "evidencia_en_contexto": 0.8,
+  "fallos": 0,
+  "fecha": 1797655271,
+  "frases_corregidas": 0.0,
+  "frases_no_constan": 0.178,
+  "frases_quitadas": 0.0,
+  "frases_respaldadas": 0.822,
+  "frases_sin_cita": 0.0,
+  "ic95_bootstrap": {
+    "abstencion_correcta": [
+      1.0,
+      1.0
+    ],
+    "correccion_media": [
+      0.8,
+      1.0
+    ],
+    "mrr": [
+      0.497,
+      0.78
+    ],
+    "recall_5": [
+      0.633,
+      0.933
+    ]
+  },
+  "instrucciones": "RAGIS",
+  "lectura_s_p50": 3.64,
+  "lote_1": {
+    "abstencion_indebida": 0.05,
+    "correccion_media": 0.875,
+    "evidencia_en_contexto": 0.7,
+    "mrr": 0.532,
+    "preguntas_con_respuesta": 20,
+    "recall_10": 0.85,
+    "recall_5": 0.7,
+    "respuesta_s_p50": 9.08,
+    "respuestas_exactas": 0.85
+  },
+  "modelo_respuestas": "qwen3.5:4b-mlx",
+  "modelo_vectores": "bge-m3:latest",
+  "mrr": 0.641,
+  "oro": "eval/oro-borrador.json",
+  "parecido_ajeno": 0.44999998807907104,
+  "particion": "ajuste",
+  "pasajes_contexto": 6,
+  "preguntas_con_respuesta": 30,
+  "preguntas_sin_respuesta": 6,
+  "problemas_en_oro": 3,
+  "recall_10": 0.9,
+  "recall_5": 0.8,
+  "redaccion_s_p50": 1.45,
+  "reintentos": 0,
+  "respuesta_s_p50": 8.92,
+  "respuesta_s_p95": 14.14,
+  "respuestas_exactas": 0.9,
+  "similitud_minima": 0.30000001192092896,
+  "verificacion_s_p50": 3.29,
+  "verificador": "juez"
+}

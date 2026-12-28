@@ -1,0 +1,302 @@
+{
+ "descripcion": "Preguntas que piden una sola cifra de un pasaje que da varias parecidas en otras condiciones (otro ajuste, otro grupo, otro momento). «vale»: la que se pide; «no_vale»: las que confunden. Son de la biblioteca de prueba.",
+ "preguntas": [
+  {
+   "id": "c01",
+   "particion": "ajuste",
+   "pregunta": "¿Cuál fue el hazard ratio de la soledad sobre la mortalidad cuando se ajustó además por el propósito en la vida?",
+   "vale": [
+    "1.016"
+   ],
+   "no_vale": [
+    "1.139"
+   ]
+  },
+  {
+   "id": "c02",
+   "particion": "ajuste",
+   "pregunta": "¿Cuál fue el hazard ratio de la soledad sobre la mortalidad tras ajustar por las enfermedades crónicas?",
+   "vale": [
+    "1.139"
+   ],
+   "no_vale": [
+    "1.016"
+   ]
+  },
+  {
+   "id": "c03",
+   "particion": "ajuste",
+   "pregunta": "En la validación uruguaya del PIL, ¿cuál fue la desviación estándar de la edad en la submuestra del análisis factorial confirmatorio?",
+   "vale": [
+    "13.39"
+   ],
+   "no_vale": [
+    "13.34",
+    "13.3"
+   ]
+  },
+  {
+   "id": "c04",
+   "particion": "ajuste",
+   "pregunta": "What was the internal consistency of the purpose in life subscale in the MIDUS Refresher cohort?",
+   "vale": [
+    "0.75"
+   ],
+   "no_vale": [
+    "0.74",
+    "0.77",
+    "0.79"
+   ]
+  },
+  {
+   "id": "c05",
+   "particion": "ajuste",
+   "pregunta": "En MIDUS III, ¿cuánto valía el coeficiente entre el propósito en la vida y la desconexión digital a nivel de rasgo tras ajustar por todas las covariables?",
+   "vale": [
+    "0.42"
+   ],
+   "no_vale": [
+    "0.51",
+    "0.45",
+    "0.58"
+   ]
+  },
+  {
+   "id": "c06",
+   "particion": "ajuste",
+   "pregunta": "En las evaluaciones diarias de MIDUS Refresher, ¿qué coeficiente tuvo el propósito en la vida sobre la desconexión digital antes de ajustar?",
+   "vale": [
+    "0.34"
+   ],
+   "no_vale": [
+    "0.399",
+    "0.32",
+    "0.31"
+   ]
+  },
+  {
+   "id": "c07",
+   "particion": "ajuste",
+   "pregunta": "¿Cuál es el hazard ratio de mortalidad para las personas con bajo propósito tras ajustar por medidas robustas de salud basal?",
+   "vale": [
+    "1.77"
+   ],
+   "no_vale": [
+    "1.20",
+    "0.75",
+    "2.59"
+   ]
+  },
+  {
+   "id": "c08",
+   "particion": "ajuste",
+   "pregunta": "¿Cuál era el hazard ratio de mortalidad de las personas con bajo propósito con las medidas poco precisas de salud basal que se usan habitualmente?",
+   "vale": [
+    "2.59"
+   ],
+   "no_vale": [
+    "1.77",
+    "1.20",
+    "0.75"
+   ]
+  },
+  {
+   "id": "c09",
+   "particion": "ajuste",
+   "pregunta": "What was the hazard ratio of low life purpose for survival over years 9–12, after adjusting for objective health and excluding people who were already ill?",
+   "vale": [
+    "0.75"
+   ],
+   "no_vale": [
+    "1.77",
+    "1.20",
+    "2.59"
+   ]
+  },
+  {
+   "id": "c10",
+   "particion": "ajuste",
+   "pregunta": "¿Cuál fue el hazard ratio de la función pulmonar sobre la mortalidad en los años 5 a 8?",
+   "vale": [
+    "0.77"
+   ],
+   "no_vale": [
+    "0.85",
+    "1.23"
+   ]
+  },
+  {
+   "id": "c11",
+   "particion": "ajuste",
+   "pregunta": "¿Cuál fue el alfa de la búsqueda de sentido (MLQ-S) en la medición inicial del estudio sobre sentido y burnout?",
+   "vale": [
+    "0.89"
+   ],
+   "no_vale": [
+    "0.87",
+    "0.90",
+    "0.92"
+   ]
+  },
+  {
+   "id": "c12",
+   "particion": "ajuste",
+   "pregunta": "What was Cronbach's alpha of the presence of meaning subscale (MLQ-P) at the third-year follow-up in the burnout study?",
+   "vale": [
+    "0.92"
+   ],
+   "no_vale": [
+    "0.87",
+    "0.89",
+    "0.91"
+   ]
+  },
+  {
+   "id": "c13",
+   "particion": "reservada",
+   "pregunta": "¿Qué hazard ratio de depresión tuvo el propósito en la vida en la adolescencia al añadir al modelo los antecedentes de diagnóstico psiquiátrico?",
+   "vale": [
+    "0.78"
+   ],
+   "no_vale": [
+    "0.74",
+    "0.84"
+   ]
+  },
+  {
+   "id": "c14",
+   "particion": "reservada",
+   "pregunta": "¿Qué hazard ratio de depresión tuvo el propósito en la vida en la adolescencia al excluir a quienes se deprimieron en los dos primeros años?",
+   "vale": [
+    "0.84"
+   ],
+   "no_vale": [
+    "0.74",
+    "0.78"
+   ]
+  },
+  {
+   "id": "c15",
+   "particion": "reservada",
+   "pregunta": "¿Cuál fue el hazard ratio del propósito en la vida para el deterioro cognitivo en los participantes blancos al ajustar por APOE E4?",
+   "vale": [
+    "0.88"
+   ],
+   "no_vale": [
+    "0.84",
+    "0.95"
+   ]
+  },
+  {
+   "id": "c16",
+   "particion": "reservada",
+   "pregunta": "¿Cuál fue el hazard ratio del propósito en la vida para el deterioro cognitivo en los participantes hispanos al ajustar por APOE E4?",
+   "vale": [
+    "0.95"
+   ],
+   "no_vale": [
+    "0.84",
+    "0.88"
+   ]
+  },
+  {
+   "id": "c17",
+   "particion": "reservada",
+   "pregunta": "¿Cuántos puntos más en la FATCOD-B-9 tenían quienes habían hecho un curso dedicado a la muerte y el morir?",
+   "vale": [
+    "2.96"
+   ],
+   "no_vale": [
+    "2.44",
+    "2.63",
+    "0.90"
+   ]
+  },
+  {
+   "id": "c18",
+   "particion": "reservada",
+   "pregunta": "¿Qué coeficiente en la FATCOD-B-9 tuvo haber visto el tema de la muerte dentro de otra asignatura?",
+   "vale": [
+    "0.90"
+   ],
+   "no_vale": [
+    "2.96",
+    "2.44",
+    "2.63"
+   ]
+  },
+  {
+   "id": "c19",
+   "particion": "reservada",
+   "pregunta": "In the Global Flourishing Study, what was the effect size of perceived discrimination on later flourishing?",
+   "vale": [
+    "0.02"
+   ],
+   "no_vale": [
+    "0.12"
+   ]
+  },
+  {
+   "id": "c20",
+   "particion": "reservada",
+   "pregunta": "¿Qué porcentaje de la varianza explicaba el segundo factor en la solución inicial de siete factores de la versión turca?",
+   "vale": [
+    "4.08"
+   ],
+   "no_vale": [
+    "24.68",
+    "4.62",
+    "43.35"
+   ]
+  },
+  {
+   "id": "c21",
+   "particion": "reservada",
+   "pregunta": "¿Cuál era la puntuación mediana de adicción a los vídeos cortos en el perfil de bajo apoyo social?",
+   "vale": [
+    "42"
+   ],
+   "no_vale": [
+    "39",
+    "44"
+   ]
+  },
+  {
+   "id": "c22",
+   "particion": "reservada",
+   "pregunta": "¿Cuál fue el efecto indirecto del perfil de bajo apoyo, frente al de alto apoyo, sobre la depresión a través de la adicción a los vídeos cortos?",
+   "vale": [
+    "0.091"
+   ],
+   "no_vale": [
+    "0.607",
+    "0.063",
+    "0.423"
+   ]
+  },
+  {
+   "id": "c23",
+   "particion": "reservada",
+   "pregunta": "¿Cuál fue la correlación entre la adicción a los vídeos cortos y la ansiedad?",
+   "vale": [
+    "0.286"
+   ],
+   "no_vale": [
+    "0.344",
+    "0.091"
+   ]
+  },
+  {
+   "id": "c24",
+   "particion": "reservada",
+   "pregunta": "En el estudio de la carga alostática, ¿cuál fue el límite inferior del intervalo de confianza del efecto indirecto a través de SHLC cuando se incluyeron a la vez SHLC y OHLC?",
+   "vale": [
+    "0.0148"
+   ],
+   "no_vale": [
+    "0.0149",
+    "0.0223"
+   ]
+  }
+ ]
+}

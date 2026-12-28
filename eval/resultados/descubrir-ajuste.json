@@ -1,0 +1,96 @@
+{
+ "particion": "ajuste",
+ "fecha": "2026-12-26",
+ "temas": [
+  {
+   "tema": "Psicología: sentido de la vida en salud mental",
+   "conocidos": 55,
+   "gemelas": 0,
+   "en_100": 23,
+   "en_100_sin_filtro": 23,
+   "en_todas": 34,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 12.2,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 23,
+    "comparten_referencias": 23,
+    "se_citan_juntas": 6,
+    "ninguna": 3
+   }
+  },
+  {
+   "tema": "Ecología: proteína del polen y abejas",
+   "conocidos": 32,
+   "gemelas": 1,
+   "en_100": 17,
+   "en_100_sin_filtro": 17,
+   "en_todas": 19,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 14.2,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 19,
+    "comparten_referencias": 9,
+    "se_citan_juntas": 3,
+    "ninguna": 1
+   }
+  },
+  {
+   "tema": "Informática: clasificar tráfico de red cifrado",
+   "conocidos": 46,
+   "gemelas": 0,
+   "en_100": 25,
+   "en_100_sin_filtro": 24,
+   "en_todas": 36,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 15.2,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 20,
+    "comparten_referencias": 18,
+    "se_citan_juntas": 8,
+    "ninguna": 0
+   }
+  },
+  {
+   "tema": "Medicina: vitamina D y sueño",
+   "conocidos": 50,
+   "gemelas": 1,
+   "en_100": 20,
+   "en_100_sin_filtro": 18,
+   "en_todas": 26,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 15.3,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 10,
+    "comparten_referencias": 20,
+    "se_citan_juntas": 16,
+    "ninguna": 4
+   }
+  },
+  {
+   "tema": "América Latina: violencia simbólica (en español)",
+   "conocidos": 34,
+   "gemelas": 0,
+   "en_100": 0,
+   "en_100_sin_filtro": 0,
+   "en_todas": 0,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 9.1,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 1,
+    "comparten_referencias": 1,
+    "se_citan_juntas": 2,
+    "ninguna": 30
+   }
+  }
+ ]
+}

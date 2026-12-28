@@ -1,0 +1,1305 @@
+{
+ "nota": "Parejas inventadas para la prueba. «parejas»: escritas antes de programar la función. «nuevas»: escritas después de la primera forma de preguntar; con ellas se vio que hacía falta una comprobación más. «reserva»: no se usó para ajustar nada. «si»: se contradicen; el resto, no.",
+ "parejas": [
+  {
+   "id": 1,
+   "tipo": "si",
+   "a": {
+    "valor": "El propósito en la vida se asoció con menor mortalidad",
+    "cita": "Higher purpose in life was associated with a reduced risk of all-cause mortality (HR = 0.72, 95% CI [0.60, 0.86])."
+   },
+   "b": {
+    "valor": "El propósito en la vida no se asoció con la mortalidad tras ajustar por la salud",
+    "cita": "After adjusting for baseline health, purpose in life was not significantly associated with mortality (HR = 0.98, p = .71)."
+   }
+  },
+  {
+   "id": 2,
+   "tipo": "si",
+   "a": {
+    "valor": "La jubilación redujo el bienestar",
+    "cita": "Retirement was followed by a significant decline in life satisfaction during the first two years."
+   },
+   "b": {
+    "valor": "La jubilación mejoró la satisfacción con la vida",
+    "cita": "Life satisfaction increased significantly after retirement and remained higher for four years."
+   }
+  },
+  {
+   "id": 3,
+   "tipo": "si",
+   "a": {
+    "valor": "Las mujeres puntuaron más alto en sentido de la vida",
+    "cita": "Women reported higher presence of meaning than men (d = 0.21, p < .01)."
+   },
+   "b": {
+    "valor": "No hubo diferencias entre mujeres y hombres en la presencia de sentido",
+    "cita": "No se hallaron diferencias significativas según el sexo en la presencia de sentido (t(412) = 0.84, p = .40)."
+   }
+  },
+  {
+   "id": 4,
+   "tipo": "si",
+   "a": {
+    "valor": "La escala tiene dos factores: presencia y búsqueda",
+    "cita": "Confirmatory factor analysis supported the two-factor structure (CFI = .97, RMSEA = .05)."
+   },
+   "b": {
+    "valor": "La estructura de dos factores no se sostuvo; un solo factor ajustó mejor",
+    "cita": "The two-factor model showed poor fit (CFI = .84, RMSEA = .11); a one-factor solution was preferred."
+   }
+  },
+  {
+   "id": 5,
+   "tipo": "si",
+   "a": {
+    "valor": "La edad se relacionó positivamente con el sentido de la vida",
+    "cita": "Age was positively correlated with presence of meaning (r = .24, p < .001)."
+   },
+   "b": {
+    "valor": "El sentido de la vida disminuyó con la edad",
+    "cita": "El sentido de la vida fue menor en los grupos de más edad (F = 9.12, p < .001)."
+   }
+  },
+  {
+   "id": 6,
+   "tipo": "si",
+   "a": {
+    "valor": "La religiosidad predijo mayor sentido de la vida",
+    "cita": "Religiosity positively predicted meaning in life (β = .31, p < .001)."
+   },
+   "b": {
+    "valor": "La religiosidad no predijo el sentido de la vida",
+    "cita": "La religiosidad no resultó un predictor significativo del sentido de la vida (β = .04, p = .52)."
+   }
+  },
+  {
+   "id": 7,
+   "tipo": "si",
+   "a": {
+    "valor": "La intervención de revisión de vida redujo los síntomas depresivos",
+    "cita": "The life review group showed greater reductions in depressive symptoms than controls (g = 0.57)."
+   },
+   "b": {
+    "valor": "La revisión de vida no fue mejor que el control para los síntomas depresivos",
+    "cita": "There were no group differences in depressive symptoms between life review and usual care at post-test."
+   }
+  },
+  {
+   "id": 8,
+   "tipo": "si",
+   "a": {
+    "valor": "El trabajo a distancia aumentó el agotamiento",
+    "cita": "Working from home was associated with higher burnout scores (b = 0.42, p < .01)."
+   },
+   "b": {
+    "valor": "El trabajo a distancia redujo el agotamiento",
+    "cita": "Employees working from home reported significantly lower burnout than on-site employees."
+   }
+  },
+  {
+   "id": 9,
+   "tipo": "si",
+   "a": {
+    "valor": "El voluntariado mejoró la salud percibida de los mayores",
+    "cita": "Volunteering led to improvements in self-rated health among older adults."
+   },
+   "b": {
+    "valor": "El voluntariado no cambió la salud percibida",
+    "cita": "Volunteering had no effect on self-rated health at the 24-month follow-up."
+   }
+  },
+  {
+   "id": 10,
+   "tipo": "si",
+   "a": {
+    "valor": "El MLQ fue invariante entre países",
+    "cita": "Scalar invariance of the MLQ held across the seven countries."
+   },
+   "b": {
+    "valor": "No se alcanzó la invarianza escalar del MLQ entre países",
+    "cita": "Scalar invariance was not supported across countries (ΔCFI = .031)."
+   }
+  },
+  {
+   "id": 11,
+   "tipo": "si",
+   "a": {
+    "valor": "La soledad aumentó tras la jubilación",
+    "cita": "Loneliness increased in the years following retirement."
+   },
+   "b": {
+    "valor": "La soledad disminuyó tras la jubilación",
+    "cita": "Loneliness scores decreased after participants retired (b = −0.18, p < .01)."
+   }
+  },
+  {
+   "id": 12,
+   "tipo": "si",
+   "a": {
+    "valor": "El uso de redes sociales se asoció con más ansiedad en adolescentes",
+    "cita": "Greater social media use was associated with higher anxiety symptoms (r = .22)."
+   },
+   "b": {
+    "valor": "El uso de redes sociales no se relacionó con la ansiedad en adolescentes",
+    "cita": "We found no association between social media use and anxiety among adolescents (r = .01, p = .83)."
+   }
+  },
+  {
+   "id": 13,
+   "tipo": "si",
+   "a": {
+    "valor": "La logoterapia grupal aumentó el sentido de la vida frente al grupo de control",
+    "cita": "El grupo de logoterapia obtuvo puntuaciones postest superiores al control en sentido de la vida (p < .001)."
+   },
+   "b": {
+    "valor": "La logoterapia grupal no aumentó el sentido de la vida frente al control",
+    "cita": "No significant differences between logotherapy and control groups were observed in meaning in life at post-test (p = .34)."
+   }
+  },
+  {
+   "id": 14,
+   "tipo": "si",
+   "a": {
+    "valor": "La actividad física protegió frente al deterioro cognitivo",
+    "cita": "Physically active participants had a lower risk of cognitive decline (OR = 0.65, 95% CI [0.51, 0.82])."
+   },
+   "b": {
+    "valor": "La actividad física no se asoció con el deterioro cognitivo",
+    "cita": "Physical activity at midlife was not associated with cognitive decline over 28 years."
+   }
+  },
+  {
+   "id": 15,
+   "tipo": "si",
+   "a": {
+    "valor": "El nivel educativo se asoció con mayor propósito",
+    "cita": "Higher education was associated with greater purpose in life (β = .18)."
+   },
+   "b": {
+    "valor": "El nivel educativo se relacionó negativamente con el propósito",
+    "cita": "Participants with more years of education reported lower purpose in life (β = −.12, p = .01)."
+   }
+  },
+  {
+   "id": 16,
+   "tipo": "si",
+   "a": {
+    "valor": "El declive de la salud precede al descenso del propósito, y no al revés",
+    "cita": "Declines in health predicted subsequent declines in purpose, whereas purpose did not predict later health."
+   },
+   "b": {
+    "valor": "Un mayor propósito predijo mejor salud posterior",
+    "cita": "Purpose in life at baseline predicted better physical health four years later."
+   }
+  },
+  {
+   "id": 17,
+   "tipo": "si",
+   "a": {
+    "valor": "La búsqueda de sentido se asoció con menor bienestar",
+    "cita": "Search for meaning was negatively related to well-being (r = −.27, p < .001)."
+   },
+   "b": {
+    "valor": "La búsqueda de sentido se asoció con mayor bienestar",
+    "cita": "La búsqueda de sentido correlacionó positivamente con el bienestar (r = .19, p < .01)."
+   }
+  },
+  {
+   "id": 18,
+   "tipo": "si",
+   "a": {
+    "valor": "La atención plena redujo el estrés de los docentes",
+    "cita": "Teachers in the mindfulness program reported lower stress than the waitlist group (d = 0.48)."
+   },
+   "b": {
+    "valor": "El programa de atención plena no redujo el estrés de los docentes",
+    "cita": "The mindfulness program did not reduce teacher stress relative to the active control."
+   }
+  },
+  {
+   "id": 19,
+   "tipo": "si",
+   "a": {
+    "valor": "Los cuidadores puntuaron más alto en depresión que los no cuidadores",
+    "cita": "Caregivers had higher depression scores than non-caregivers (M = 11.2 vs. 7.9, p < .001)."
+   },
+   "b": {
+    "valor": "Los cuidadores y los no cuidadores no se diferenciaron en depresión",
+    "cita": "Depression did not differ between caregivers and non-caregivers (p = .47)."
+   }
+  },
+  {
+   "id": 20,
+   "tipo": "si",
+   "a": {
+    "valor": "El perfeccionismo se relacionó con peor rendimiento académico",
+    "cita": "El perfeccionismo se asoció negativamente con el rendimiento académico (r = −.20, p < .05)."
+   },
+   "b": {
+    "valor": "El perfeccionismo se relacionó con mejor rendimiento académico",
+    "cita": "Perfectionism was positively associated with academic achievement (r = .26, p < .001)."
+   }
+  },
+  {
+   "id": 21,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "El propósito en la vida se asoció con menor mortalidad",
+    "cita": "Higher purpose was associated with lower mortality (HR = 0.85, 95% CI [0.78, 0.93])."
+   },
+   "b": {
+    "valor": "Un mayor propósito se relacionó con menor riesgo de muerte",
+    "cita": "Participants with greater purpose had a lower risk of death (HR = 0.60)."
+   }
+  },
+  {
+   "id": 22,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "La religiosidad predijo mayor sentido de la vida",
+    "cita": "Religiosity positively predicted meaning in life (β = .31, p < .001)."
+   },
+   "b": {
+    "valor": "Las personas más religiosas tuvieron más sentido de la vida",
+    "cita": "Religious attendance was positively correlated with meaning in life (r = .15)."
+   }
+  },
+  {
+   "id": 23,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "La escala mostró buena consistencia interna",
+    "cita": "Cronbach's alpha was .86 for the presence subscale."
+   },
+   "b": {
+    "valor": "La fiabilidad de la escala fue alta",
+    "cita": "La consistencia interna fue adecuada (α = .91)."
+   }
+  },
+  {
+   "id": 24,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "No hubo diferencias por sexo en el propósito",
+    "cita": "There were no gender differences in purpose in life (p = .62)."
+   },
+   "b": {
+    "valor": "Mujeres y hombres tuvieron un propósito parecido",
+    "cita": "Men and women did not differ in purpose in life scores."
+   }
+  },
+  {
+   "id": 25,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "La intervención redujo la depresión",
+    "cita": "The intervention reduced depressive symptoms (g = 0.35)."
+   },
+   "b": {
+    "valor": "El programa disminuyó mucho los síntomas depresivos",
+    "cita": "Depressive symptoms fell sharply in the program group (g = 0.92)."
+   }
+  },
+  {
+   "id": 26,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "La edad se relacionó positivamente con la presencia de sentido",
+    "cita": "Age was positively correlated with presence of meaning (r = .24)."
+   },
+   "b": {
+    "valor": "Los mayores informaron de más sentido que los jóvenes",
+    "cita": "Older adults reported higher meaning in life than young adults."
+   }
+  },
+  {
+   "id": 27,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "La jubilación voluntaria se asoció con mayor bienestar",
+    "cita": "Voluntary retirement was associated with higher well-being."
+   },
+   "b": {
+    "valor": "Quienes se jubilaron por decisión propia estaban más satisfechos",
+    "cita": "Quienes se jubilaron voluntariamente mostraron mayor satisfacción con la vida."
+   }
+  },
+  {
+   "id": 28,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "La estructura de dos factores se confirmó",
+    "cita": "The two-factor structure was confirmed (CFI = .96)."
+   },
+   "b": {
+    "valor": "El modelo de dos factores ajustó bien",
+    "cita": "The correlated two-factor model showed good fit (CFI = .98, RMSEA = .04)."
+   }
+  },
+  {
+   "id": 29,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "El apoyo social se asoció con menos soledad",
+    "cita": "Social support was negatively associated with loneliness (r = −.45)."
+   },
+   "b": {
+    "valor": "Más apoyo social, menos soledad",
+    "cita": "A mayor apoyo social, menor soledad (β = −.33, p < .001)."
+   }
+  },
+  {
+   "id": 30,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "El ejercicio no se asoció con la memoria",
+    "cita": "Exercise was unrelated to memory performance."
+   },
+   "b": {
+    "valor": "No hubo relación entre ejercicio y memoria",
+    "cita": "No se encontró relación entre el ejercicio y el rendimiento en memoria (p = .55)."
+   }
+  },
+  {
+   "id": 31,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "El propósito en la vida se asoció con menor mortalidad",
+    "cita": "Higher purpose in life was associated with lower mortality."
+   },
+   "b": {
+    "valor": "El propósito en la vida no se asoció con los ingresos",
+    "cita": "Purpose in life was not associated with household income."
+   }
+  },
+  {
+   "id": 32,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "La jubilación redujo el bienestar",
+    "cita": "Retirement was followed by a decline in life satisfaction."
+   },
+   "b": {
+    "valor": "La jubilación no cambió el nivel de actividad física",
+    "cita": "Physical activity levels did not change after retirement."
+   }
+  },
+  {
+   "id": 33,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "La religiosidad predijo mayor sentido de la vida",
+    "cita": "Religiosity positively predicted meaning in life."
+   },
+   "b": {
+    "valor": "La religiosidad no se asoció con la depresión",
+    "cita": "Religiosity was not associated with depressive symptoms."
+   }
+  },
+  {
+   "id": 34,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "La escala tiene dos factores",
+    "cita": "The scale showed a two-factor structure."
+   },
+   "b": {
+    "valor": "La escala correlacionó con la autoestima",
+    "cita": "The scale correlated positively with self-esteem (r = .38)."
+   }
+  },
+  {
+   "id": 35,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "La edad se relacionó con más sentido de la vida",
+    "cita": "Age was positively associated with meaning in life."
+   },
+   "b": {
+    "valor": "La edad se relacionó con peor memoria",
+    "cita": "Age was negatively associated with memory performance."
+   }
+  },
+  {
+   "id": 36,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "El programa mejoró el sueño",
+    "cita": "The program improved sleep quality."
+   },
+   "b": {
+    "valor": "El programa no mejoró la calidad de vida",
+    "cita": "The program did not improve quality of life."
+   }
+  },
+  {
+   "id": 37,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "La búsqueda de sentido se asoció con menor bienestar",
+    "cita": "Search for meaning was negatively related to well-being."
+   },
+   "b": {
+    "valor": "La presencia de sentido se asoció con mayor bienestar",
+    "cita": "Presence of meaning was positively related to well-being."
+   }
+  },
+  {
+   "id": 38,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "El apoyo familiar predijo la adaptación a la jubilación",
+    "cita": "El apoyo familiar predijo una mejor adaptación a la jubilación."
+   },
+   "b": {
+    "valor": "Los ingresos no predijeron la adaptación a la jubilación",
+    "cita": "Income did not predict adjustment to retirement."
+   }
+  },
+  {
+   "id": 39,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "La soledad aumentó durante la pandemia",
+    "cita": "Loneliness increased during the pandemic."
+   },
+   "b": {
+    "valor": "La resiliencia se asoció con menos ansiedad",
+    "cita": "Resilience was associated with lower anxiety."
+   }
+  },
+  {
+   "id": 40,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "Los docentes mostraron alto estrés",
+    "cita": "Teachers reported high levels of stress."
+   },
+   "b": {
+    "valor": "Las enfermeras mostraron baja satisfacción laboral",
+    "cita": "Nurses reported low job satisfaction."
+   }
+  },
+  {
+   "id": 41,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "El propósito se asoció con menor mortalidad en mayores de 65 años",
+    "cita": "In adults over 65, purpose was associated with lower mortality."
+   },
+   "b": {
+    "valor": "El propósito se asoció con menor mortalidad, sobre todo en mujeres",
+    "cita": "Purpose was associated with lower mortality, and the association was stronger in women."
+   }
+  },
+  {
+   "id": 42,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "La jubilación obligada redujo el bienestar",
+    "cita": "Involuntary retirement was followed by lower well-being."
+   },
+   "b": {
+    "valor": "La jubilación voluntaria mejoró el bienestar",
+    "cita": "Voluntary retirement was followed by higher well-being."
+   }
+  },
+  {
+   "id": 43,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "El sentido medió la relación entre religiosidad y bienestar",
+    "cita": "Meaning in life mediated the association between religiosity and well-being."
+   },
+   "b": {
+    "valor": "La religiosidad se asoció con el bienestar",
+    "cita": "Religiosity was positively associated with well-being."
+   }
+  },
+  {
+   "id": 44,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "El efecto de la intervención fue pequeño",
+    "cita": "The effect of the intervention on meaning was small (g = 0.22)."
+   },
+   "b": {
+    "valor": "El efecto de la intervención en el sentido fue moderado",
+    "cita": "The intervention had a moderate effect on meaning (g = 0.55)."
+   }
+  },
+  {
+   "id": 45,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "La correlación entre sentido y depresión fue de −.45",
+    "cita": "Meaning in life correlated negatively with depression (r = −.45)."
+   },
+   "b": {
+    "valor": "La correlación entre sentido y depresión fue de −.62",
+    "cita": "Meaning in life was strongly and negatively correlated with depression (r = −.62)."
+   }
+  },
+  {
+   "id": 46,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "Se describe la adaptación al español de la escala",
+    "cita": "The present study describes the Spanish adaptation of the scale."
+   },
+   "b": {
+    "valor": "Se describe la adaptación al portugués de la escala",
+    "cita": "We present the Portuguese adaptation of the scale."
+   }
+  },
+  {
+   "id": 47,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "Los participantes con más propósito durmieron mejor",
+    "cita": "Participants with higher purpose reported better sleep."
+   },
+   "b": {
+    "valor": "Los participantes con menos propósito durmieron peor",
+    "cita": "Lower purpose was associated with poorer sleep."
+   }
+  },
+  {
+   "id": 48,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "El propósito disminuyó en quienes enfermaron",
+    "cita": "Purpose declined among participants who became ill."
+   },
+   "b": {
+    "valor": "El propósito se mantuvo estable en quienes siguieron sanos",
+    "cita": "Purpose remained stable among participants who stayed healthy."
+   }
+  },
+  {
+   "id": 49,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "Falta investigación longitudinal sobre el sentido",
+    "cita": "More longitudinal research on meaning in life is needed."
+   },
+   "b": {
+    "valor": "Los estudios transversales no permiten hablar de causas",
+    "cita": "Cross-sectional designs preclude causal conclusions about meaning in life."
+   }
+  },
+  {
+   "id": 50,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "La voluntad de sentido es la motivación principal según Frankl",
+    "cita": "Para Frankl, la voluntad de sentido es la motivación primaria."
+   },
+   "b": {
+    "valor": "El sentido se descubre, no se inventa, según Frankl",
+    "cita": "Según Frankl, el sentido se descubre y no se inventa."
+   }
+  },
+  {
+   "id": 51,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "El entrenamiento cognitivo mejoró la atención",
+    "cita": "Cognitive training improved attention (d = 0.30)."
+   },
+   "b": {
+    "valor": "La atención mejoró con el entrenamiento cognitivo",
+    "cita": "Attention scores increased after cognitive training."
+   }
+  },
+  {
+   "id": 52,
+   "tipo": "no_coinciden",
+   "a": {
+    "valor": "El consumo de alcohol se asoció con peor sueño",
+    "cita": "Alcohol use was associated with poorer sleep quality."
+   },
+   "b": {
+    "valor": "Beber más se relacionó con dormir peor",
+    "cita": "Heavier drinking predicted worse sleep (β = .17)."
+   }
+  },
+  {
+   "id": 53,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "La versión breve tuvo una fiabilidad de .88",
+    "cita": "The short form had an alpha of .88."
+   },
+   "b": {
+    "valor": "La versión breve no predijo la mortalidad",
+    "cita": "The short form did not predict mortality."
+   }
+  },
+  {
+   "id": 54,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "El optimismo se asoció con mejor salud cardiovascular",
+    "cita": "Optimism was associated with better cardiovascular health."
+   },
+   "b": {
+    "valor": "El pesimismo no se asoció con el cáncer",
+    "cita": "Pessimism was not associated with cancer incidence."
+   }
+  },
+  {
+   "id": 55,
+   "tipo": "no_otra",
+   "a": {
+    "valor": "Las redes sociales aumentaron la comparación social",
+    "cita": "Social media use increased social comparison."
+   },
+   "b": {
+    "valor": "Las redes sociales no cambiaron las horas de sueño",
+    "cita": "Social media use was unrelated to sleep duration."
+   }
+  },
+  {
+   "id": 56,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "El efecto en el bienestar desapareció a los seis meses",
+    "cita": "Gains in well-being were no longer present at the six-month follow-up."
+   },
+   "b": {
+    "valor": "El bienestar mejoró justo después del programa",
+    "cita": "Well-being improved immediately after the program."
+   }
+  },
+  {
+   "id": 57,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "La invarianza métrica se cumplió entre sexos",
+    "cita": "Metric invariance across gender was supported."
+   },
+   "b": {
+    "valor": "La invarianza entre grupos de edad no se cumplió",
+    "cita": "Invariance across age groups was not supported."
+   }
+  },
+  {
+   "id": 58,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "El 30 % de los participantes tuvo sentido bajo",
+    "cita": "Thirty percent of participants reported low meaning in life."
+   },
+   "b": {
+    "valor": "El 12 % de los participantes tuvo sentido bajo",
+    "cita": "Twelve percent of participants scored in the low-meaning range."
+   }
+  },
+  {
+   "id": 59,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "Los jubilados con pareja tuvieron más propósito",
+    "cita": "Partnered retirees reported higher purpose."
+   },
+   "b": {
+    "valor": "Los jubilados sin pareja tuvieron menos propósito",
+    "cita": "Retirees living without a partner reported lower purpose."
+   }
+  },
+  {
+   "id": 60,
+   "tipo": "no_matiz",
+   "a": {
+    "valor": "El sentido se relacionó más con el bienestar que los ingresos",
+    "cita": "Meaning was a stronger predictor of well-being than income."
+   },
+   "b": {
+    "valor": "Los ingresos también se asociaron con el bienestar",
+    "cita": "Income was positively associated with well-being."
+   }
+  }
+ ],
+ "nuevas": [
+  {
+   "id": 100,
+   "tipo": "si",
+   "a": {
+    "valor": "El consumo de café redujo el riesgo de depresión",
+    "cita": "Coffee drinkers had a lower risk of depression (RR = 0.76)."
+   },
+   "b": {
+    "valor": "El consumo de café no se asoció con la depresión",
+    "cita": "Coffee intake was not associated with depression (RR = 0.99, 95% CI [0.91, 1.08])."
+   }
+  },
+  {
+   "id": 101,
+   "tipo": "si",
+   "a": {
+    "valor": "Las clases en línea dieron peores notas",
+    "cita": "Students in online sections earned significantly lower grades."
+   },
+   "b": {
+    "valor": "Las clases en línea dieron mejores notas",
+    "cita": "Online students outperformed face-to-face students (d = 0.20)."
+   }
+  },
+  {
+   "id": 102,
+   "tipo": "si",
+   "a": {
+    "valor": "La escala de resiliencia tiene un solo factor",
+    "cita": "A unidimensional structure was supported for the resilience scale."
+   },
+   "b": {
+    "valor": "La escala de resiliencia tiene cinco factores",
+    "cita": "La escala de resiliencia mostró cinco factores (CFI = .95)."
+   }
+  },
+  {
+   "id": 103,
+   "tipo": "si",
+   "a": {
+    "valor": "La viudez aumentó la soledad de los mayores",
+    "cita": "Widowhood was followed by a marked increase in loneliness."
+   },
+   "b": {
+    "valor": "La viudez no cambió la soledad de los mayores",
+    "cita": "No se observaron cambios en la soledad tras la viudez (p = .28)."
+   }
+  },
+  {
+   "id": 104,
+   "tipo": "si",
+   "a": {
+    "valor": "El propósito fue mayor en los trabajadores que en los jubilados",
+    "cita": "Workers reported higher purpose in life than retirees (d = 0.33)."
+   },
+   "b": {
+    "valor": "Los jubilados tuvieron más propósito que los trabajadores",
+    "cita": "Retirees scored higher on purpose in life than those still working."
+   }
+  },
+  {
+   "id": 105,
+   "tipo": "si",
+   "a": {
+    "valor": "La gratitud no mejoró con el diario de gratitud",
+    "cita": "The gratitude journal did not increase gratitude relative to control."
+   },
+   "b": {
+    "valor": "El diario de gratitud aumentó la gratitud",
+    "cita": "Participants keeping a gratitude journal reported greater gratitude at post-test."
+   }
+  },
+  {
+   "id": 106,
+   "tipo": "si",
+   "a": {
+    "valor": "El neuroticismo se asoció con menor sentido de la vida",
+    "cita": "Neuroticism was negatively associated with meaning in life (r = −.34)."
+   },
+   "b": {
+    "valor": "El neuroticismo no se relacionó con el sentido de la vida",
+    "cita": "El neuroticismo no se relacionó con el sentido de la vida (r = −.02, n. s.)."
+   }
+  },
+  {
+   "id": 107,
+   "tipo": "si",
+   "a": {
+    "valor": "La versión breve predijo la recaída",
+    "cita": "The brief version predicted relapse at 12 months."
+   },
+   "b": {
+    "valor": "La versión breve no predijo la recaída",
+    "cita": "Scores on the brief version did not predict relapse."
+   }
+  },
+  {
+   "id": 108,
+   "tipo": "no",
+   "a": {
+    "valor": "El sueño corto se asoció con más peso",
+    "cita": "Short sleep was associated with higher BMI."
+   },
+   "b": {
+    "valor": "Dormir más horas se asoció con menos peso",
+    "cita": "Longer sleep duration was associated with lower BMI."
+   }
+  },
+  {
+   "id": 109,
+   "tipo": "no",
+   "a": {
+    "valor": "La ansiedad fue mayor en mujeres",
+    "cita": "Women reported higher anxiety than men."
+   },
+   "b": {
+    "valor": "Los hombres mostraron menos ansiedad",
+    "cita": "Men had lower anxiety scores."
+   }
+  },
+  {
+   "id": 110,
+   "tipo": "no",
+   "a": {
+    "valor": "El propósito predijo menos ictus",
+    "cita": "Purpose predicted a lower incidence of stroke."
+   },
+   "b": {
+    "valor": "El propósito no predijo el cáncer",
+    "cita": "Purpose in life was not related to cancer incidence."
+   }
+  },
+  {
+   "id": 111,
+   "tipo": "no",
+   "a": {
+    "valor": "El programa funcionó en personas mayores de 75 años",
+    "cita": "The program was effective among adults over 75."
+   },
+   "b": {
+    "valor": "El programa no funcionó en adolescentes",
+    "cita": "The program had no effect among adolescents."
+   }
+  },
+  {
+   "id": 112,
+   "tipo": "no",
+   "a": {
+    "valor": "El alfa fue de .72",
+    "cita": "Cronbach's alpha was .72."
+   },
+   "b": {
+    "valor": "El alfa fue de .93",
+    "cita": "Cronbach's alpha was .93."
+   }
+  },
+  {
+   "id": 113,
+   "tipo": "no",
+   "a": {
+    "valor": "El 45 % se jubiló antes de los 60",
+    "cita": "Forty-five percent retired before age 60."
+   },
+   "b": {
+    "valor": "El 20 % se jubiló antes de los 60",
+    "cita": "El 20 % se jubiló antes de los 60 años."
+   }
+  },
+  {
+   "id": 114,
+   "tipo": "no",
+   "a": {
+    "valor": "La satisfacción laboral se asoció con la intención de quedarse",
+    "cita": "Job satisfaction was related to intention to stay."
+   },
+   "b": {
+    "valor": "La satisfacción laboral baja se asoció con la intención de irse",
+    "cita": "Low job satisfaction predicted turnover intention."
+   }
+  },
+  {
+   "id": 115,
+   "tipo": "no",
+   "a": {
+    "valor": "El ejercicio mejoró el ánimo",
+    "cita": "Exercise improved mood."
+   },
+   "b": {
+    "valor": "El ejercicio no mejoró la memoria de trabajo",
+    "cita": "Exercise did not improve working memory."
+   }
+  },
+  {
+   "id": 116,
+   "tipo": "no",
+   "a": {
+    "valor": "Se propone un modelo de cuatro etapas de la jubilación",
+    "cita": "We propose a four-stage model of retirement."
+   },
+   "b": {
+    "valor": "Se proponen seis fases de la jubilación",
+    "cita": "Atchley described six phases of retirement."
+   }
+  },
+  {
+   "id": 117,
+   "tipo": "no",
+   "a": {
+    "valor": "El sentido se correlacionó con la esperanza",
+    "cita": "Meaning in life correlated with hope (r = .52)."
+   },
+   "b": {
+    "valor": "El sentido predijo la esperanza un año después",
+    "cita": "Meaning in life predicted hope one year later."
+   }
+  },
+  {
+   "id": 118,
+   "tipo": "no",
+   "a": {
+    "valor": "La escala mostró validez convergente con la satisfacción vital",
+    "cita": "The scale converged with life satisfaction (r = .55)."
+   },
+   "b": {
+    "valor": "La escala no mostró diferencias por edad",
+    "cita": "Scale scores did not vary by age."
+   }
+  },
+  {
+   "id": 119,
+   "tipo": "no",
+   "a": {
+    "valor": "Los inmigrantes tuvieron peor salud mental en España",
+    "cita": "Immigrants in Spain had poorer mental health."
+   },
+   "b": {
+    "valor": "Los inmigrantes tuvieron mejor salud mental en Canadá",
+    "cita": "Immigrants in Canada had better mental health than natives."
+   }
+  },
+  {
+   "id": 120,
+   "tipo": "no",
+   "a": {
+    "valor": "El apoyo social moderó el efecto del estrés",
+    "cita": "Social support moderated the effect of stress on depression."
+   },
+   "b": {
+    "valor": "El estrés aumentó la depresión",
+    "cita": "Stress was associated with higher depression."
+   }
+  },
+  {
+   "id": 121,
+   "tipo": "no",
+   "a": {
+    "valor": "El propósito bajó con los años de seguimiento en mayores de 80",
+    "cita": "Purpose declined over follow-up in the oldest old."
+   },
+   "b": {
+    "valor": "El propósito es estable en la mediana edad",
+    "cita": "Purpose was stable during midlife."
+   }
+  },
+  {
+   "id": 122,
+   "tipo": "no",
+   "a": {
+    "valor": "La lectura en papel mejoró la comprensión",
+    "cita": "Paper reading led to better comprehension."
+   },
+   "b": {
+    "valor": "La comprensión fue peor en pantalla",
+    "cita": "Comprehension was lower when reading on screens."
+   }
+  },
+  {
+   "id": 123,
+   "tipo": "no",
+   "a": {
+    "valor": "La meditación redujo la presión arterial",
+    "cita": "Meditation lowered systolic blood pressure."
+   },
+   "b": {
+    "valor": "La meditación se practica en muchas tradiciones",
+    "cita": "Meditation is practiced in many traditions."
+   }
+  }
+ ],
+ "reserva": [
+  {
+   "id": 200,
+   "tipo": "si",
+   "a": {
+    "valor": "El té verde mejoró la atención",
+    "cita": "Green tea improved sustained attention (d = 0.41)."
+   },
+   "b": {
+    "valor": "El té verde no mejoró la atención",
+    "cita": "Green tea had no effect on attention relative to placebo."
+   }
+  },
+  {
+   "id": 201,
+   "tipo": "si",
+   "a": {
+    "valor": "La extraversión se asoció con mayor propósito",
+    "cita": "Extraversion was positively related to purpose in life (r = .29)."
+   },
+   "b": {
+    "valor": "La extraversión no se relacionó con el propósito",
+    "cita": "La extraversión no se relacionó de forma significativa con el propósito (r = .03)."
+   }
+  },
+  {
+   "id": 202,
+   "tipo": "si",
+   "a": {
+    "valor": "Los solteros informaron de menos soledad que los casados",
+    "cita": "Single adults reported lower loneliness than married adults."
+   },
+   "b": {
+    "valor": "Los solteros se sintieron más solos que los casados",
+    "cita": "Las personas solteras mostraron mayor soledad que las casadas (p < .01)."
+   }
+  },
+  {
+   "id": 203,
+   "tipo": "si",
+   "a": {
+    "valor": "La escala fue invariante entre hombres y mujeres",
+    "cita": "Scalar invariance across gender was supported."
+   },
+   "b": {
+    "valor": "La escala no fue invariante entre hombres y mujeres",
+    "cita": "La invarianza escalar entre hombres y mujeres no se cumplió (ΔCFI = .024)."
+   }
+  },
+  {
+   "id": 204,
+   "tipo": "si",
+   "a": {
+    "valor": "La terapia en grupo fue más eficaz que la individual",
+    "cita": "Group therapy outperformed individual therapy."
+   },
+   "b": {
+    "valor": "La terapia individual fue más eficaz que la de grupo",
+    "cita": "Individual therapy yielded larger improvements than group therapy."
+   }
+  },
+  {
+   "id": 205,
+   "tipo": "si",
+   "a": {
+    "valor": "Las siestas largas aumentaron el riesgo cardiovascular",
+    "cita": "Long naps were associated with higher cardiovascular risk (HR = 1.34)."
+   },
+   "b": {
+    "valor": "Las siestas largas no se asociaron con riesgo cardiovascular",
+    "cita": "No association was found between long naps and cardiovascular risk."
+   }
+  },
+  {
+   "id": 206,
+   "tipo": "si",
+   "a": {
+    "valor": "El bilingüismo retrasó la aparición de la demencia",
+    "cita": "Bilingualism delayed the onset of dementia by four years."
+   },
+   "b": {
+    "valor": "El bilingüismo no cambió la edad de aparición de la demencia",
+    "cita": "Age at onset of dementia did not differ between bilinguals and monolinguals."
+   }
+  },
+  {
+   "id": 207,
+   "tipo": "si",
+   "a": {
+    "valor": "El sentido de la vida disminuyó durante la pandemia",
+    "cita": "Meaning in life decreased during the COVID-19 pandemic."
+   },
+   "b": {
+    "valor": "El sentido de la vida aumentó durante la pandemia",
+    "cita": "Participants reported higher meaning in life during the pandemic than before it."
+   }
+  },
+  {
+   "id": 208,
+   "tipo": "no",
+   "a": {
+    "valor": "Los jóvenes tuvieron menos sentido de la vida que los mayores",
+    "cita": "Younger adults reported lower meaning than older adults."
+   },
+   "b": {
+    "valor": "Los mayores tuvieron más sentido de la vida que los jóvenes",
+    "cita": "Los mayores obtuvieron puntuaciones más altas en sentido que los jóvenes."
+   }
+  },
+  {
+   "id": 209,
+   "tipo": "no",
+   "a": {
+    "valor": "La falta de apoyo aumentó el agotamiento",
+    "cita": "Lack of support was associated with higher burnout."
+   },
+   "b": {
+    "valor": "El apoyo protegió del agotamiento",
+    "cita": "Social support protected against burnout."
+   }
+  },
+  {
+   "id": 210,
+   "tipo": "no",
+   "a": {
+    "valor": "El 62 % completó el programa",
+    "cita": "Sixty-two percent of participants completed the program."
+   },
+   "b": {
+    "valor": "El 88 % completó el programa",
+    "cita": "Completion rate was 88%."
+   }
+  },
+  {
+   "id": 211,
+   "tipo": "no",
+   "a": {
+    "valor": "La escala tuvo buen ajuste en Chile",
+    "cita": "The scale showed good fit in the Chilean sample."
+   },
+   "b": {
+    "valor": "La escala tuvo mal ajuste en Japón",
+    "cita": "Model fit was poor in the Japanese sample."
+   }
+  },
+  {
+   "id": 212,
+   "tipo": "no",
+   "a": {
+    "valor": "El voluntariado se asoció con más propósito",
+    "cita": "Volunteering was associated with greater purpose."
+   },
+   "b": {
+    "valor": "El voluntariado no se asoció con los ingresos",
+    "cita": "Volunteering was unrelated to income."
+   }
+  },
+  {
+   "id": 213,
+   "tipo": "no",
+   "a": {
+    "valor": "La intervención breve tuvo efecto a corto plazo",
+    "cita": "The brief intervention had short-term effects."
+   },
+   "b": {
+    "valor": "La intervención breve no tuvo efecto al cabo de un año",
+    "cita": "Effects were not maintained at one-year follow-up."
+   }
+  },
+  {
+   "id": 214,
+   "tipo": "no",
+   "a": {
+    "valor": "El propósito se midió con la escala de Ryff",
+    "cita": "Purpose was measured with the Ryff scale."
+   },
+   "b": {
+    "valor": "El propósito se midió con el PIL",
+    "cita": "Purpose was measured with the Purpose in Life test."
+   }
+  },
+  {
+   "id": 215,
+   "tipo": "no",
+   "a": {
+    "valor": "La espiritualidad se asoció con el bienestar en enfermos de cáncer",
+    "cita": "Spirituality was associated with well-being in cancer patients."
+   },
+   "b": {
+    "valor": "La espiritualidad no se asoció con el bienestar en estudiantes sanos",
+    "cita": "Spirituality was not related to well-being in healthy students."
+   }
+  },
+  {
+   "id": 216,
+   "tipo": "no",
+   "a": {
+    "valor": "El optimismo medió entre el propósito y la salud",
+    "cita": "Optimism mediated the link between purpose and health."
+   },
+   "b": {
+    "valor": "El propósito se asoció con la salud",
+    "cita": "Purpose in life was associated with better health."
+   }
+  },
+  {
+   "id": 217,
+   "tipo": "no",
+   "a": {
+    "valor": "La ansiedad ante la muerte bajó con la edad",
+    "cita": "Death anxiety declined with age."
+   },
+   "b": {
+    "valor": "Los mayores temían menos a la muerte",
+    "cita": "Older adults reported less fear of death."
+   }
+  },
+  {
+   "id": 218,
+   "tipo": "no",
+   "a": {
+    "valor": "Los participantes valoraron bien el programa",
+    "cita": "Participants rated the program favorably."
+   },
+   "b": {
+    "valor": "El programa costó menos de lo previsto",
+    "cita": "The program cost less than expected."
+   }
+  },
+  {
+   "id": 219,
+   "tipo": "no",
+   "a": {
+    "valor": "La correlación fue pequeña",
+    "cita": "The correlation between hope and purpose was small (r = .18)."
+   },
+   "b": {
+    "valor": "La correlación fue grande",
+    "cita": "Hope and purpose were strongly correlated (r = .64)."
+   }
+  },
+  {
+   "id": 220,
+   "tipo": "no",
+   "a": {
+    "valor": "La prejubilación se asoció con peor salud mental",
+    "cita": "Early retirement was associated with poorer mental health."
+   },
+   "b": {
+    "valor": "Jubilarse a la edad habitual no empeoró la salud mental",
+    "cita": "Retiring at the statutory age was not associated with poorer mental health."
+   }
+  },
+  {
+   "id": 221,
+   "tipo": "no",
+   "a": {
+    "valor": "Se necesita más investigación con mayores",
+    "cita": "Further research with older adults is needed."
+   },
+   "b": {
+    "valor": "El estudio incluyó a 500 mayores",
+    "cita": "The study included 500 older adults."
+   }
+  },
+  {
+   "id": 222,
+   "tipo": "no",
+   "a": {
+    "valor": "El sentido y la búsqueda de sentido son constructos distintos",
+    "cita": "Presence and search are distinct constructs."
+   },
+   "b": {
+    "valor": "La presencia y la búsqueda se correlacionaron negativamente",
+    "cita": "Presence and search were negatively correlated (r = −.21)."
+   }
+  },
+  {
+   "id": 223,
+   "tipo": "no",
+   "a": {
+    "valor": "Quienes hacían ejercicio tenían menos dolor",
+    "cita": "Exercisers reported less pain."
+   },
+   "b": {
+    "valor": "El sedentarismo se asoció con más dolor",
+    "cita": "Sedentary behavior was associated with more pain."
+   }
+  }
+ ]
+}

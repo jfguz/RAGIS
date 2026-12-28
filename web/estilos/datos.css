@@ -1,0 +1,62 @@
+/* RAGIS · análisis de datos: variables, formularios de análisis y gráficas. */
+.grafica { margin: 0; padding: .9rem 1rem; border: 1px solid var(--borde); border-radius: var(--radio); background: var(--panel); min-width: 0; }
+.grafica figcaption { display: flex; justify-content: space-between; align-items: center; gap: .5rem; font-weight: 650; margin-bottom: .4rem; }
+.graficas { display: grid; gap: .9rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); margin-top: 1rem; }
+.graficas > :only-child { max-width: 800px; }
+.lienzo-grafica { min-height: 60px; } .dibujo { display: block; max-width: 100%; } .dibujo.ancho { max-width: none; } .lienzo-grafica:has(> .ancho) { overflow-x: auto; }
+.dibujo text { font-size: 12px; fill: var(--tenue); font-variant-numeric: tabular-nums; }
+.dibujo .fin { text-anchor: end; } .dibujo .medio { text-anchor: middle; } .dibujo .fuerte, .dibujo .caja-camino + text { fill: var(--texto); font-weight: 600; } .dibujo .nombre-eje { fill: var(--texto); }
+.dibujo { --serie: light-dark(#257de0, #338ced); --polo-mas: light-dark(#257de0, #338ced); --polo-menos: light-dark(#ec4647, #eb6263); --neutro: light-dark(#efefef, #383838); }
+.dibujo .serie { fill: var(--serie); } .dibujo .anillo { stroke: var(--panel); stroke-width: 2px; }
+.dibujo .blanco { fill: transparent; } .dibujo .reja { stroke: var(--borde); stroke-width: 1px; } .dibujo .eje { stroke: var(--borde-fuerte); stroke-width: 1px; }
+.dibujo .trazo { stroke: var(--serie); stroke-width: 2px; stroke-linecap: round; } .dibujo .recta { stroke: var(--texto); stroke-width: 2px; }
+.dibujo .referencia { stroke: var(--tenue); stroke-width: 1.5px; stroke-dasharray: 6 4; }
+.dibujo .punto { fill: var(--serie); fill-opacity: .6; } .dibujo .punto.muchos { fill-opacity: .35; } .dibujo .punto:hover { fill-opacity: 1; }
+.dibujo .linea { fill: none; stroke: var(--serie); stroke-width: 2px; stroke-linejoin: round; stroke-linecap: round; } .dibujo .linea.s1 { stroke: var(--muy-tenue); }
+.dibujo .punta { fill: var(--serie); stroke: var(--panel); stroke-width: 2px; } .dibujo .punta.s1 { fill: var(--muy-tenue); }
+.dibujo .t1 { --serie: var(--texto); } .dibujo .t2 { --serie: var(--polo-menos); } .dibujo .t3 { --serie: light-dark(#1b7f5c, #4cc79a); } .dibujo .t4 { --serie: light-dark(#8a4fd0, #b58af0); } .dibujo .t5 { --serie: var(--tenue); }
+.dibujo .linea.t1 { stroke-dasharray: 9 5; } .dibujo .linea.t2 { stroke-dasharray: 2 5; } .dibujo .linea.t3 { stroke-dasharray: 12 4 2 4; } .dibujo .linea.t4 { stroke-dasharray: 5 3; } .dibujo .linea.t5 { stroke-dasharray: 14 3 2 3 2 3; }
+.dibujo .banda { fill: var(--serie); fill-opacity: .14; } .dibujo .borde-banda { stroke-width: 1px; stroke-dasharray: 4 3; }
+.dibujo .caja-camino { fill: var(--panel-2); stroke: var(--borde-fuerte); stroke-width: 1px; }
+.dibujo .factor { stroke: var(--serie); stroke-width: 1.5px; } .dibujo .fondo-rotulo { fill: var(--panel); } .dibujo .fina { stroke-width: 1.25px; } .dibujo .curva { stroke: var(--tenue); stroke-width: 1.5px; stroke-dasharray: 5 4; } .dibujo .floja { opacity: .5; }
+.dibujo .diagonal, .dibujo .mas0, .dibujo .menos0 { fill: var(--neutro); }
+.dibujo .mas1 { fill: color-mix(in oklab, var(--polo-mas) 18%, var(--neutro)); } .dibujo .mas2 { fill: color-mix(in oklab, var(--polo-mas) 38%, var(--neutro)); } .dibujo .mas3 { fill: color-mix(in oklab, var(--polo-mas) 58%, var(--neutro)); }
+.dibujo .mas4 { fill: color-mix(in oklab, var(--polo-mas) 80%, var(--neutro)); } .dibujo .mas5 { fill: var(--polo-mas); }
+.dibujo .menos1 { fill: color-mix(in oklab, var(--polo-menos) 18%, var(--neutro)); } .dibujo .menos2 { fill: color-mix(in oklab, var(--polo-menos) 38%, var(--neutro)); } .dibujo .menos3 { fill: color-mix(in oklab, var(--polo-menos) 58%, var(--neutro)); }
+.dibujo .menos4 { fill: color-mix(in oklab, var(--polo-menos) 80%, var(--neutro)); } .dibujo .menos5 { fill: var(--polo-menos); }
+.dibujo .polo + text { fill: var(--texto); } .dibujo .polo + text.sobre { fill: #ffffff; }
+.marca-dato { outline: none; } .marca-dato:hover .serie, .marca-dato:focus-visible .serie { filter: brightness(1.12); } .marca-dato:hover .blanco, .marca-dato:focus-visible .blanco { fill: var(--acento-suave); fill-opacity: .55; }
+.leyenda-grafica { display: flex; gap: 1rem; font-size: .84rem; color: var(--tenue); margin: .3rem 0 0; } .clave::before { content: ""; display: inline-block; width: 16px; height: 3px; border-radius: 2px; margin-right: .4rem; vertical-align: middle; background: light-dark(#257de0, #338ced); } .clave.s1::before { background: var(--muy-tenue); }
+#dice-grafica { position: fixed; z-index: 300; max-width: min(320px, 90vw); padding: .35rem .6rem; border-radius: 8px; background: var(--texto); color: var(--panel); font-size: .82rem; pointer-events: none; box-shadow: var(--sombra-2); }
+
+.tabla-variables td { vertical-align: top; } .tabla-variables .nombre-variable { font-weight: 650; } .tabla-variables select { min-width: 8.5rem; }
+.frecuencias { display: flex; flex-wrap: wrap; gap: .25rem .4rem; max-width: 24rem; } .frecuencias span { font-size: .8rem; padding: .05rem .45rem; border: 1px solid var(--borde); border-radius: 20px; }
+.tabla-variables tr.identifica td:first-child { box-shadow: inset 3px 0 0 var(--aviso); }
+.elegir-analisis h3 { margin: 1.1rem 0 .5rem; } .elegir-analisis .rejilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
+.tarjeta-analisis { display: block; padding: .8rem .95rem; border: 1px solid var(--borde); border-radius: var(--radio); background: var(--panel); color: var(--texto); }
+.tarjeta-analisis:hover { border-color: var(--acento); text-decoration: none; } .tarjeta-analisis strong { display: block; } .tarjeta-analisis span { display: block; color: var(--tenue); font-size: .86rem; margin-top: .15rem; }
+.rol { margin-bottom: 1.1rem; } .rol > span, .rol > label > span { font-weight: 600; } .rol small { display: block; color: var(--tenue); font-weight: 400; }
+.rol .lista-elegir { margin-top: .35rem; max-height: 22rem; } .rol .filtra-items { display: block; margin-top: .35rem; max-width: 16rem; } .rol > button.enlace { margin-top: .4rem; font-weight: 500; color: var(--acento); } .rol .lista-elegir .en-linea { gap: .5rem; } .rol .al-reves { margin-left: auto; flex: none; font-size: .82rem; color: var(--tenue); }
+.lista-elegir .fila-item { display: flex; align-items: center; gap: .6rem; } .lista-elegir .fila-item > label:first-child, .lista-elegir .fila-item > span:first-child { flex: 1; min-width: 0; } .lista-elegir .fila-item select { width: auto; padding-block: .2rem; margin-block: .15rem; max-width: 11rem; flex: none; }
+.factores { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .4rem 0; } .factores input { width: 11rem; }
+.resultado .lectura-analisis { font-size: 1.05rem; } .resultado .lectura-analisis p { margin: .35rem 0; }
+.frase-apa { display: flex; gap: .7rem; align-items: center; justify-content: space-between; margin-top: .9rem; padding: .7rem .9rem; border-radius: 10px; background: var(--fondo-2); font-size: .94rem; }
+/* aquí las letras son símbolos: β no es B ni a es A */
+.resultado .tabla th { text-transform: none; letter-spacing: 0; font-size: .8rem; color: var(--tenue); } .resultado .tabla tbody th { position: static; background: none; color: var(--texto); font-size: inherit; font-weight: 500; }
+.resultado .tabla-caja { margin-top: .4rem; } .resultado .tabla td, .resultado .tabla th { white-space: nowrap; } .resultado .tabla td:first-child, .resultado .tabla th:first-child { white-space: normal; min-width: 9rem; } .resultado h3 { margin-top: 1.3rem; }
+.supuestos { list-style: none; padding: 0; margin: .5rem 0 0; } .supuestos li { display: flex; gap: .55rem; padding: .35rem 0; align-items: flex-start; } .supuestos .ico { margin-top: 2px; color: var(--ok); } .supuestos .mirar .ico { color: var(--aviso); }
+#meta-resultado .tabla th, #meta-tabla th { text-transform: none; letter-spacing: 0; font-size: .8rem; }
+.tabla-conjunta th { text-transform: none; letter-spacing: 0; font-size: .85rem; } .tabla-conjunta td { vertical-align: top; min-width: 11rem; } .tabla-conjunta blockquote { margin: .4rem 0 0; padding-left: .6rem; border-left: 2px solid var(--borde-fuerte); font-size: .86rem; color: var(--tenue); }
+.tabla-conjunta .parte { font-weight: 650; }
+.partes-paquete { display: grid; gap: .5rem; align-content: start; }
+.archivos-paquete { list-style: none; padding: 0; margin: .4rem 0 0; } .archivos-paquete li { display: grid; grid-template-columns: minmax(12rem, 2fr) 3fr auto; gap: .3rem .9rem; padding: .3rem 0; border-top: 1px solid var(--borde); } .archivos-paquete code { overflow-wrap: anywhere; justify-self: start; align-self: start; }
+.guion-caja { max-height: 26rem; overflow: auto; padding: .8rem; border-radius: 10px; background: var(--fondo-2); font-size: .8rem; white-space: pre; }
+@media (max-width: 700px) {
+  .tabla-variables td.cifra { text-align: left; color: var(--tenue); font-size: .86rem; } .tabla-variables .nada { display: none; }
+  .archivos-paquete li { grid-template-columns: minmax(0, 1fr) auto; } .archivos-paquete code { grid-column: 1 / -1; }
+  .frase-apa { flex-direction: column; align-items: flex-start; }
+  .tabla-variables, .tabla-variables tbody, .tabla-variables tr, .tabla-variables td { display: block; } .tabla-variables thead { display: none; } .tabla-variables tr { padding: .7rem .8rem; border-bottom: 1px solid var(--borde); } .tabla-variables td { border: 0; padding: .15rem 0; }
+}
+.armar-modelo { display: grid; gap: .6rem; margin: .5rem 0 .8rem; padding: .8rem .9rem; border: 1px solid var(--borde); border-radius: var(--radio); background: var(--fondo-2); } .armar-modelo .lista-elegir { max-height: 13rem; margin-top: .25rem; background: var(--panel); }
+.armar-modelo .campos { display: flex; flex-wrap: wrap; gap: .6rem .9rem; } .armar-modelo .campos label { flex: 1 1 12rem; min-width: 0; } .rol textarea.codigo { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .9rem; }
+.libres .tabla th { text-transform: none; letter-spacing: 0; } .libres summary { cursor: pointer; font-weight: 600; } .libres .tabla-caja { margin-top: .5rem; } .libres td:not(:first-child), .libres th:not(:first-child) { text-align: center; }

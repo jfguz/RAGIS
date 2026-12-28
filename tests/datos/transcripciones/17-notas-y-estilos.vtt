@@ -1,0 +1,19 @@
+WEBVTT - Entrevista de prueba
+
+STYLE
+::cue { color: white }
+
+REGION
+id:abajo
+
+NOTE Revisado a mano
+y esta línea también es nota
+
+intro
+01:00.000 --> 01:02.500 region:abajo
+NOTE que esto lo dice alguien.
+
+NOTE
+
+02:00.000 --> 02:04.000
+<c.gris>Con minutos</c> <b>solo</b>.

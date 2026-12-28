@@ -1,0 +1,25 @@
+name: Bases externas (semanal)
+
+# Una vez por semana comprueba que OpenAlex, Crossref, PubMed, Europe PMC, DOAJ, arXiv y doi.org siguen respondiendo
+# como RAGIS espera. Si cambian una API o un cupo, esta prueba falla y se abre la alarma antes que los usuarios.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  red:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Pruebas en vivo contra las bases reales
+        env:
+          RAGIS_PRUEBAS_RED: "1"
+        run: cargo test --release --test red -- --test-threads=1
+      - name: Estado de cada base
+        run: cargo run --release -- fuentes

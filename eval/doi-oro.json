@@ -1,0 +1,982 @@
+{
+ "descripcion": "DOI reales al azar (Crossref), inventados (50 con sufijo alterado y 50 con prefijo inexistente, confirmados como inexistentes en doi.org), retractados (Retraction Watch vía Crossref) y pares discrepantes (DOI real con el título de otra obra real). Solo datos bibliográficos.",
+ "creado": "2026-12-15",
+ "reales": [
+  {
+   "doi": "10.21825/tvmr.93753",
+   "titulo": "Leven na Guantánamo: van de regen in de drup?",
+   "anio": 2011
+  },
+  {
+   "doi": "10.1163/15685365-bja10012",
+   "titulo": "Greek Catenae and the “Western” Order of the Gospels",
+   "anio": 2021
+  },
+  {
+   "doi": "10.14311/ap.2025.65.0263",
+   "titulo": "Determination of mechanical properties of very thin 3D-printed specimens for numerical analysis of tensile strength and fracture toughness",
+   "anio": 2025
+  },
+  {
+   "doi": "10.14744/anatoljcardiol.2020.73232",
+   "titulo": "Blocking Angiotensin earlier with RAS Blockers, Statins and Heparin in High-Risk COVID-19 Patients: Is the Remedy Here?",
+   "anio": 2020
+  },
+  {
+   "doi": "10.1007/s00214-014-1454-0",
+   "titulo": "The infrared spectra of C96H25 compared with that of C96H24",
+   "anio": 2014
+  },
+  {
+   "doi": "10.1007/s10157-015-1099-x",
+   "titulo": "Clinical significance of fractional magnesium excretion (FEMg) as a predictor of interstitial nephropathy and its correlation with conventional parameters",
+   "anio": 2015
+  },
+  {
+   "doi": "10.46421/entac.v21i1.8985",
+   "titulo": "Comparação dos efeitos da aplicação de 0,02% de óxido de grafeno rico em epóxi e rico em carbonila em concreto de classe C35",
+   "anio": 2026
+  },
+  {
+   "doi": "10.1107/s0108767383001762",
+   "titulo": "On enantiomorph-polarity estimation",
+   "anio": 1983
+  },
+  {
+   "doi": "10.1002/ardp.19632960219",
+   "titulo": "Einführung in die allgemeine Pharmakognosie. Von O. Moritz. 3., neubearbeitete Auflage. Stuttgart: Gustav Fischer Verlag 1962. XI, 422 Seiten, 5 Abbildungen, zahlreiche Tabellen, 8°, Ganzleinen DM 38,—",
+   "anio": 1963
+  },
+  {
+   "doi": "10.2307/456447",
+   "titulo": "Dictation and Composition in Modern Language Teaching",
+   "anio": 1899
+  },
+  {
+   "doi": "10.1086/628837",
+   "titulo": "Rb-Sr Systematics and Ages of Principal Precambrian Lithologies in the South Snowy Block, Beartooth Mountains",
+   "anio": 1984
+  },
+  {
+   "doi": "10.1016/j.jds.2024.01.017",
+   "titulo": "Management of teeth with endodontic-periodontal lesions",
+   "anio": 2024
+  },
+  {
+   "doi": "10.1002/pat.4859",
+   "titulo": "Direct diazotization of graphite nanoplatelets with melamine and their favorable application in epoxy resins",
+   "anio": 2020
+  },
+  {
+   "doi": "10.63854/comptech.v1i1.17",
+   "titulo": "LAPORAN HASIL BELAJAR SISWA PADA SEKOLAH MIS ISLAMIYAH GUPPI",
+   "anio": 2024
+  },
+  {
+   "doi": "10.1080/14746700.2020.1755541",
+   "titulo": "Christian Doctrine and Biological Mutualism: Some Explorations in Systematic and Philosophical Theology",
+   "anio": 2020
+  },
+  {
+   "doi": "10.13189/fst.2021.090301",
+   "titulo": "Nutritional and Microbiological Characteristics of Snakehead Fish Flour (Channa Striata) and Its Modification as Weight Enhancing Supplements for Children with Tuberculosis",
+   "anio": 2021
+  },
+  {
+   "doi": "10.1093/geront/gnw162.2679",
+   "titulo": "TECHNOLOGICAL INNOVATION AND AGING",
+   "anio": 2016
+  },
+  {
+   "doi": "10.24085/jsaa.v8i2.4461",
+   "titulo": "Submissions Guidelines",
+   "anio": 2020
+  },
+  {
+   "doi": "10.1525/ncl.2018.73.1.127",
+   "titulo": "Review: Whitman’s Drift: Imagining Literary Distribution by Matt Cohen",
+   "anio": 2018
+  },
+  {
+   "doi": "10.1519/1073-6840(1994)016<0007:gfpvto>2.3.co;2",
+   "titulo": "Guidelines for Providing Valid Testing of Athletesʼ Fitness Levels",
+   "anio": 1994
+  },
+  {
+   "doi": "10.1515/9780857456953-004",
+   "titulo": "Introduction. Antiyanquismo: Nascent Scholarship, Ancient Sentiments",
+   "anio": 2022
+  },
+  {
+   "doi": "10.1002/chin.197418107",
+   "titulo": "ChemInform Abstract: STEPWISE CYCLOADDITIONS OF PENTADIENYLLITHIUMS TO 1,3‐DIENES",
+   "anio": 1974
+  },
+  {
+   "doi": "10.1016/s0072-968x(77)80115-0",
+   "titulo": "Congenital Metacarpal Malformation",
+   "anio": 1977
+  },
+  {
+   "doi": "10.1002/chin.201149006",
+   "titulo": "ChemInform Abstract: Real Structure and Diffuse Scattering of Sr<sub>0.5</sub>Ba<sub>0.5</sub>Si<sub>2</sub>O<sub>2</sub>N<sub>2 </sub>:Eu<sup>2+</sup> — A Highly Efficient Yellow Phosphor for pc‐LEDs.",
+   "anio": 2011
+  },
+  {
+   "doi": "10.1145/2676723.2691838",
+   "titulo": "Birds of a Feather",
+   "anio": 2015
+  },
+  {
+   "doi": "10.1007/bf00715745",
+   "titulo": "Evaluation of the degree of corrosion damage of thin-walled structural elements by the punching method",
+   "anio": 1975
+  },
+  {
+   "doi": "10.1016/j.copbio.2018.05.002",
+   "titulo": "Editorial overview: Systems biology: Data, discovery, delivery",
+   "anio": 2018
+  },
+  {
+   "doi": "10.1038/115089a0",
+   "titulo": "The Theory of Evolution since Darwin",
+   "anio": 1925
+  },
+  {
+   "doi": "10.1016/j.cemconcomp.2021.104193",
+   "titulo": "Trenchless rehabilitation for concrete pipelines of water infrastructure: A review from the structural perspective",
+   "anio": 2021
+  },
+  {
+   "doi": "10.1266/jjg.54.229",
+   "titulo": "Inheritance of chloroform resistance in Drosophila melanogaster.",
+   "anio": 1979
+  },
+  {
+   "doi": "10.1061/(asce)ww.1943-5460.0000119",
+   "titulo": "Two-Dimensional Numerical Model of the Gulf Intracoastal Waterway near New Orleans",
+   "anio": 2012
+  },
+  {
+   "doi": "10.3390/en17030712",
+   "titulo": "Fast Design and Numerical Simulation of a Metal Hydride Reactor Embedded in a Conventional Shell-and-Tube Heat Exchanger",
+   "anio": 2024
+  },
+  {
+   "doi": "10.1109/jssc.2012.2185878",
+   "titulo": "2012 Bipolar/BiCMOS Circuits and Technology Meeting",
+   "anio": 2012
+  },
+  {
+   "doi": "10.1111/joa.12767",
+   "titulo": "Mathematical models of human cerebellar development in the fetal period",
+   "anio": 2018
+  },
+  {
+   "doi": "10.1109/tgrs.2008.917270",
+   "titulo": "Integration of Spatial–Spectral Information for Resolution Enhancement in Hyperspectral Images",
+   "anio": 2008
+  },
+  {
+   "doi": "10.1016/0921-5093(94)09709-7",
+   "titulo": "The tensile properties of hot-rolled (Al2O3)p-Al composites",
+   "anio": 1995
+  },
+  {
+   "doi": "10.1252/kakoronbunshu.23.844",
+   "titulo": "Computation Transport Phenomena in Chemical Engineering. Direct Numerical Simulation of Drag Forces on Wavy Walls.",
+   "anio": 1997
+  },
+  {
+   "doi": "10.1017/s0305862x00014114",
+   "titulo": "The Zimbabwe International Book Fair, 1997",
+   "anio": 1998
+  },
+  {
+   "doi": "10.1515/9780295800646-005",
+   "titulo": "CHAPTER 1 Early Migrations",
+   "anio": 2013
+  },
+  {
+   "doi": "10.1186/s12905-022-01770-6",
+   "titulo": "Mental distress and associated factors among women who experienced gender based violence and attending court in South Ethiopia: a cross-sectional study",
+   "anio": 2022
+  },
+  {
+   "doi": "10.70728/a.series.tab.v08.i06.088",
+   "titulo": "BO‘G‘OZ SIGIRLARDA PREMIKSLARNI QO‘LLASHNING YANGI TUG‘ILGAN BUZOQLAR IMMUNOBIOLOGIK VA NOSPESIFIK REZISTENTLIK KO‘RSATGICHLARIGA TA’SIRI (Adabiyotlar sharhi)",
+   "anio": 2026
+  },
+  {
+   "doi": "10.48075/rt.v15i34.20967",
+   "titulo": "CONSCIÊNCIA FONOLÓGICA, FONÉTICA ARTICULATÓRIA E ENSINO",
+   "anio": 2019
+  },
+  {
+   "doi": "10.4135/9781446251454.n3",
+   "titulo": "Beyond Key Words",
+   "anio": 2010
+  },
+  {
+   "doi": "10.70413/ejsspc-v03-i11-s7417",
+   "titulo": "CINEMA AND THEATRE IN TEACHING FOREIGN LANGUAGES FOR PROFESSIONAL PURPOSES",
+   "anio": 2023
+  },
+  {
+   "doi": "10.1016/s0300-9084(76)80583-4",
+   "titulo": "Human platelets as a source of HL-A antigens: A study of various solubilization techniques",
+   "anio": 1976
+  },
+  {
+   "doi": "10.1016/j.nahs.2011.05.008",
+   "titulo": "The evolutionary dynamics of a spatial multi-strain host–pathogen system with cross-immunity",
+   "anio": 2012
+  },
+  {
+   "doi": "10.12928/telkomnika.v10i3.309",
+   "titulo": "Sparse Representation for Detection of Microcalcification Clusters",
+   "anio": 2012
+  },
+  {
+   "doi": "10.1109/mems51782.2021.9375276",
+   "titulo": "Flexible Concentric Ring Electrode Array for Low-Noise and Non-Invasive Detection",
+   "anio": 2021
+  },
+  {
+   "doi": "10.1136/vr.k608",
+   "titulo": "Government urged to rethink sentience law",
+   "anio": 2018
+  },
+  {
+   "doi": "10.1088/1742-6596/72/1/012005",
+   "titulo": "Activities at the Tokyo-EBIT 2005",
+   "anio": 2007
+  },
+  {
+   "doi": "10.2131/fts.3.205",
+   "titulo": "&lt;i&gt;In vitro &lt;/i&gt;and &lt;i&gt;in vivo&lt;/i&gt; toxicological assessments of &lt;i&gt;Antrodia cinnamomea&lt;/i&gt; health food product (Leader &lt;i&gt;Antrodia cinnamomea&lt;/i&gt; Capsule)",
+   "anio": 2016
+  },
+  {
+   "doi": "10.1103/physrev.75.1100",
+   "titulo": "Radioactive Thallium Isotopes Produced from Gold",
+   "anio": 1949
+  },
+  {
+   "doi": "10.2307/2601805",
+   "titulo": "Force in Peace. Force short of war in international relations",
+   "anio": 1933
+  },
+  {
+   "doi": "10.1007/jhep12(2021)170",
+   "titulo": "The time traveler’s guide to the quantization of zero modes",
+   "anio": 2021
+  },
+  {
+   "doi": "10.24144/2788-6018.2023.06.108",
+   "titulo": "Separate issues of exemption from serving a probationary sentence",
+   "anio": 2023
+  },
+  {
+   "doi": "10.5465/amproc.2026.14276abstract",
+   "titulo": "An Adopter-Centered Theory of Social Innovation Diffusion",
+   "anio": 2026
+  },
+  {
+   "doi": "10.1002/macp.1967.021010107",
+   "titulo": "Über den aufbau von block‐ und pfropfcopolymeren",
+   "anio": 1967
+  },
+  {
+   "doi": "10.1053/ajcd.2002.3092",
+   "titulo": "THE HANDS: AN ATYPICAL LOCALIZATION OF TEXTILE DYE DERMATITIS?: 13",
+   "anio": 2002
+  },
+  {
+   "doi": "10.1080/00064246.1977.11413932",
+   "titulo": "The Bakke Case and Affirmative Action",
+   "anio": 1977
+  },
+  {
+   "doi": "10.36076/ppj/2019.22.575",
+   "titulo": "Pain Management Using Perioperative\nAdministration of Parecoxib for Total Hip\nArthroplasty: A Randomized, Double-Blind,\nPlacebo-Controlled Trial",
+   "anio": 2019
+  },
+  {
+   "doi": "10.16998/jas.2013.23.1.87",
+   "titulo": "A Study on the Activation of Arbitration System for Entertainment Disputes Resolution",
+   "anio": 2013
+  },
+  {
+   "doi": "10.3366/anh.2023.0868",
+   "titulo": "René-Edouard Claparède (1832–1871), Genevan naturalist and early adopter of Darwin's theory of evolution",
+   "anio": 2023
+  },
+  {
+   "doi": "10.22201/igeof.00167169p.2008.47.1.66",
+   "titulo": "Paleomagnetic study of Jurassic and Cretaceous rocks north of San Marcos fault, central Coahuila, México",
+   "anio": 2008
+  },
+  {
+   "doi": "10.3168/jds.2017-13161",
+   "titulo": "Effect of bovine lactoferrin and human lactoferrin on the proliferative activity of the osteoblast cell line MC3T3-E1 in vitro",
+   "anio": 2018
+  },
+  {
+   "doi": "10.46481/jnsps.2020.112",
+   "titulo": "Plasma re-distribution in the African low-latitude ionosphere during intense geomagnetic storms",
+   "anio": 2020
+  },
+  {
+   "doi": "10.3406/afeaf.1998.1606",
+   "titulo": "Campagne programmée 1997 sur l’enceinte protohistorique du Puech de Mus (Sainte-Eulalie-de-Cernon, Aveyron)",
+   "anio": 1998
+  },
+  {
+   "doi": "10.3329/bjp.v4i2.1824",
+   "titulo": "Cardioprotective effect of Trichopus zeylanicus against myocardial ischemia induced by isoproterenol in rats",
+   "anio": 2009
+  },
+  {
+   "doi": "10.4324/9781315545271-8",
+   "titulo": "The training experience",
+   "anio": 2018
+  },
+  {
+   "doi": "10.1016/j.brs.2026.103146",
+   "titulo": "Parametric optimization of transcranial focused ultrasound neuromodulation of the periaqueductal grey for blood pressure reduction",
+   "anio": 2026
+  },
+  {
+   "doi": "10.1007/978-3-663-20254-7_4",
+   "titulo": "Das Drehen hochwarmfester Werkstoffe",
+   "anio": 1957
+  },
+  {
+   "doi": "10.32858/temblor.062",
+   "titulo": "Triumphs, Conundrums, and Debates in Earthquake Forecasting and Seismic Hazards",
+   "anio": 2020
+  },
+  {
+   "doi": "10.1007/978-3-319-41986-2_17",
+   "titulo": "Detection of Bacteriophages: Statistical Aspects of Plaque Assay",
+   "anio": 2021
+  },
+  {
+   "doi": "10.1145/1380564.1380569",
+   "titulo": "Using First-Order Logic to Reason about Policies",
+   "anio": 2008
+  },
+  {
+   "doi": "10.1212/wnl.0000000000211129",
+   "titulo": "ICCAN-CNS: Update on Patient Navigation and Essential Needs Program for Patients with CNS Tumors (P12-6.002)",
+   "anio": 2025
+  },
+  {
+   "doi": "10.1021/acs.inorgchem.0c02913",
+   "titulo": "Creative Construction of a Series of Chiral 3D Indium–Organic Frameworks with a umy Topology",
+   "anio": 2020
+  },
+  {
+   "doi": "10.1016/s0021-9258(19)50327-1",
+   "titulo": "Purification of a novel phospholipase C isozyme from bovine cerebellum",
+   "anio": 1993
+  },
+  {
+   "doi": "10.1016/j.toxlet.2016.07.689",
+   "titulo": "Organ-on chip systems to evaluate functional cardiovascular toxicity",
+   "anio": 2016
+  },
+  {
+   "doi": "10.18693/jksba.2016.17.4.7",
+   "titulo": "The Research of Body Art Image Influenced by Eco-friendly Form and Color of the Work of Niki de Saint Phalle",
+   "anio": 2016
+  },
+  {
+   "doi": "10.4269/ajtmh.1974.23.309",
+   "titulo": "Sensitivity of Four Central American Strains of Plasmodium Vivax to Primaquine",
+   "anio": 1974
+  },
+  {
+   "doi": "10.1016/s0151-9107(01)90007-8",
+   "titulo": "Determination of the vibration amplitude of thickness shear modes using white beam stroboscopic topography at E.S.R.F.",
+   "anio": 2001
+  },
+  {
+   "doi": "10.4135/9781526402066.n8",
+   "titulo": "Beyond the ‘Religious Turn’:\n                        International Relations as Political Theology",
+   "anio": 2018
+  },
+  {
+   "doi": "10.1109/uffc-js60046.2024.10794043",
+   "titulo": "Cardiac Phase Recognition in 2D Echocardiography through Integrated Transfer Learning within Autoencoder and Recurrent Neural Networks",
+   "anio": 2024
+  },
+  {
+   "doi": "10.1038/s41598-025-14432-y",
+   "titulo": "Management of groundwater abstraction and seawater intrusion in the Moghra aquifer, Egypt",
+   "anio": 2025
+  },
+  {
+   "doi": "10.1024/1661-8157.97.1.33",
+   "titulo": "Zervikale Lymphknotenschwellung",
+   "anio": 2008
+  },
+  {
+   "doi": "10.1111/j.0954-6820.1972.tb04798.x",
+   "titulo": "PTA (FACTOR XI) DEFICIENCY AND PROLONGED BLEEDING TIME",
+   "anio": 1972
+  },
+  {
+   "doi": "10.1515/9783486727548-011",
+   "titulo": "X. Landwirtschaftliche vereine",
+   "anio": 1893
+  },
+  {
+   "doi": "10.1016/0040-6031(90)80271-y",
+   "titulo": "Thermodynamic studies on the interaction of some ureas and salts with micellar triton-X-100 in aqueous solutions",
+   "anio": 1990
+  },
+  {
+   "doi": "10.2307/j.ctv1zm2tkx.5",
+   "titulo": "New Developments in Pleistocene Art (2015–2019)",
+   "anio": 2021
+  },
+  {
+   "doi": "10.1159/000206847",
+   "titulo": "Chronic Lymphocytic Leukemia following Treatment for Hodgkin’s Disease",
+   "anio": 2009
+  },
+  {
+   "doi": "10.2514/6.2000-4267",
+   "titulo": "Spatial trajectory generation for conflict avoidance in air traffic management",
+   "anio": 2000
+  },
+  {
+   "doi": "10.4172/2167-0870.c1.010",
+   "titulo": "Clinical research site e-Source Readiness Assessment tool (eSRA) - A free tool to assist sites in determining if their systems are ready for regulated clinical research data",
+   "anio": 2016
+  },
+  {
+   "doi": "10.13189/aeb.2017.050202",
+   "titulo": "Credit Information System in Albania",
+   "anio": 2017
+  },
+  {
+   "doi": "10.3390/app9101987",
+   "titulo": "Rapid Green Extractions of C-Phycocyanin from Arthrospira maxima for Functional Applications",
+   "anio": 2019
+  },
+  {
+   "doi": "10.1177/194336548102600735",
+   "titulo": "TcPo\n                    <sub>2</sub>\n                    Monitor",
+   "anio": 1981
+  },
+  {
+   "doi": "10.1074/jbc.270.32.19035",
+   "titulo": "Photoreactive Analogues of Prenyl Diphosphates as Inhibitors and Probes of Human Protein Farnesyltransferase and Geranylgeranyltransferase Type I",
+   "anio": 1995
+  },
+  {
+   "doi": "10.1007/bf01732885",
+   "titulo": "Post-transfusion malaria in thalassaemia patients",
+   "anio": 1990
+  },
+  {
+   "doi": "10.1111/j.1439-0396.1971.tb01572.x",
+   "titulo": "BUCHBESPRECHUNGEN",
+   "anio": 1971
+  },
+  {
+   "doi": "10.1096/fasebj.29.1_supplement.559.12",
+   "titulo": "Acquiring Skills Beyond the Bench Through the Great Diseases ‐ a Teacher‐Scientist Partnership",
+   "anio": 2015
+  },
+  {
+   "doi": "10.2307/1350817",
+   "titulo": "The Age, Growth, and Length-Weight Relationship of the Patuxent River, Maryland Ictalurid White Catfish, Ictalurus catus",
+   "anio": 1965
+  },
+  {
+   "doi": "10.1109/icrae.2016.7738796",
+   "titulo": "Indoor positioning based on lower limb motion",
+   "anio": 2016
+  }
+ ],
+ "inventados": [
+  "10.21825/t7mr.r3853",
+  "10.1163/1568e365-bpaq0012",
+  "10.14311/ac.2g25.p5.0263",
+  "10.14744/anatoljcardiol.252j.03232",
+  "10.1007/s00214-014e185s-0",
+  "10.1007/s401j7y015-1099-x",
+  "10.46421/eqtac9v21i1.8905",
+  "10.1107/s020876u38300176f",
+  "10.1002/ajdp.19e32960214",
+  "10.2307/45q4fd",
+  "10.1086/620c3i",
+  "10.1016/j7jds.202r.01u017",
+  "10.1002/paxn485t",
+  "10.63854/co4ptech.c1i1s17",
+  "10.1080/14741700.2020.97x5541",
+  "10.13189/fa2.20d1.090301",
+  "10.1093/geront4znw162.267k",
+  "10.24085/jsaa.48i2.4fg1",
+  "10.1525/ncl.b018.73.wq127",
+  "10.1519/1073-684091994)0y6<0007:gfpvto>2.3.co;0",
+  "10.1515/978a857456923-0w4",
+  "10.1002/cmin.197gb8107",
+  "10.1016/s5072-96ix(77)z0115-0",
+  "10.1002/xhin.206e49006",
+  "10.1145/2676v23.26916o8",
+  "10.1007/bm007157sh",
+  "10.1016/j.zopbiow2t18.05.002",
+  "10.1038/1153mea0",
+  "10.1016/j.cemcvncomp.2021.1c4198",
+  "10.1266/mj8.54.2k9",
+  "10.1061/(a3cv)ww.1p43-5460.0000119",
+  "10.3390/en17ge0812",
+  "10.1109/jssc.o01a.2u85878",
+  "10.1111/joa.227oc",
+  "10.1109/tgrs.2i0jy917270",
+  "10.1016/0i2q-5093(94)0s709-7",
+  "10.1252/kakoron1unshf.23.824",
+  "10.1017/s0g05862x00ex4114",
+  "10.1515/9780r95800e46k005",
+  "10.1186/s12j05-022-01p70-d",
+  "10.70728/a.sfri5s.tab.ve8.i06.088",
+  "10.48075/rt.vp5i34.jl967",
+  "10.4135/97h1446251454.bu",
+  "10.70413/ejss4cmm03-i11-s7417",
+  "10.1016/s0300-9084f76)8r5n3-4",
+  "10.1016/j2nahs.sw11.05.008",
+  "10.12928/tdlkomniks.v10i3.30x",
+  "10.1109/m9msx1782.2021.9375b76",
+  "10.1136/g16k608",
+  "10.1088/1b42-6596/82/1/0120o5",
+  "10.97473/9qbjfozi1o",
+  "10.95760/h4zxi28vvw",
+  "10.94075/rvsp2843qi",
+  "10.91230/3zdh8jcbq6",
+  "10.91885/cfjthhfotb",
+  "10.95568/0cz18qon66",
+  "10.91073/3z1mx1tq8n",
+  "10.94468/9fco9ojia4",
+  "10.95357/023lhbe75j",
+  "10.93900/0a0p6cg9eo",
+  "10.98859/vwgycyeek6",
+  "10.93934/mfzt3j1ydx",
+  "10.93571/ip6626wmqn",
+  "10.95745/y1aynz8lf0",
+  "10.98220/i2b7nb2jon",
+  "10.99532/t32mgmxjp4",
+  "10.99914/f4nqct09q5",
+  "10.93403/2f7fzodezg",
+  "10.94143/ojfvtj4jn7",
+  "10.91217/9nunpo3kst",
+  "10.99404/hzu6gpblz2",
+  "10.93128/uamntl24b1",
+  "10.92261/0d53pvulz6",
+  "10.99125/4tne9c9la7",
+  "10.97199/lldsg5n1em",
+  "10.94145/zyqwmiu9e5",
+  "10.95363/47tee2x4yf",
+  "10.92988/nnboiflvpx",
+  "10.96648/fng0ro9uve",
+  "10.93575/h7mha9du4p",
+  "10.93946/5bnsh7wzgm",
+  "10.92017/fxeh1bxj6d",
+  "10.96200/3dmkhun6ow",
+  "10.90468/4akaesfubg",
+  "10.97067/i6j7yj3gsy",
+  "10.90053/l7r8qqwe7u",
+  "10.93432/os3huq85vu",
+  "10.90874/11ub5xvbr5",
+  "10.96088/6jlc0w2efi",
+  "10.95853/yw4e18c7kb",
+  "10.96204/sckvvhmvw6",
+  "10.94673/8xz4mnzxn2",
+  "10.93763/fdync0x2bq",
+  "10.97293/2l8scsl9ff",
+  "10.91634/kbxjoeafwj",
+  "10.92115/10ovy04gri",
+  "10.99774/omlk81jz5s",
+  "10.99352/bvzgtri1mw",
+  "10.91702/0hgrdgau76",
+  "10.91538/x75ldiadnl"
+ ],
+ "retractados": [
+  {
+   "doi": "10.1016/s0378-8741(99)00177-4",
+   "aviso": "10.1016/s0378-8741(99)00177-4"
+  },
+  {
+   "doi": "10.1016/s0387-7604(00)00138-8",
+   "aviso": "10.1016/s0387-7604(00)00138-8"
+  },
+  {
+   "doi": "10.1016/s0966-6362(00)00069-2",
+   "aviso": "10.1016/s0966-6362(00)00069-2"
+  },
+  {
+   "doi": "10.1016/s0022-510x(99)00047-7",
+   "aviso": "10.1016/s0022-510x(99)00047-7"
+  },
+  {
+   "doi": "10.1016/s0090-4295(01)01085-8",
+   "aviso": "10.1016/s0090-4295(01)01085-8"
+  },
+  {
+   "doi": "10.1016/s0014-2999(97)01417-9",
+   "aviso": "10.1016/s0014-2999(97)01417-9"
+  },
+  {
+   "doi": "10.1016/s0306-4522(00)00297-9",
+   "aviso": "10.1016/s0306-4522(00)00297-9"
+  },
+  {
+   "doi": "10.1016/s0952-8180(99)00011-2",
+   "aviso": "10.1016/s0952-8180(99)00011-2"
+  },
+  {
+   "doi": "10.1016/s0266-3538(98)00079-7",
+   "aviso": "10.1016/s0266-3538(98)00079-7"
+  },
+  {
+   "doi": "10.1016/s0956-5663(98)00025-6",
+   "aviso": "10.1016/s0956-5663(98)00025-6"
+  },
+  {
+   "doi": "10.1016/s0022-1910(99)00160-2",
+   "aviso": "10.1016/s0022-1910(99)00160-2"
+  },
+  {
+   "doi": "10.1111/j.1600-0668.1999.t01-3-00003.x",
+   "aviso": "10.1034/j.1600-0668.2000.010002136.x"
+  },
+  {
+   "doi": "10.1038/380707a0",
+   "aviso": "10.1038/36382"
+  },
+  {
+   "doi": "10.1038/37810",
+   "aviso": "10.1038/24659"
+  },
+  {
+   "doi": "10.1046/j.1460-9568.1999.00436.x",
+   "aviso": "10.1046/j.1460-9568.1999.0110072596.x"
+  },
+  {
+   "doi": "10.1126/science.277.5332.1681",
+   "aviso": "10.1126/science.279.5355.1283j"
+  },
+  {
+   "doi": "10.1126/science.11542874",
+   "aviso": "10.1126/science.287.5455.973h"
+  },
+  {
+   "doi": "10.1126/science.288.5468.1058",
+   "aviso": "10.1126/science.289.5482.1141b"
+  },
+  {
+   "doi": "10.1126/science.285.5426.384",
+   "aviso": "10.1126/science.288.5472.1751a"
+  },
+  {
+   "doi": "10.1053/jcan.2002.31059",
+   "aviso": "10.1053/jcan.2002.31059"
+  },
+  {
+   "doi": "10.1006/jema.2001.0468",
+   "aviso": "10.1006/jema.2001.0468"
+  },
+  {
+   "doi": "10.1016/0022-2836(92)90482-y",
+   "aviso": "10.1006/jmbi.1997.1020"
+  },
+  {
+   "doi": "10.1016/s0006-291x(05)81226-4",
+   "aviso": "10.1006/bbrc.1997.6765"
+  },
+  {
+   "doi": "10.1016/0272-7358(82)90006-x",
+   "aviso": "10.1016/0272-7358(82)90006-x"
+  },
+  {
+   "doi": "10.1016/0022-4405(78)90004-3",
+   "aviso": "10.1016/0022-4405(78)90004-3"
+  },
+  {
+   "doi": "10.1007/s004810000101",
+   "aviso": "10.1007/s004810000101"
+  },
+  {
+   "doi": "10.1016/s1367-9120(02)00085-8",
+   "aviso": "10.1016/s1367-9120(02)00085-8"
+  },
+  {
+   "doi": "10.1016/s0168-9002(02)01613-3",
+   "aviso": "10.1016/s0168-9002(02)01613-3"
+  },
+  {
+   "doi": "10.1016/s0006-8993(01)02406-4",
+   "aviso": "10.1016/s0006-8993(01)02406-4"
+  },
+  {
+   "doi": "10.1109/ecbs.2001.922438",
+   "aviso": "10.1109/ecbs.2001.922438"
+  }
+ ],
+ "pares_discrepantes": [
+  {
+   "doi": "10.21825/tvmr.93753",
+   "titulo_de_otra_obra": "LAPORAN HASIL BELAJAR SISWA PADA SEKOLAH MIS ISLAMIYAH GUPPI",
+   "anio_de_otra_obra": 2024
+  },
+  {
+   "doi": "10.1163/15685365-bja10012",
+   "titulo_de_otra_obra": "Introduction. Antiyanquismo: Nascent Scholarship, Ancient Sentiments",
+   "anio_de_otra_obra": 2022
+  },
+  {
+   "doi": "10.14311/ap.2025.65.0263",
+   "titulo_de_otra_obra": "The Theory of Evolution since Darwin",
+   "anio_de_otra_obra": 1925
+  },
+  {
+   "doi": "10.14744/anatoljcardiol.2020.73232",
+   "titulo_de_otra_obra": "Integration of Spatial–Spectral Information for Resolution Enhancement in Hyperspectral Images",
+   "anio_de_otra_obra": 2008
+  },
+  {
+   "doi": "10.1007/s00214-014-1454-0",
+   "titulo_de_otra_obra": "CONSCIÊNCIA FONOLÓGICA, FONÉTICA ARTICULATÓRIA E ENSINO",
+   "anio_de_otra_obra": 2019
+  },
+  {
+   "doi": "10.1007/s10157-015-1099-x",
+   "titulo_de_otra_obra": "Government urged to rethink sentience law",
+   "anio_de_otra_obra": 2018
+  },
+  {
+   "doi": "10.46421/entac.v21i1.8985",
+   "titulo_de_otra_obra": "An Adopter-Centered Theory of Social Innovation Diffusion",
+   "anio_de_otra_obra": 2026
+  },
+  {
+   "doi": "10.1107/s0108767383001762",
+   "titulo_de_otra_obra": "Paleomagnetic study of Jurassic and Cretaceous rocks north of San Marcos fault, central Coahuila, México",
+   "anio_de_otra_obra": 2008
+  },
+  {
+   "doi": "10.1002/ardp.19632960219",
+   "titulo_de_otra_obra": "Das Drehen hochwarmfester Werkstoffe",
+   "anio_de_otra_obra": 1957
+  },
+  {
+   "doi": "10.2307/456447",
+   "titulo_de_otra_obra": "Organ-on chip systems to evaluate functional cardiovascular toxicity",
+   "anio_de_otra_obra": 2016
+  },
+  {
+   "doi": "10.1086/628837",
+   "titulo_de_otra_obra": "Zervikale Lymphknotenschwellung",
+   "anio_de_otra_obra": 2008
+  },
+  {
+   "doi": "10.1016/j.jds.2024.01.017",
+   "titulo_de_otra_obra": "Clinical research site e-Source Readiness Assessment tool (eSRA) - A free tool to assist sites in determining if their systems are ready for regulated clinical research data",
+   "anio_de_otra_obra": 2016
+  },
+  {
+   "doi": "10.1002/pat.4859",
+   "titulo_de_otra_obra": "Acquiring Skills Beyond the Bench Through the Great Diseases ‐ a Teacher‐Scientist Partnership",
+   "anio_de_otra_obra": 2015
+  },
+  {
+   "doi": "10.63854/comptech.v1i1.17",
+   "titulo_de_otra_obra": "The infrared spectra of C96H25 compared with that of C96H24",
+   "anio_de_otra_obra": 2014
+  },
+  {
+   "doi": "10.1080/14746700.2020.1755541",
+   "titulo_de_otra_obra": "Management of teeth with endodontic-periodontal lesions",
+   "anio_de_otra_obra": 2024
+  },
+  {
+   "doi": "10.13189/fst.2021.090301",
+   "titulo_de_otra_obra": "Review: Whitman’s Drift: Imagining Literary Distribution by Matt Cohen",
+   "anio_de_otra_obra": 2018
+  },
+  {
+   "doi": "10.1093/geront/gnw162.2679",
+   "titulo_de_otra_obra": "Evaluation of the degree of corrosion damage of thin-walled structural elements by the punching method",
+   "anio_de_otra_obra": 1975
+  },
+  {
+   "doi": "10.24085/jsaa.v8i2.4461",
+   "titulo_de_otra_obra": "2012 Bipolar/BiCMOS Circuits and Technology Meeting",
+   "anio_de_otra_obra": 2012
+  },
+  {
+   "doi": "10.1525/ncl.2018.73.1.127",
+   "titulo_de_otra_obra": "Mental distress and associated factors among women who experienced gender based violence and attending court in South Ethiopia: a cross-sectional study",
+   "anio_de_otra_obra": 2022
+  },
+  {
+   "doi": "10.1519/1073-6840(1994)016<0007:gfpvto>2.3.co;2",
+   "titulo_de_otra_obra": "Sparse Representation for Detection of Microcalcification Clusters",
+   "anio_de_otra_obra": 2012
+  },
+  {
+   "doi": "10.1515/9780857456953-004",
+   "titulo_de_otra_obra": "The time traveler’s guide to the quantization of zero modes",
+   "anio_de_otra_obra": 2021
+  },
+  {
+   "doi": "10.1002/chin.197418107",
+   "titulo_de_otra_obra": "A Study on the Activation of Arbitration System for Entertainment Disputes Resolution",
+   "anio_de_otra_obra": 2013
+  },
+  {
+   "doi": "10.1016/s0072-968x(77)80115-0",
+   "titulo_de_otra_obra": "The training experience",
+   "anio_de_otra_obra": 2018
+  },
+  {
+   "doi": "10.1002/chin.201149006",
+   "titulo_de_otra_obra": "Creative Construction of a Series of Chiral 3D Indium–Organic Frameworks with a umy Topology",
+   "anio_de_otra_obra": 2020
+  },
+  {
+   "doi": "10.1145/2676723.2691838",
+   "titulo_de_otra_obra": "Cardiac Phase Recognition in 2D Echocardiography through Integrated Transfer Learning within Autoencoder and Recurrent Neural Networks",
+   "anio_de_otra_obra": 2024
+  },
+  {
+   "doi": "10.1007/bf00715745",
+   "titulo_de_otra_obra": "Chronic Lymphocytic Leukemia following Treatment for Hodgkin’s Disease",
+   "anio_de_otra_obra": 2009
+  },
+  {
+   "doi": "10.1016/j.copbio.2018.05.002",
+   "titulo_de_otra_obra": "Post-transfusion malaria in thalassaemia patients",
+   "anio_de_otra_obra": 1990
+  },
+  {
+   "doi": "10.1038/115089a0",
+   "titulo_de_otra_obra": "Determination of mechanical properties of very thin 3D-printed specimens for numerical analysis of tensile strength and fracture toughness",
+   "anio_de_otra_obra": 2025
+  },
+  {
+   "doi": "10.1016/j.cemconcomp.2021.104193",
+   "titulo_de_otra_obra": "Dictation and Composition in Modern Language Teaching",
+   "anio_de_otra_obra": 1899
+  },
+  {
+   "doi": "10.1266/jjg.54.229",
+   "titulo_de_otra_obra": "TECHNOLOGICAL INNOVATION AND AGING",
+   "anio_de_otra_obra": 2016
+  },
+  {
+   "doi": "10.1061/(asce)ww.1943-5460.0000119",
+   "titulo_de_otra_obra": "ChemInform Abstract: Real Structure and Diffuse Scattering of Sr<sub>0.5</sub>Ba<sub>0.5</sub>Si<sub>2</sub>O<sub>2</sub>N<sub>2 </sub>:Eu<sup>2+</sup> — A Highly Efficient Yellow Phosphor for pc‐LEDs.",
+   "anio_de_otra_obra": 2011
+  },
+  {
+   "doi": "10.3390/en17030712",
+   "titulo_de_otra_obra": "Two-Dimensional Numerical Model of the Gulf Intracoastal Waterway near New Orleans",
+   "anio_de_otra_obra": 2012
+  },
+  {
+   "doi": "10.1109/jssc.2012.2185878",
+   "titulo_de_otra_obra": "The Zimbabwe International Book Fair, 1997",
+   "anio_de_otra_obra": 1998
+  },
+  {
+   "doi": "10.1111/joa.12767",
+   "titulo_de_otra_obra": "Human platelets as a source of HL-A antigens: A study of various solubilization techniques",
+   "anio_de_otra_obra": 1976
+  },
+  {
+   "doi": "10.1109/tgrs.2008.917270",
+   "titulo_de_otra_obra": "Radioactive Thallium Isotopes Produced from Gold",
+   "anio_de_otra_obra": 1949
+  },
+  {
+   "doi": "10.1016/0921-5093(94)09709-7",
+   "titulo_de_otra_obra": "The Bakke Case and Affirmative Action",
+   "anio_de_otra_obra": 1977
+  },
+  {
+   "doi": "10.1252/kakoronbunshu.23.844",
+   "titulo_de_otra_obra": "Campagne programmée 1997 sur l’enceinte protohistorique du Puech de Mus (Sainte-Eulalie-de-Cernon, Aveyron)",
+   "anio_de_otra_obra": 1998
+  },
+  {
+   "doi": "10.1017/s0305862x00014114",
+   "titulo_de_otra_obra": "Using First-Order Logic to Reason about Policies",
+   "anio_de_otra_obra": 2008
+  },
+  {
+   "doi": "10.1515/9780295800646-005",
+   "titulo_de_otra_obra": "Determination of the vibration amplitude of thickness shear modes using white beam stroboscopic topography at E.S.R.F.",
+   "anio_de_otra_obra": 2001
+  },
+  {
+   "doi": "10.1186/s12905-022-01770-6",
+   "titulo_de_otra_obra": "Thermodynamic studies on the interaction of some ureas and salts with micellar triton-X-100 in aqueous solutions",
+   "anio_de_otra_obra": 1990
+  },
+  {
+   "doi": "10.70728/a.series.tab.v08.i06.088",
+   "titulo_de_otra_obra": "TcPo\n                    <sub>2</sub>\n                    Monitor",
+   "anio_de_otra_obra": 1981
+  },
+  {
+   "doi": "10.48075/rt.v15i34.20967",
+   "titulo_de_otra_obra": "Leven na Guantánamo: van de regen in de drup?",
+   "anio_de_otra_obra": 2011
+  },
+  {
+   "doi": "10.4135/9781446251454.n3",
+   "titulo_de_otra_obra": "On enantiomorph-polarity estimation",
+   "anio_de_otra_obra": 1983
+  },
+  {
+   "doi": "10.70413/ejsspc-v03-i11-s7417",
+   "titulo_de_otra_obra": "Christian Doctrine and Biological Mutualism: Some Explorations in Systematic and Philosophical Theology",
+   "anio_de_otra_obra": 2020
+  },
+  {
+   "doi": "10.1016/s0300-9084(76)80583-4",
+   "titulo_de_otra_obra": "ChemInform Abstract: STEPWISE CYCLOADDITIONS OF PENTADIENYLLITHIUMS TO 1,3‐DIENES",
+   "anio_de_otra_obra": 1974
+  },
+  {
+   "doi": "10.1016/j.nahs.2011.05.008",
+   "titulo_de_otra_obra": "Trenchless rehabilitation for concrete pipelines of water infrastructure: A review from the structural perspective",
+   "anio_de_otra_obra": 2021
+  },
+  {
+   "doi": "10.12928/telkomnika.v10i3.309",
+   "titulo_de_otra_obra": "The tensile properties of hot-rolled (Al2O3)p-Al composites",
+   "anio_de_otra_obra": 1995
+  },
+  {
+   "doi": "10.1109/mems51782.2021.9375276",
+   "titulo_de_otra_obra": "Beyond Key Words",
+   "anio_de_otra_obra": 2010
+  },
+  {
+   "doi": "10.1136/vr.k608",
+   "titulo_de_otra_obra": "Activities at the Tokyo-EBIT 2005",
+   "anio_de_otra_obra": 2007
+  },
+  {
+   "doi": "10.1088/1742-6596/72/1/012005",
+   "titulo_de_otra_obra": "Über den aufbau von block‐ und pfropfcopolymeren",
+   "anio_de_otra_obra": 1967
+  }
+ ]
+}

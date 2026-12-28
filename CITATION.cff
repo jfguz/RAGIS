@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Si usas RAGIS en un trabajo académico, cítalo así."
+title: "RAGIS: biblioteca de investigación local con respuestas citadas y verificadas"
+type: software
+version: 0.1.0-beta
+date-released: 2026-12-28
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/jfguz/RAGIS"
+authors:
+  - family-names: "Guzmán Madrid"
+    given-names: "José Fernando"
+keywords:
+  - retrieval-augmented generation
+  - research library
+  - systematic review
+  - evidence table
+  - citation verification
+  - local LLM
+abstract: >-
+  RAGIS es una biblioteca de investigación que funciona en el propio equipo con modelos locales de Ollama. Importa
+  artículos, responde preguntas citando el pasaje y la página, comprueba frase por frase que cada cita respalde lo que
+  dice, arma matrices de evidencia, verifica manuscritos y busca literatura en bases abiertas. Incluye ética y
+  prerregistro, revisión sistemática con PRISMA 2020 y GRADE, metaanálisis, análisis estadístico con guiones de Python y
+  R, análisis cualitativo, plan de investigación, bibliografía en 28 estilos y un modo para equipos.

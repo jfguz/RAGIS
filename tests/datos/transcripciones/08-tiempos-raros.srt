@@ -1,0 +1,19 @@
+1
+0:0:1.5 -> 0:0:3
+Con punto y una sola raya.
+
+2
+00:00:04,000 –> 00:00:06,000 X1:40 X2:600 Y1:20 Y2:50
+Con raya larga de Word y coordenadas.
+
+3
+00:00:0O,000 --> 00:00:09,000
+El tiempo tiene una O en vez de un cero.
+
+4
+00:00:10,000 -->
+Sin el final.
+
+5
+62:05 --> 63:00
+Solo minutos y segundos.

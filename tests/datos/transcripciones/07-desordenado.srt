@@ -1,0 +1,11 @@
+3
+00:00:10,000 --> 00:00:12,000
+Tercera frase.
+
+1
+00:00:01,000 --> 00:00:03,000
+Primera frase.
+
+2
+00:00:09,000 --> 00:00:05,000
+Segunda, con el final antes que el principio.

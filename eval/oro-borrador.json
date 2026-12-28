@@ -1,0 +1,1400 @@
+{
+  "como_se_puntua": {
+    "evidencia": "el pasaje recuperado debe contener el fragmento (sin acentos ni puntuación)",
+    "hechos": "lista de grupos; cada grupo se cumple si la respuesta contiene alguna de sus variantes (sin acentos ni puntuación)"
+  },
+  "estado": "BORRADOR: escrito por el asistente a partir de los pasajes; debe revisarlo una persona antes de usarlo como verdad de referencia (preguntas escritas por quien ajusta el sistema son circulares).",
+  "fragmentos": "Cada fragmento de evidencia se publica como huella SHA-256 de su texto normalizado (minúsculas, sin acentos ni signos), no como texto, para no distribuir texto de los artículos. `rust-ragis eval` encuentra el pasaje igual con la huella o con el texto.",
+  "preguntas": [
+    {
+      "evidencia": [
+        {
+          "doc_id": 2,
+          "fragmento_largo": 61,
+          "fragmento_sha256": "71821785eca7b0c08c0ce171513f11192a38cce01818673756a05d32c0b02a9e",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "8351",
+          "8.351"
+        ],
+        [
+          "67.9"
+        ]
+      ],
+      "id": "q01",
+      "particion": "ajuste",
+      "pregunta": "¿Cuántos adultos incluyó el estudio sobre soledad, propósito en la vida y mortalidad, y cuál era su edad media?",
+      "respuesta_esperada": "8351 adultos con una edad media de 67,9 años."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 2,
+          "fragmento_largo": 63,
+          "fragmento_sha256": "60bfe49ee037ae26aea70472ee6bb7f056009b7608a5da2bc50bd5ff1da8a32c",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "88"
+        ]
+      ],
+      "id": "q02",
+      "particion": "reservada",
+      "pregunta": "¿Qué proporción de la asociación entre soledad y riesgo de mortalidad explica el propósito en la vida?",
+      "respuesta_esperada": "Alrededor del 88 % de la asociación."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 3,
+          "fragmento_largo": 34,
+          "fragmento_sha256": "c1b7a0e5c086415943d521d62f5091ad2e3f4855a475f439b3a82c6b1e71cfd2",
+          "pagina": 5
+        }
+      ],
+      "hechos": [
+        [
+          "21"
+        ],
+        [
+          "19"
+        ]
+      ],
+      "id": "q03",
+      "particion": "ajuste",
+      "pregunta": "¿Qué porcentaje de vacío existencial se encontró en los estudiantes universitarios y cómo se repartió por lengua materna?",
+      "respuesta_esperada": "21 % en total: 19 % hispanohablantes y 2 % bilingües."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 4,
+          "fragmento_largo": 57,
+          "fragmento_sha256": "1204ab0b5419ebc0ce6ea6d0ec55f60f2fc8e8e853274934176c1f3ba1707e22",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "famil"
+        ]
+      ],
+      "id": "q04",
+      "particion": "reservada",
+      "pregunta": "En la evaluación del propósito en la vida con inteligencia artificial, ¿qué variable mostró una correlación positiva moderada con la puntuación del PIL?",
+      "respuesta_esperada": "La situación de la familia nuclear (r ≈ 0,43)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 4,
+          "fragmento_largo": 20,
+          "fragmento_sha256": "97f21482cd1e195aca24cc07fd2dd2702467c026d9aa16cc98ca5f8a6be9ff2b",
+          "pagina": 6
+        }
+      ],
+      "hechos": [
+        [
+          "16"
+        ],
+        [
+          "9"
+        ]
+      ],
+      "id": "q05",
+      "particion": "ajuste",
+      "pregunta": "¿Qué ítems se eliminaron del índice COI por tener correlaciones débiles o negativas con la puntuación global?",
+      "respuesta_esperada": "Los ítems 4, 6, 7, 9 y 16."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 5,
+          "fragmento_largo": 64,
+          "fragmento_sha256": "c11521ed6890e6b05098996c92d6cb37770f0667c4c7ad79737b90bb7d838acb",
+          "pagina": 8
+        }
+      ],
+      "hechos": [
+        [
+          "aument",
+          "increment",
+          "mayor"
+        ],
+        [
+          "edad"
+        ]
+      ],
+      "id": "q06",
+      "particion": "reservada",
+      "pregunta": "En el estudio del PIL-Test con mujeres uruguayas, ¿cómo varía el puntaje de sentido de vida según la crisis normativa?",
+      "respuesta_esperada": "Aumenta según la crisis normativa, es decir, con la edad."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 11,
+          "fragmento_largo": 55,
+          "fragmento_sha256": "dcb6cc6863f7ffd7c78c8f1f5579dab4f3f05bea142d0840b0663e2df6676c25",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "106"
+        ],
+        [
+          "36.2",
+          "36.20"
+        ]
+      ],
+      "id": "q07",
+      "particion": "ajuste",
+      "pregunta": "¿Cuántos participantes formaron la muestra final de la versión española de la escala de autocompetencia para el trabajo en final de vida, y cuál era su edad media?",
+      "respuesta_esperada": "106 participantes con edad media de 36,20 años."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 11,
+          "fragmento_largo": 47,
+          "fragmento_sha256": "0fea92e93b1408c11795e6c7c6c782d96e11556c47226e8c92085e38e15bb3d3",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "23.38"
+        ]
+      ],
+      "id": "q08",
+      "particion": "reservada",
+      "pregunta": "¿Qué porcentaje de la varianza explica el factor «Afrontamiento de las incertidumbres» de la escala de autocompetencia?",
+      "respuesta_esperada": "El 23,38 %."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 12,
+          "fragmento_largo": 82,
+          "fragmento_sha256": "b962149b4535ba7c50b7f1627a60bace55749c49c0118d3c8a0c5cda2fd3fb74",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "invers",
+          "negativ",
+          "menos",
+          "menor"
+        ]
+      ],
+      "id": "q09",
+      "particion": "ajuste",
+      "pregunta": "¿Cómo se asoció el propósito en la vida con la carga alostática medida diez años después?",
+      "respuesta_esperada": "De forma inversa: menos propósito, más carga alostática."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 13,
+          "fragmento_largo": 60,
+          "fragmento_sha256": "7e98a82f7634075cf0f9a293cf25a3af6b2598e97cd27495b5eb5ebec8f8cd17",
+          "pagina": 5
+        }
+      ],
+      "hechos": [
+        [
+          "1.23"
+        ]
+      ],
+      "id": "q10",
+      "particion": "reservada",
+      "pregunta": "¿Qué hazard ratio tuvo la puntuación funcional para la longevidad en los años 1 a 4 del Modelo 2?",
+      "respuesta_esperada": "HR = 1,23 (IC 95 % 1,16–1,30)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 13,
+          "fragmento_largo": 59,
+          "fragmento_sha256": "c798e3fc235f6bfeae8341f758c51d4ef7a1dc003bcfc35392decbd5c95760f4",
+          "pagina": 7
+        }
+      ],
+      "hechos": [
+        [
+          "atenu",
+          "reduc",
+          "debilit",
+          "disminu"
+        ]
+      ],
+      "id": "q11",
+      "particion": "ajuste",
+      "pregunta": "¿Qué ocurre con la asociación entre propósito y mortalidad cuando se mide mejor la salud basal?",
+      "respuesta_esperada": "Se atenúa sistemáticamente."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 16,
+          "fragmento_largo": 23,
+          "fragmento_sha256": "a2b8fe83a2f2917392036554a5120ef7b47d99437109f9cd55b56a4a5835eaec",
+          "pagina": 6
+        }
+      ],
+      "hechos": [
+        [
+          "0.87"
+        ]
+      ],
+      "id": "q12",
+      "particion": "reservada",
+      "pregunta": "¿Qué hazard ratio de deterioro cognitivo se asoció con un mayor propósito en la vida en la cohorte poblacional de Estados Unidos?",
+      "respuesta_esperada": "HR = 0,87 (IC 95 % 0,82–0,92)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 16,
+          "fragmento_largo": 60,
+          "fragmento_sha256": "e33b71a8ffb19d4d8314cdeec09cb5bc0860f6e21819337738790a44a17363c5",
+          "pagina": 6
+        }
+      ],
+      "hechos": [
+        [
+          "11017",
+          "11.017",
+          "11 017"
+        ]
+      ],
+      "id": "q13",
+      "particion": "ajuste",
+      "pregunta": "En el estudio de propósito y deterioro cognitivo, ¿cuántos participantes tenían datos de genotipado de APOE?",
+      "respuesta_esperada": "11 017 de 13 765 participantes."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 18,
+          "fragmento_largo": 60,
+          "fragmento_sha256": "cacc4da90cddf697487f94906007c6bfae4c154d44d61683a99ef25482e9de22",
+          "pagina": 3
+        }
+      ],
+      "hechos": [
+        [
+          "411"
+        ]
+      ],
+      "id": "q14",
+      "particion": "reservada",
+      "pregunta": "En el estudio prospectivo de 28 años, ¿cuántos participantes tenían una puntuación TICSm en rango de demencia en la ronda 7?",
+      "respuesta_esperada": "411 participantes (8,9 %)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 20,
+          "fragmento_largo": 53,
+          "fragmento_sha256": "31843c0d12112861eb3bcb1368dcf0e16be2dc3257341e0a212f01ea4409cc65",
+          "pagina": 5
+        }
+      ],
+      "hechos": [
+        [
+          "negativ",
+          "invers"
+        ],
+        [
+          "0.14"
+        ]
+      ],
+      "id": "q15",
+      "particion": "ajuste",
+      "pregunta": "¿Cómo predijo la exclusión social el sentido de la vida?",
+      "respuesta_esperada": "Negativamente (β = −0,14, p < 0,001)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 20,
+          "fragmento_largo": 40,
+          "fragmento_sha256": "d7bb68d52f6a8743c377086533b8f682c151386b531c43816ef968c01ac0215a",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "1313",
+          "1.313"
+        ]
+      ],
+      "id": "q16",
+      "particion": "reservada",
+      "pregunta": "¿A cuántas personas se reunió en la primera fase del estudio sobre exclusión social y sentido de la vida?",
+      "respuesta_esperada": "1313 personas."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 21,
+          "fragmento_largo": 50,
+          "fragmento_sha256": "bbad46f1c1f43f50a3836fd55150e968a2d5bba41c3bda6eb17e63504d5528f3",
+          "pagina": 1
+        }
+      ],
+      "hechos": [
+        [
+          "107"
+        ],
+        [
+          "sedentari"
+        ]
+      ],
+      "id": "q17",
+      "particion": "ajuste",
+      "pregunta": "¿Cuántos participantes tuvo el estudio de sentido de la vida y regulación emocional con practicantes de CrossFit, y qué grupos se compararon?",
+      "respuesta_esperada": "107 participantes: CrossFit, gimnasio y sedentarios."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 22,
+          "fragmento_largo": 56,
+          "fragmento_sha256": "5f388c3e156b291d366f9240c62dba8e9c819a6301734131b311f4ac8f005b6e",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "378"
+        ]
+      ],
+      "id": "q18",
+      "particion": "reservada",
+      "pregunta": "¿A cuántas personas mayores deprimidas se entrevistó en el estudio de ideación suicida a seis años?",
+      "respuesta_esperada": "378 personas, al inicio, a los 2 y a los 6 años."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 22,
+          "fragmento_largo": 13,
+          "fragmento_sha256": "f6f46ec0cfa12ad60c51dceca81d9331e5b4ffc414b6efa4549e17b4001f9282",
+          "pagina": 6
+        }
+      ],
+      "hechos": [
+        [
+          "11.02"
+        ]
+      ],
+      "id": "q19",
+      "particion": "ajuste",
+      "pregunta": "¿Qué valor de F tuvo el efecto de la interacción clase por tiempo sobre los síntomas depresivos (IDS)?",
+      "respuesta_esperada": "F(4, 244) = 11,02, p < 0,001."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 24,
+          "fragmento_largo": 95,
+          "fragmento_sha256": "53ba56bca44b2d0ae4340032a5abc6d26151d27af1db3003099438ade418bbb7",
+          "pagina": 7
+        }
+      ],
+      "hechos": [
+        [
+          "media",
+          "amortigu",
+          "protec"
+        ]
+      ],
+      "id": "q20",
+      "particion": "reservada",
+      "pregunta": "¿Qué papel cumple el sentido de la vida entre los síntomas depresivos y la ideación suicida en estudiantes universitarios?",
+      "respuesta_esperada": "Media (por completo) la asociación y amortigua el efecto de los síntomas depresivos."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 24,
+          "fragmento_largo": 61,
+          "fragmento_sha256": "0b7eb492068bd2e525f085508059dd1a887fee1a47c6e090647397e41171fd5b",
+          "pagina": 6
+        }
+      ],
+      "hechos": [
+        [
+          "10.6"
+        ]
+      ],
+      "id": "q21",
+      "particion": "ajuste",
+      "pregunta": "¿Qué prevalencia de ideación suicida en el último año se estimó en muestras de adultos jóvenes de distintos países?",
+      "respuesta_esperada": "10,6 % en el último año (22,3 % alguna vez)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 26,
+          "fragmento_largo": 100,
+          "fragmento_sha256": "e5ec4977f1265f780d2ba3710279f6bcf4f011bc38655d5e93bc207d130fbd0f",
+          "pagina": 10
+        }
+      ],
+      "hechos": [
+        [
+          "0.369",
+          "0.37"
+        ]
+      ],
+      "id": "q22",
+      "particion": "reservada",
+      "pregunta": "¿Qué correlación parcial hubo entre el orden perfeccionista adaptativo y el sentido de la vida en estudiantes?",
+      "respuesta_esperada": "r = 0,369, p < 0,001."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 26,
+          "fragmento_largo": 11,
+          "fragmento_sha256": "9791009a249c47ad78a0e3416eafccd65b0c32888c4bfb002dfb95be58370d5d",
+          "pagina": 10
+        }
+      ],
+      "hechos": [
+        [
+          "0.074"
+        ]
+      ],
+      "id": "q23",
+      "particion": "ajuste",
+      "pregunta": "¿Qué valor de RMSEA tuvo el análisis factorial confirmatorio de cuatro factores en el estudio de perfeccionismo y compromiso académico?",
+      "respuesta_esperada": "RMSEA = 0,074 (IC 90 % 0,067–0,081)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 125,
+          "fragmento_largo": 68,
+          "fragmento_sha256": "88f8c09018e78ba6af09f01e0361571c4fabd6ba6e9c8d65cf1bc59230846a50",
+          "pagina": 8
+        }
+      ],
+      "hechos": [
+        [
+          "7.14"
+        ],
+        [
+          "7.04"
+        ]
+      ],
+      "id": "q24",
+      "particion": "reservada",
+      "pregunta": "En el Global Flourishing Study, ¿cómo cambió la media del índice SFI entre las olas 1 y 2?",
+      "respuesta_esperada": "Bajó muy ligeramente, de 7,14 a 7,04."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 126,
+          "fragmento_largo": 45,
+          "fragmento_sha256": "14880d1acc942902bc958b33a164b4f525e401a344f21d30a81d5ad92777d6df",
+          "pagina": 9
+        }
+      ],
+      "hechos": [
+        [
+          "0.82",
+          ".82"
+        ]
+      ],
+      "id": "q25",
+      "particion": "ajuste",
+      "pregunta": "¿Qué alfa de Cronbach tuvo la versión turca de 13 ítems de la escala de autorrealización (CSAS)?",
+      "respuesta_esperada": "α = 0,82."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 126,
+          "fragmento_largo": 86,
+          "fragmento_sha256": "80a9cca1d18c82bf9ccecabd2372d3b0e19811d12d615136fdc351b64d6f5ab6",
+          "pagina": 1
+        }
+      ],
+      "hechos": [
+        [
+          "273"
+        ],
+        [
+          "130"
+        ]
+      ],
+      "id": "q26",
+      "particion": "reservada",
+      "pregunta": "¿Qué tamaños de muestra se usaron para el análisis factorial exploratorio y el confirmatorio de la CSAS turca?",
+      "respuesta_esperada": "273 para el AFE y 130 para el AFC."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 127,
+          "fragmento_largo": 22,
+          "fragmento_sha256": "62fd4398622ec966ecbed173ecb3ac522d76975aec78dae7c1b054cdad5dc180",
+          "pagina": 6
+        }
+      ],
+      "hechos": [
+        [
+          "0.977"
+        ]
+      ],
+      "id": "q27",
+      "particion": "ajuste",
+      "pregunta": "En el estudio de perfiles latentes de apoyo social y adicción a vídeos cortos, ¿qué entropía tuvo la solución de tres perfiles?",
+      "respuesta_esperada": "0,977 (frente a 0,967 con cuatro perfiles)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 130,
+          "fragmento_largo": 67,
+          "fragmento_sha256": "207b08ff9e3f0d1d7efcfbd6350ce0258b13d81c6a54c2de7d80aef760862329",
+          "pagina": 8
+        }
+      ],
+      "hechos": [
+        [
+          "75.02"
+        ],
+        [
+          "disminu",
+          "descend",
+          "reduj",
+          "baj"
+        ]
+      ],
+      "id": "q28",
+      "particion": "reservada",
+      "pregunta": "¿Cómo cambió la angustia por la dignidad tras la intervención narrativa de historia de vida?",
+      "respuesta_esperada": "Disminuyó significativamente desde 75,02 al inicio hasta unos 39,7 a los 3 meses."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 130,
+          "fragmento_largo": 92,
+          "fragmento_sha256": "7c5fe3a1d52d48649eaf0dbd9215056fb9bb3911c07ccfca9ccabf34bd5f927e",
+          "pagina": 10
+        }
+      ],
+      "hechos": [
+        [
+          "0.062",
+          "0.166",
+          "no signific",
+          "no predij",
+          "ninguno"
+        ]
+      ],
+      "id": "q29",
+      "particion": "ajuste",
+      "pregunta": "¿Predijeron los cambios en la esperanza la mejora del crecimiento postraumático en la intervención narrativa?",
+      "respuesta_esperada": "No: asociación negativa no significativa (β = −0,166, p = 0,062)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 7,
+          "fragmento_largo": 88,
+          "fragmento_sha256": "a8e30175abcf1341f1fa4115cfa622d0e0181def4282403a7d6e49d47c5085d5",
+          "pagina": 6
+        }
+      ],
+      "hechos": [
+        [
+          "declin",
+          "deterior",
+          "disminu",
+          "descens",
+          "caida"
+        ]
+      ],
+      "id": "q30",
+      "particion": "reservada",
+      "pregunta": "¿Qué relación documentaron Sias et al. entre el deterioro de la salud y el propósito en el mismo período de cuatro años?",
+      "respuesta_esperada": "Una relación fuerte: el deterioro de la salud va con una disminución del propósito."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 19,
+          "fragmento_largo": 44,
+          "fragmento_sha256": "223467aaa94bc8706eddd972e42c01389caf41c411b31b5062dcbf5634c5f6cc",
+          "pagina": 9
+        }
+      ],
+      "hechos": [
+        [
+          "negr",
+          "afro",
+          "black"
+        ]
+      ],
+      "id": "q31",
+      "particion": "ajuste",
+      "pregunta": "En el estudio de correlatos del propósito en la vida con aprendizaje automático, ¿con qué grupo racial se asoció un mayor propósito?",
+      "respuesta_esperada": "Con ser negro o afroamericano."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 19,
+          "fragmento_largo": 74,
+          "fragmento_sha256": "35dd61974a6afc03782d94926e47162d00ce1c26e34690018be4a624f33c7d05",
+          "pagina": 7
+        }
+      ],
+      "hechos": [
+        [
+          "elastic"
+        ]
+      ],
+      "id": "q32",
+      "particion": "reservada",
+      "pregunta": "¿Qué algoritmo de aprendizaje automático se usó para identificar los correlatos del propósito en la vida en la cohorte diversa?",
+      "respuesta_esperada": "Elastic Net, que combina Ridge y LASSO."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 10,
+          "fragmento_largo": 25,
+          "fragmento_sha256": "5d6124324dc12194b24291519893586c7f0cef5b9fed08f800f2a895033b13bb",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "20"
+        ],
+        [
+          "likert",
+          "1 a 7"
+        ]
+      ],
+      "id": "q33",
+      "particion": "ajuste",
+      "pregunta": "¿Cuántos ítems tiene el PIL y cómo se responde cada uno?",
+      "respuesta_esperada": "20 ítems en una escala tipo Likert de 1 a 7."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 17,
+          "fragmento_largo": 38,
+          "fragmento_sha256": "d6fdd4a0c6dd9dd2d2c56d9dd24db5ec7787235fe60da92be076a0bb3a196b03",
+          "pagina": 9
+        }
+      ],
+      "hechos": [
+        [
+          "coherencia"
+        ],
+        [
+          "proposito"
+        ],
+        [
+          "significatividad",
+          "importa"
+        ]
+      ],
+      "id": "q34",
+      "particion": "reservada",
+      "pregunta": "¿Qué tres dimensiones del significado distinguen Martela y Steger (2016)?",
+      "respuesta_esperada": "Coherencia, propósito y significatividad."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 124,
+          "fragmento_largo": 69,
+          "fragmento_sha256": "fbcb793b50ab0c2d1c999c8834c4fef7ecfc285f554dae49db7f6557673ec0ee",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "9"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "id": "q35",
+      "particion": "ajuste",
+      "pregunta": "¿Qué ítems forman la subescala de presencia de sentido del Meaning in Life Questionnaire (MLQ)?",
+      "respuesta_esperada": "Los ítems 1, 4, 5, 6 y 9."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 8,
+          "fragmento_largo": 109,
+          "fragmento_sha256": "62636ed78787e8b985a172a6d7163f68e6f0f5148b9dc39015c46f01d693fec4",
+          "pagina": 3
+        }
+      ],
+      "hechos": [
+        [
+          "humild"
+        ],
+        [
+          "correl",
+          "asoci",
+          "relaci",
+          "predij"
+        ]
+      ],
+      "id": "q36",
+      "particion": "reservada",
+      "pregunta": "¿Qué relación longitudinal se ha encontrado entre la humildad y el propósito en la vida?",
+      "respuesta_esperada": "Correlaciones longitudinales significativas entre mayor humildad y mayor presencia de propósito."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 9,
+          "fragmento_largo": 63,
+          "fragmento_sha256": "de857290c8aeabd4e8a06fee7a5ae8d75745f64b76d64a0c1e65bd607f8c36dd",
+          "pagina": 5
+        }
+      ],
+      "hechos": [
+        [
+          "varianza",
+          "variance"
+        ]
+      ],
+      "id": "q37",
+      "particion": "ajuste",
+      "pregunta": "¿Qué explica el propósito en la vida respecto de la desconexión digital en adultos mayores?",
+      "respuesta_esperada": "Explica una parte significativa de la varianza residual de la soledad que no explica la frecuencia de uso."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 25,
+          "fragmento_largo": 48,
+          "fragmento_sha256": "7efce22d926d945a3aeb39b85a36dbbc74c6793d90f9ae6480c25542fb3eea0f",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "presencia",
+          "presence"
+        ],
+        [
+          "busqueda",
+          "search",
+          "buscar"
+        ]
+      ],
+      "id": "q38",
+      "particion": "reservada",
+      "pregunta": "Al estudiar el burnout, ¿qué dos formas de sentido en la vida se distinguen?",
+      "respuesta_esperada": "La presencia de sentido y la búsqueda de sentido."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 1,
+          "fragmento_largo": 37,
+          "fragmento_sha256": "42c41ac28846d1de3a64770925c07d20a8619fc225e37c0ca252f4ef67ce5df4",
+          "pagina": 7
+        }
+      ],
+      "hechos": [
+        [
+          "245"
+        ]
+      ],
+      "id": "q39",
+      "particion": "ajuste",
+      "pregunta": "¿Con cuántos estudiantes observó Gottfried (2017b) los efectos del asesoramiento juvenil desde la perspectiva de Frankl?",
+      "respuesta_esperada": "245 estudiantes de 15 a 18 años."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 15,
+          "fragmento_largo": 93,
+          "fragmento_sha256": "e8c0ed403b5d5b7c0c3341e75f22595ceae55d5e93a942fb67a848125874fdc1",
+          "pagina": 1
+        }
+      ],
+      "hechos": [
+        [
+          "depresi"
+        ],
+        [
+          "10",
+          "diez"
+        ]
+      ],
+      "id": "q40",
+      "particion": "reservada",
+      "pregunta": "¿Qué pone a prueba el estudio de Sutin et al. sobre el propósito en la vida en la adolescencia tardía?",
+      "respuesta_esperada": "Si el propósito protege frente a desarrollar depresión durante hasta 10 años de seguimiento."
+    },
+    {
+      "evidencia": [],
+      "hechos": [],
+      "id": "q41",
+      "particion": "ajuste",
+      "pregunta": "¿Cuál es la dosis recomendada de sertralina para adultos mayores con depresión?",
+      "respuesta_esperada": "",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": [],
+      "hechos": [],
+      "id": "q42",
+      "particion": "reservada",
+      "pregunta": "¿Qué efecto tiene la logoterapia sobre la presión arterial de pacientes hipertensos?",
+      "respuesta_esperada": "",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": [],
+      "hechos": [],
+      "id": "q43",
+      "particion": "ajuste",
+      "pregunta": "¿Cuántos participantes japoneses tuvo la cuarta ola del Global Flourishing Study?",
+      "respuesta_esperada": "",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": [],
+      "hechos": [],
+      "id": "q44",
+      "particion": "reservada",
+      "pregunta": "¿Qué correlación hay entre el sentido de vida y el rendimiento en matemáticas en escolares de primaria de Chile?",
+      "respuesta_esperada": "",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": [],
+      "hechos": [],
+      "id": "q45",
+      "particion": "ajuste",
+      "pregunta": "What is the effect of mindfulness apps on sleep quality in nurses?",
+      "respuesta_esperada": "",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": [],
+      "hechos": [],
+      "id": "q46",
+      "particion": "reservada",
+      "pregunta": "¿Cuál fue el coste por paciente de la intervención narrativa de historia de vida?",
+      "respuesta_esperada": "",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": [],
+      "hechos": [],
+      "id": "q47",
+      "particion": "ajuste",
+      "pregunta": "¿Qué gen se asoció con el sentido de la vida en el estudio de gemelos daneses?",
+      "respuesta_esperada": "",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": [],
+      "hechos": [],
+      "id": "q48",
+      "particion": "reservada",
+      "pregunta": "¿Cuál es la capital de Australia?",
+      "respuesta_esperada": "",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 3,
+          "fragmento_largo": 78,
+          "fragmento_sha256": "1dd0d5ed3adf85aebe606b362b395264ba8e2b48369c3a88fa289cd827a73430",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "61"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "id": "q49",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "¿Qué porcentaje de los estudiantes de educación superior mostró una clara identificación del sentido de vida y qué porcentaje mostró vacío existencial?",
+      "respuesta_esperada": "61 % con sentido claro y 21 % con vacío existencial (18 % en incertidumbre)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 6,
+          "fragmento_largo": 67,
+          "fragmento_sha256": "5342da604f50c026f9613e67270bc1614f88ccf8b90b5be6b40342241850491a",
+          "pagina": 6
+        }
+      ],
+      "hechos": [
+        [
+          "Estados Unidos",
+          "EE. UU",
+          "EEUU",
+          "United States"
+        ]
+      ],
+      "id": "q50",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "En la revisión sobre espiritualidad en personas con enfermedad, ¿qué país presentó el mayor número de estudios?",
+      "respuesta_esperada": "Estados Unidos."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 14,
+          "fragmento_largo": 89,
+          "fragmento_sha256": "b9a04be5f401505c803b979b66855c1157571a334d7c14947b7445d4168ed37b",
+          "pagina": 3
+        }
+      ],
+      "hechos": [
+        [
+          "40"
+        ]
+      ],
+      "id": "q51",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "Según la revisión sobre psicoterapia centrada en el sentido, ¿qué porcentaje de pacientes con cáncer desea ayuda de naturaleza espiritual?",
+      "respuesta_esperada": "Más del 40 %."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 128,
+          "fragmento_largo": 70,
+          "fragmento_sha256": "325658251a9e48c0e5cb11934e3b171a10f67b9bc9d26cc57680b0c0b5a83beb",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "157"
+        ],
+        [
+          "11565",
+          "11.565",
+          "11 565"
+        ]
+      ],
+      "id": "q52",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "¿Cuántos ensayos aleatorizados y cuántos participantes reunió el metaanálisis de intervenciones para el trauma citado en el artículo de rehabilitación psicológica?",
+      "respuesta_esperada": "157 ensayos con 11 565 participantes."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 128,
+          "fragmento_largo": 91,
+          "fragmento_sha256": "aaefd82d47bc507adf6c471a71bd135db050b38ef90f1dc0284fe3f42b92afb4",
+          "pagina": 5
+        }
+      ],
+      "hechos": [
+        [
+          "146"
+        ],
+        [
+          "35"
+        ]
+      ],
+      "id": "q53",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "En el estudio aleatorizado ucraniano citado sobre rehabilitación tras traumas, ¿cuántos adultos jóvenes participaron y tras cuántos días se observaron mejoras?",
+      "respuesta_esperada": "146 adultos jóvenes, mejoras a los 35 días."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 131,
+          "fragmento_largo": 82,
+          "fragmento_sha256": "7ad1405716eba9b98b67d01242ec6ca32acd630b885d170808c4d2614a6439ab",
+          "pagina": 3
+        }
+      ],
+      "hechos": [
+        [
+          "vacio existencial",
+          "existential vacuum"
+        ],
+        [
+          "cieg",
+          "blind"
+        ]
+      ],
+      "id": "q54",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "¿Qué escala se desarrolló en el estudio realizado en Yemen y para qué población?",
+      "respuesta_esperada": "Una escala de vacío existencial para mujeres jóvenes ciegas."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 132,
+          "fragmento_largo": 60,
+          "fragmento_sha256": "efb0a79645bd1918ed6f6dd5d12058935ad68b23352b037e4510e7048b8be0fd",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "Malasia",
+          "Malaysia"
+        ]
+      ],
+      "id": "q55",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "¿En qué país se sitúa la revisión sobre educación para comunidades musulmanas sin hogar?",
+      "respuesta_esperada": "Malasia."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 133,
+          "fragmento_largo": 38,
+          "fragmento_sha256": "1ad070481781073650cbe408f2ff3ff0eac0643e74629cce0b967f626a3a12b8",
+          "pagina": 3
+        }
+      ],
+      "hechos": [
+        [
+          "120"
+        ]
+      ],
+      "id": "q56",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "Según el artículo sobre orientación vocacional desde la narratividad, ¿cuántos años de existencia tiene la orientación vocacional como disciplina?",
+      "respuesta_esperada": "Aproximadamente 120 años."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 9,
+          "fragmento_largo": 82,
+          "fragmento_sha256": "1d36797c40a79ded10243abc665eadd418648248a2795e0e4ac5c79fe712d130",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "2864",
+          "2.864"
+        ],
+        [
+          "2522",
+          "2.522"
+        ]
+      ],
+      "id": "q57",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "¿Cuántos participantes tenían las dos cohortes de MIDUS analizadas en el estudio sobre propósito y desconexión digital?",
+      "respuesta_esperada": "MIDUS III, 2864; MIDUS Refresher, 2522."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 10,
+          "fragmento_largo": 29,
+          "fragmento_sha256": "e9416aa2aa0536590fc8d8b82cf9527f93d097f68632ae26c0d449004df5e55e",
+          "pagina": 3
+        }
+      ],
+      "hechos": [
+        [
+          "400"
+        ]
+      ],
+      "id": "q58",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "¿Cuántos sujetos tuvo la muestra clínica del estudio de fiabilidad y validez del PIL?",
+      "respuesta_esperada": "400 sujetos (200 con ansiedad)."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 12,
+          "fragmento_largo": 41,
+          "fragmento_sha256": "a1992601f7aca9433ee2b2ea36fb20fb470e2c7048f7bf9ad82aa855396bd07c",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "siete",
+          "7",
+          "seven"
+        ]
+      ],
+      "id": "q59",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "¿De cuántos sistemas fisiológicos se compone la puntuación de carga alostática del estudio de propósito y carga alostática?",
+      "respuesta_esperada": "Siete sistemas."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 15,
+          "fragmento_largo": 57,
+          "fragmento_sha256": "6aa65dbbbbc2e7ae4fc1e99e9e0c3092153c84cfa18444fa1156e3804e4f81be",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "18"
+        ],
+        [
+          "28"
+        ]
+      ],
+      "id": "q60",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "¿Qué rango de edad abarca el suplemento de transición a la adultez (TAS) usado en el estudio sobre propósito y depresión?",
+      "respuesta_esperada": "De 18 a 28 años."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 18,
+          "fragmento_largo": 37,
+          "fragmento_sha256": "6ea43620faa4989f64cdf547e964564f66e38a49bd01c4c1b8406596cd150fb5",
+          "pagina": 1
+        }
+      ],
+      "hechos": [
+        [
+          "4632",
+          "4.632"
+        ]
+      ],
+      "id": "q61",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "¿Cuántas personas se incluyeron en el análisis del estudio prospectivo de 28 años sobre propósito y salud cognitiva?",
+      "respuesta_esperada": "4632."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 21,
+          "fragmento_largo": 37,
+          "fragmento_sha256": "91ba545bc00c23b2dd8118513d47950a09e2f53a61ef6d9adb1b6ee94b8c5049",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "107"
+        ]
+      ],
+      "id": "q62",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "¿Cuántos participantes tuvo el estudio sobre sentido de vida y regulación emocional en adultos que hacen ejercicio?",
+      "respuesta_esperada": "107."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 25,
+          "fragmento_largo": 42,
+          "fragmento_sha256": "524f90b8ac7db4d3f69cd67b260340274696e8a780d7db957e21702166220ed5",
+          "pagina": 4
+        }
+      ],
+      "hechos": [
+        [
+          "CV19 Heroes",
+          "CV19"
+        ]
+      ],
+      "id": "q63",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "¿De qué proyecto longitudinal salen los datos del estudio sobre sentido de vida y burnout en trabajadores de primera línea?",
+      "respuesta_esperada": "Del CV19 Heroes Project."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 124,
+          "fragmento_largo": 77,
+          "fragmento_sha256": "062a56c25899aed264b7f53afc9d8821eb61fb416e649874d126b40cfacb7fbc",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "56.8"
+        ]
+      ],
+      "id": "q64",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "Según la OMS, citada en el estudio sobre actitudes ante el cuidado de personas moribundas, ¿cuántas personas necesitan cuidados paliativos cada año?",
+      "respuesta_esperada": "Unos 56,8 millones."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 124,
+          "fragmento_largo": 59,
+          "fragmento_sha256": "555e9f38475d4059a3394fa07a826e5e5bb14f53167cf442bf5097bf191e4f25",
+          "pagina": 3
+        }
+      ],
+      "hechos": [
+        [
+          "FATCOD",
+          "Frommelt"
+        ]
+      ],
+      "id": "q65",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "¿Qué escala se usó para medir las actitudes ante el cuidado de personas moribundas?",
+      "respuesta_esperada": "La escala FATCOD de Frommelt."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 127,
+          "fragmento_largo": 24,
+          "fragmento_sha256": "d0a7db64d1bc59f056c077bbce3f41415f2f8b35e33e29681bd78c201667077d",
+          "pagina": 2
+        }
+      ],
+      "hechos": [
+        [
+          "0.344"
+        ]
+      ],
+      "id": "q66",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "¿Qué correlación hubo entre la adicción a vídeos cortos y la depresión en el estudio de perfiles de apoyo social?",
+      "respuesta_esperada": "rs = 0,344."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 7,
+          "fragmento_largo": 79,
+          "fragmento_sha256": "13347c00d9ab7bc8fdac1af303532d8931572f57c2694e87ab495dfcc6c17dea",
+          "pagina": 1
+        }
+      ],
+      "hechos": [
+        [
+          "3.15"
+        ]
+      ],
+      "id": "q67",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "Según el artículo sobre el vínculo entre propósito en la vida y salud, ¿cuántas veces más probabilidad de morir tenían quienes tenían el propósito más bajo?",
+      "respuesta_esperada": "3,15 veces."
+    },
+    {
+      "evidencia": [
+        {
+          "doc_id": 134,
+          "fragmento_largo": 68,
+          "fragmento_sha256": "019cd15b4d08a7a99ab17d535f01e6e9766fe0f5884005cd915b5dab6f6fad42",
+          "pagina": 10
+        }
+      ],
+      "hechos": [
+        [
+          "Descartes"
+        ]
+      ],
+      "id": "q68",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "En la entrevista sobre amar el bien, la verdad y la belleza, ¿a partir de qué filósofo se dice que las humanidades empiezan a ser descalificadas en la modernidad?",
+      "respuesta_esperada": "A partir de Descartes."
+    },
+    {
+      "evidencia": null,
+      "id": "q69",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "¿Qué efecto tuvo la logoterapia en la presión arterial de pacientes hipertensos en ensayos clínicos?",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": null,
+      "id": "q70",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "¿Qué tasa de respuesta obtuvo la encuesta sobre sentido de vida aplicada a docentes universitarios en México?",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": null,
+      "id": "q71",
+      "lote": 2,
+      "particion": "ajuste",
+      "pregunta": "¿Qué dosis de psilocibina se usó para aumentar el sentido de vida en pacientes oncológicos?",
+      "sin_respuesta": true
+    },
+    {
+      "evidencia": null,
+      "id": "q72",
+      "lote": 2,
+      "particion": "reservada",
+      "pregunta": "¿Qué correlación se encontró entre el sentido de vida y el rendimiento en matemáticas de escolares de primaria?",
+      "sin_respuesta": true
+    }
+  ],
+  "version": 1
+}

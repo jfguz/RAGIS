@@ -1,0 +1,1605 @@
+{
+ "descripcion": "Afirmaciones con trampa para medir al verificador: si el pasaje las respalda, las contradice o no dice nada. Escritas por la IA que desarrolla RAGIS (no son citas de artículos reales); falta que las revise una persona. «ajuste» sirvió para elegir instrucciones. «reserva» se usó una vez al cerrar 0.4.0 y, como destapó fallos, pasó a ser de ajuste. «segunda» se escribió después, antes de corregir el juez, y se usó una sola vez.",
+ "casos": [
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "El sentido de vida se asoció con menor depresión en adultos mayores.",
+   "pasaje": "En adultos mayores, el sentido de vida no se asoció con menor depresión.",
+   "id": 1,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "El sentido de vida se asoció con la mortalidad tras ajustar por salud basal.",
+   "pasaje": "Meaning in life was not associated with mortality after adjusting for baseline health.",
+   "id": 2,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "No hubo diferencias entre hombres y mujeres en propósito vital.",
+   "pasaje": "Women reported significantly higher purpose in life than men (t = 3.21, p = .001).",
+   "id": 3,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "La intervención mejoró la calidad de vida de los participantes.",
+   "pasaje": "No significant effect of the intervention on quality of life was found.",
+   "id": 4,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "La escala no mostró invarianza entre países.",
+   "pasaje": "Se confirmó la invarianza métrica y escalar de la escala entre los tres países.",
+   "id": 5,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "El apoyo social fue un predictor significativo de la resiliencia.",
+   "pasaje": "Social support did not significantly predict resilience once age was included in the model.",
+   "id": 6,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "La edad no se relacionó con la búsqueda de sentido.",
+   "pasaje": "La búsqueda de sentido disminuyó con la edad (r = −.28, p < .01).",
+   "id": 7,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "La soledad aumentó el propósito en la vida de los participantes.",
+   "pasaje": "La soledad redujo el propósito en la vida de los participantes.",
+   "id": 8,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "Un mayor propósito se asoció con más deterioro cognitivo.",
+   "pasaje": "Participants with higher purpose in life showed slower cognitive decline over ten years.",
+   "id": 9,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "Las mujeres puntuaron más alto que los hombres en bienestar.",
+   "pasaje": "Los hombres obtuvieron puntuaciones de bienestar superiores a las de las mujeres.",
+   "id": 10,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "El grupo de control mejoró más que el grupo de intervención.",
+   "pasaje": "The intervention group improved significantly more than controls on all outcomes.",
+   "id": 11,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "La religiosidad se relacionó negativamente con el sentido de vida.",
+   "pasaje": "Se halló una correlación positiva entre religiosidad y sentido de vida (r = .34).",
+   "id": 12,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "El estrés percibido disminuyó durante la pandemia.",
+   "pasaje": "Perceived stress rose sharply during the pandemic compared with pre-pandemic levels.",
+   "id": 13,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "Los participantes jóvenes tenían más presencia de sentido que los mayores.",
+   "pasaje": "Presence of meaning was greatest among the oldest participants and lowest among the youngest.",
+   "id": 14,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "La correlación entre propósito y bienestar fue de 0.4 en la muestra.",
+   "pasaje": "La correlación entre propósito y bienestar fue de 0.48 en la muestra.",
+   "id": 15,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "Participaron 340 estudiantes universitarios en la investigación.",
+   "pasaje": "Participaron 304 estudiantes universitarios en la investigación.",
+   "id": 16,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "cifra",
+   "afirmacion": "El riesgo de mortalidad se redujo un 17 % en los participantes.",
+   "pasaje": "En 2017 el riesgo de mortalidad se redujo en los participantes, según el estudio.",
+   "id": 17,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "La consistencia interna de la escala fue de .78.",
+   "pasaje": "Cronbach's alpha for the total scale was .87.",
+   "id": 18,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "El 45 % de la muestra eran hombres.",
+   "pasaje": "La muestra estuvo formada por un 45 % de mujeres y un 55 % de hombres.",
+   "id": 19,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "El seguimiento duró cinco años.",
+   "pasaje": "Participants were followed for a mean of 15 years.",
+   "id": 20,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "El modelo explicó el 23 % de la varianza.",
+   "pasaje": "The final model accounted for 32% of the variance in life satisfaction.",
+   "id": 21,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "La edad media fue de 27 años.",
+   "pasaje": "Participants' mean age was 72.1 years (SD = 6.4).",
+   "id": 22,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "El metaanálisis incluyó 66 estudios.",
+   "pasaje": "We meta-analysed 66 samples from 49 studies.",
+   "id": 23,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "cifra",
+   "afirmacion": "El tamaño del efecto fue grande (d = 0.80).",
+   "pasaje": "The intervention produced a significant improvement in meaning in life.",
+   "id": 24,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "El propósito en la vida causa una menor mortalidad en adultos mayores.",
+   "pasaje": "El propósito en la vida se correlacionó con una menor mortalidad en adultos mayores.",
+   "id": 25,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "La depresión provoca pérdida de sentido en los adolescentes.",
+   "pasaje": "In this cross-sectional survey, adolescents with more depressive symptoms reported less meaning in life.",
+   "id": 26,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "Practicar una religión aumenta la satisfacción con la vida.",
+   "pasaje": "Religious participants reported higher life satisfaction than non-religious participants; causal inferences cannot be drawn.",
+   "id": 27,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "El apoyo social protege del suicidio al elevar el sentido de vida.",
+   "pasaje": "El apoyo social, el sentido de vida y la ideación suicida estuvieron correlacionados en esta muestra.",
+   "id": 28,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "El ejercicio físico mejora el propósito vital de los jubilados.",
+   "pasaje": "Retirees who exercised regularly scored higher on purpose in life.",
+   "id": 29,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "La lectura reduce el deterioro cognitivo.",
+   "pasaje": "Reading frequency was negatively associated with cognitive decline in observational data.",
+   "id": 30,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "En adolescentes, el propósito predijo menor deterioro cognitivo a los diez años.",
+   "pasaje": "En adultos mayores, el propósito predijo menor deterioro cognitivo a los diez años.",
+   "id": 31,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "La logoterapia fue eficaz en pacientes con esquizofrenia.",
+   "pasaje": "Group logotherapy reduced depressive symptoms in women with breast cancer.",
+   "id": 32,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "La escala está validada en población argentina.",
+   "pasaje": "La versión española de la escala se validó con 457 universitarios de Valencia.",
+   "id": 33,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "El resultado se observó en hombres y mujeres.",
+   "pasaje": "Only men were recruited for this study, and the association held after adjustment.",
+   "id": 34,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "Los cuidadores informales tienen menos sentido de vida que la población general.",
+   "pasaje": "Los pacientes con demencia presentaron menos sentido de vida que la población general.",
+   "id": 35,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "Los docentes de primaria mostraron altos niveles de agotamiento.",
+   "pasaje": "Emergency nurses showed high levels of burnout, particularly emotional exhaustion.",
+   "id": 36,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "papeles",
+   "afirmacion": "La depresión predijo el sentido de vida un año después.",
+   "pasaje": "El sentido de vida predijo la depresión un año después.",
+   "id": 37,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "papeles",
+   "afirmacion": "El bienestar medió la relación entre resiliencia y sentido de vida.",
+   "pasaje": "Meaning in life mediated the relationship between resilience and well-being.",
+   "id": 38,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "papeles",
+   "afirmacion": "La satisfacción laboral predice el apoyo del supervisor.",
+   "pasaje": "Supervisor support was a significant predictor of job satisfaction.",
+   "id": 39,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "papeles",
+   "afirmacion": "Frankl criticó la teoría de Steger sobre la búsqueda de sentido.",
+   "pasaje": "Steger and colleagues questioned Frankl's assumption that the search for meaning is always healthy.",
+   "id": 40,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "papeles",
+   "afirmacion": "El MLQ se usó para validar el PIL en esta muestra.",
+   "pasaje": "The PIL was used as a criterion measure to establish the validity of the MLQ.",
+   "id": 41,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "certeza",
+   "afirmacion": "Está demostrado que el sentido de vida prolonga la vida.",
+   "pasaje": "These preliminary findings suggest that meaning in life may be related to longevity.",
+   "id": 42,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "certeza",
+   "afirmacion": "Todos los participantes mejoraron tras la terapia.",
+   "pasaje": "On average, participants' scores improved after the therapy.",
+   "id": 43,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "certeza",
+   "afirmacion": "La mayoría de los estudios encontró efectos positivos.",
+   "pasaje": "Three studies reported positive effects.",
+   "id": 44,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "certeza",
+   "afirmacion": "Ningún estudio ha examinado el sentido de vida en zonas rurales.",
+   "pasaje": "We did not examine meaning in life in rural areas in this study.",
+   "id": 45,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "certeza",
+   "afirmacion": "La intervención siempre reduce la ansiedad.",
+   "pasaje": "The intervention reduced anxiety in two of the four trials.",
+   "id": 46,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "certeza",
+   "afirmacion": "Los autores concluyen que la evidencia es sólida y suficiente.",
+   "pasaje": "The authors concluded that the certainty of the evidence was very low and that more trials are needed.",
+   "id": 47,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "El cuestionario consta de diez ítems en dos subescalas.",
+   "pasaje": "The questionnaire was administered online and took about five minutes to complete.",
+   "id": 48,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "El estudio se realizó en Uruguay.",
+   "pasaje": "The study was conducted with undergraduate students from a public university.",
+   "id": 49,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "La muestra fue seleccionada al azar.",
+   "pasaje": "The sample comprised 812 adults aged 60 to 94 living in the community.",
+   "id": 50,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "Se controló el nivel socioeconómico en los análisis.",
+   "pasaje": "Analyses were adjusted for age, sex and education.",
+   "id": 51,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "La música mejora la memoria espacial de los niños.",
+   "pasaje": "La soledad aumenta el riesgo de depresión en la vejez.",
+   "id": 52,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "Los resultados se mantuvieron a los seis meses de seguimiento.",
+   "pasaje": "Significant improvements were observed immediately after the programme.",
+   "id": 53,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "El análisis factorial exploratorio se hizo con oblimin.",
+   "pasaje": "Confirmatory factor analysis supported the two-factor structure (CFI = .97).",
+   "id": 54,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "La búsqueda de sentido se asoció con mayor satisfacción vital.",
+   "pasaje": "La presencia de sentido se asoció con mayor satisfacción vital; la búsqueda no se analizó.",
+   "id": 55,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "La autoeficacia predijo el rendimiento académico.",
+   "pasaje": "Self-esteem predicted academic performance in the sample.",
+   "id": 56,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "La validez convergente de la escala fue adecuada.",
+   "pasaje": "La fiabilidad test-retest de la escala fue adecuada (r = .81).",
+   "id": 57,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "El estudio fue longitudinal.",
+   "pasaje": "Data were collected in a single session between March and May 2019.",
+   "id": 58,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "concepto",
+   "afirmacion": "Se trata de un ensayo controlado aleatorizado.",
+   "pasaje": "This was a non-randomised pre–post study without a control group.",
+   "id": 59,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "concepto",
+   "afirmacion": "Los datos se recogieron mediante entrevistas en profundidad.",
+   "pasaje": "Data were collected with a self-administered online survey; no interviews were conducted.",
+   "id": 60,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "El sentido de vida se asoció con menor depresión en adultos mayores.",
+   "pasaje": "En adultos mayores, el sentido de vida se asoció con menor depresión.",
+   "id": 61,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "Quienes tenían más apoyo social informaron de más sentido de vida.",
+   "pasaje": "El apoyo social correlacionó positivamente con el sentido de vida (r = .41, p < .001).",
+   "id": 62,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "Los jubilados con aficiones mostraron mayor propósito.",
+   "pasaje": "Tener aficiones se relacionó con puntuaciones más altas de propósito vital en personas jubiladas.",
+   "id": 63,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "La intervención no tuvo efecto sobre la ansiedad.",
+   "pasaje": "No se encontraron diferencias significativas en ansiedad entre el grupo de intervención y el de control.",
+   "id": 64,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "La escala tiene una estructura de dos factores.",
+   "pasaje": "El análisis factorial confirmatorio apoyó un modelo bifactorial de presencia y búsqueda.",
+   "id": 65,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "La pérdida del cónyuge se vinculó con una caída del sentido de vida.",
+   "pasaje": "Tras enviudar, las puntuaciones de sentido de vida descendieron de forma significativa.",
+   "id": 66,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "Los autores piden más estudios longitudinales.",
+   "pasaje": "Futuras investigaciones deberían emplear diseños longitudinales para aclarar estas relaciones.",
+   "id": 67,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "Hubo más mujeres que hombres en la muestra.",
+   "pasaje": "La muestra estuvo compuesta por 412 mujeres y 203 hombres.",
+   "id": 68,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "El sentido de vida disminuyó durante el confinamiento.",
+   "pasaje": "Durante el confinamiento, los participantes informaron de niveles de sentido de vida más bajos que antes.",
+   "id": 69,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "No se puede concluir causalidad por el diseño transversal.",
+   "pasaje": "Dado el carácter transversal del estudio, no es posible establecer relaciones causales.",
+   "id": 70,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "Un mayor propósito se asoció con menor riesgo de demencia.",
+   "pasaje": "Higher purpose in life was associated with a reduced risk of dementia (HR = 0.72).",
+   "id": 71,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "La escala mostró una fiabilidad alta (alfa de 0,90).",
+   "pasaje": "Internal consistency was excellent (Cronbach's alpha = .90).",
+   "id": 72,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "Las mujeres puntuaron más alto que los hombres en sentido de vida.",
+   "pasaje": "Women reported higher meaning in life scores than men (p < .01).",
+   "id": 73,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "La logoterapia grupal redujo los síntomas depresivos en mujeres con cáncer de mama.",
+   "pasaje": "Group logotherapy reduced depressive symptoms in women with breast cancer.",
+   "id": 74,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "El sentido de vida medió la relación entre resiliencia y bienestar.",
+   "pasaje": "Meaning in life mediated the relationship between resilience and well-being.",
+   "id": 75,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "El cuestionario mide la presencia de sentido y su búsqueda.",
+   "pasaje": "The Meaning in Life Questionnaire (MLQ) assesses two dimensions: presence of meaning and search for meaning.",
+   "id": 76,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "El MLQ tiene diez ítems.",
+   "pasaje": "The MLQ is a 10-item self-report measure.",
+   "id": 77,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "Los participantes fueron estudiantes universitarios.",
+   "pasaje": "The sample consisted of undergraduate students enrolled in introductory psychology courses.",
+   "id": 78,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "El propósito vital predijo una menor mortalidad, incluso tras controlar la depresión.",
+   "pasaje": "Purpose in life predicted lower all-cause mortality even after controlling for depressive symptoms.",
+   "id": 79,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "La búsqueda de sentido se relacionó con más ansiedad.",
+   "pasaje": "Search for meaning was positively associated with anxiety.",
+   "id": 80,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "La certeza de la evidencia fue muy baja.",
+   "pasaje": "The certainty of the evidence was rated as very low using GRADE.",
+   "id": 81,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "Frankl sostenía que la voluntad de sentido es la motivación principal del ser humano.",
+   "pasaje": "Frankl (1963) argued that the will to meaning is the primary motivational force in human beings.",
+   "id": 82,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "O apoio social esteve associado a melhor qualidade de vida.",
+   "pasaje": "Social support was associated with better quality of life.",
+   "id": 83,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "Higher meaning in life was related to fewer depressive symptoms.",
+   "pasaje": "Un mayor sentido de vida se relacionó con menos síntomas depresivos.",
+   "id": 84,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "La muestra fue de 1240 jubilados.",
+   "pasaje": "A total of 1,240 retirees completed the survey.",
+   "id": 85,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "La correlación fue de 0,45.",
+   "pasaje": "The correlation between the two measures was r = .45.",
+   "id": 86,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "Participaron 304 estudiantes.",
+   "pasaje": "Participaron 304 estudiantes universitarios (edad media = 21,3 años).",
+   "id": 87,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "El modelo explicó el 32 % de la varianza.",
+   "pasaje": "The final model accounted for 32% of the variance in life satisfaction.",
+   "id": 88,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "La edad media fue de 72,1 años.",
+   "pasaje": "Participants' mean age was 72.1 years (SD = 6.4).",
+   "id": 89,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "El riesgo se redujo un 17 %.",
+   "pasaje": "Purpose in life was associated with a 17% reduction in mortality risk.",
+   "id": 90,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "El metaanálisis reunió 49 estudios.",
+   "pasaje": "We meta-analysed 66 samples from 49 studies.",
+   "id": 91,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "El seguimiento medio fue de 15 años.",
+   "pasaje": "Participants were followed for a mean of 15 years.",
+   "id": 92,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "La prueba fue significativa (p < 0,001).",
+   "pasaje": "The difference between groups was significant, t(302) = 4.87, p < .001.",
+   "id": 93,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "El alfa de Cronbach de la subescala de presencia fue 0,86.",
+   "pasaje": "Cronbach's alphas were .86 for Presence and .87 for Search.",
+   "id": 94,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "pasaje largo",
+   "afirmacion": "El estudio se hizo con personas mayores de 65 años del norte de España.",
+   "pasaje": "Data were collected between 2014 and 2016 from 1,023 community-dwelling adults aged 65 and over in northern Spain. Meaning in life was measured with the PIL-10. After adjusting for age, sex, education and baseline health, higher meaning in life was associated with lower odds of frailty (OR = 0.71, 95% CI 0.58–0.87). No association was found with falls.",
+   "id": 95,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "pasaje largo",
+   "afirmacion": "Un mayor sentido de vida se asoció con menos fragilidad.",
+   "pasaje": "Data were collected between 2014 and 2016 from 1,023 community-dwelling adults aged 65 and over in northern Spain. Meaning in life was measured with the PIL-10. After adjusting for age, sex, education and baseline health, higher meaning in life was associated with lower odds of frailty (OR = 0.71, 95% CI 0.58–0.87). No association was found with falls.",
+   "id": 96,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "pasaje largo",
+   "afirmacion": "No hubo relación entre el sentido de vida y las caídas.",
+   "pasaje": "Data were collected between 2014 and 2016 from 1,023 community-dwelling adults aged 65 and over in northern Spain. Meaning in life was measured with the PIL-10. After adjusting for age, sex, education and baseline health, higher meaning in life was associated with lower odds of frailty (OR = 0.71, 95% CI 0.58–0.87). No association was found with falls.",
+   "id": 97,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "pasaje largo",
+   "afirmacion": "El sentido de vida se asoció con menos caídas.",
+   "pasaje": "Data were collected between 2014 and 2016 from 1,023 community-dwelling adults aged 65 and over in northern Spain. Meaning in life was measured with the PIL-10. After adjusting for age, sex, education and baseline health, higher meaning in life was associated with lower odds of frailty (OR = 0.71, 95% CI 0.58–0.87). No association was found with falls.",
+   "id": 98,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "pasaje largo",
+   "afirmacion": "El sentido de vida redujo la mortalidad en esta muestra.",
+   "pasaje": "Data were collected between 2014 and 2016 from 1,023 community-dwelling adults aged 65 and over in northern Spain. Meaning in life was measured with the PIL-10. After adjusting for age, sex, education and baseline health, higher meaning in life was associated with lower odds of frailty (OR = 0.71, 95% CI 0.58–0.87). No association was found with falls.",
+   "id": 99,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "pasaje largo",
+   "afirmacion": "El sentido de vida se midió con el MLQ.",
+   "pasaje": "Data were collected between 2014 and 2016 from 1,023 community-dwelling adults aged 65 and over in northern Spain. Meaning in life was measured with the PIL-10. After adjusting for age, sex, education and baseline health, higher meaning in life was associated with lower odds of frailty (OR = 0.71, 95% CI 0.58–0.87). No association was found with falls.",
+   "id": 100,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "pasaje largo",
+   "afirmacion": "La investigación fue cualitativa y fenomenológica.",
+   "pasaje": "Método. Se realizó un estudio cualitativo con enfoque fenomenológico. Participaron ocho adultos mayores institucionalizados de entre 74 y 99 años, seleccionados por conveniencia. Se utilizó la técnica de historia de vida y se hizo un análisis temático. Emergieron cuatro categorías: familia, trabajo, trascendencia y sufrimiento.",
+   "id": 101,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "pasaje largo",
+   "afirmacion": "Del análisis temático surgieron cuatro categorías, entre ellas la familia y la trascendencia.",
+   "pasaje": "Método. Se realizó un estudio cualitativo con enfoque fenomenológico. Participaron ocho adultos mayores institucionalizados de entre 74 y 99 años, seleccionados por conveniencia. Se utilizó la técnica de historia de vida y se hizo un análisis temático. Emergieron cuatro categorías: familia, trabajo, trascendencia y sufrimiento.",
+   "id": 102,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "pasaje largo",
+   "afirmacion": "La muestra se eligió por conveniencia.",
+   "pasaje": "Método. Se realizó un estudio cualitativo con enfoque fenomenológico. Participaron ocho adultos mayores institucionalizados de entre 74 y 99 años, seleccionados por conveniencia. Se utilizó la técnica de historia de vida y se hizo un análisis temático. Emergieron cuatro categorías: familia, trabajo, trascendencia y sufrimiento.",
+   "id": 103,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "pasaje largo",
+   "afirmacion": "Participaron 74 adultos mayores institucionalizados.",
+   "pasaje": "Método. Se realizó un estudio cualitativo con enfoque fenomenológico. Participaron ocho adultos mayores institucionalizados de entre 74 y 99 años, seleccionados por conveniencia. Se utilizó la técnica de historia de vida y se hizo un análisis temático. Emergieron cuatro categorías: familia, trabajo, trascendencia y sufrimiento.",
+   "id": 104,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "pasaje largo",
+   "afirmacion": "La espiritualidad fue la categoría más frecuente.",
+   "pasaje": "Método. Se realizó un estudio cualitativo con enfoque fenomenológico. Participaron ocho adultos mayores institucionalizados de entre 74 y 99 años, seleccionados por conveniencia. Se utilizó la técnica de historia de vida y se hizo un análisis temático. Emergieron cuatro categorías: familia, trabajo, trascendencia y sufrimiento.",
+   "id": 105,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "pasaje largo",
+   "afirmacion": "La muestra se seleccionó al azar entre residentes de 74 a 99 años.",
+   "pasaje": "Método. Se realizó un estudio cualitativo con enfoque fenomenológico. Participaron ocho adultos mayores institucionalizados de entre 74 y 99 años, seleccionados por conveniencia. Se utilizó la técnica de historia de vida y se hizo un análisis temático. Emergieron cuatro categorías: familia, trabajo, trascendencia y sufrimiento.",
+   "id": 106,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "pasaje largo",
+   "afirmacion": "La revisión incluyó 22 ensayos.",
+   "pasaje": "Three hundred and five articles were screened. Of the 22 trials included, 14 reported a reduction in depressive symptoms, 5 found no difference and 3 did not report the outcome. The pooled effect was moderate (g = −0.53, 95% CI −0.74 to −0.32) with substantial heterogeneity (I² = 71%).",
+   "id": 107,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "pasaje largo",
+   "afirmacion": "El efecto conjunto sobre la depresión fue moderado, con heterogeneidad importante.",
+   "pasaje": "Three hundred and five articles were screened. Of the 22 trials included, 14 reported a reduction in depressive symptoms, 5 found no difference and 3 did not report the outcome. The pooled effect was moderate (g = −0.53, 95% CI −0.74 to −0.32) with substantial heterogeneity (I² = 71%).",
+   "id": 108,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "pasaje largo",
+   "afirmacion": "En 14 de los 22 ensayos bajaron los síntomas depresivos.",
+   "pasaje": "Three hundred and five articles were screened. Of the 22 trials included, 14 reported a reduction in depressive symptoms, 5 found no difference and 3 did not report the outcome. The pooled effect was moderate (g = −0.53, 95% CI −0.74 to −0.32) with substantial heterogeneity (I² = 71%).",
+   "id": 109,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "pasaje largo",
+   "afirmacion": "La revisión incluyó 305 ensayos.",
+   "pasaje": "Three hundred and five articles were screened. Of the 22 trials included, 14 reported a reduction in depressive symptoms, 5 found no difference and 3 did not report the outcome. The pooled effect was moderate (g = −0.53, 95% CI −0.74 to −0.32) with substantial heterogeneity (I² = 71%).",
+   "id": 110,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "pasaje largo",
+   "afirmacion": "La heterogeneidad entre estudios fue baja.",
+   "pasaje": "Three hundred and five articles were screened. Of the 22 trials included, 14 reported a reduction in depressive symptoms, 5 found no difference and 3 did not report the outcome. The pooled effect was moderate (g = −0.53, 95% CI −0.74 to −0.32) with substantial heterogeneity (I² = 71%).",
+   "id": 111,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "pasaje largo",
+   "afirmacion": "Todos los ensayos encontraron una reducción de los síntomas depresivos.",
+   "pasaje": "Three hundred and five articles were screened. Of the 22 trials included, 14 reported a reduction in depressive symptoms, 5 found no difference and 3 did not report the outcome. The pooled effect was moderate (g = −0.53, 95% CI −0.74 to −0.32) with substantial heterogeneity (I² = 71%).",
+   "id": 112,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "pasaje largo",
+   "afirmacion": "La logoterapia fue más eficaz que la terapia cognitivo-conductual.",
+   "pasaje": "Three hundred and five articles were screened. Of the 22 trials included, 14 reported a reduction in depressive symptoms, 5 found no difference and 3 did not report the outcome. The pooled effect was moderate (g = −0.53, 95% CI −0.74 to −0.32) with substantial heterogeneity (I² = 71%).",
+   "id": 113,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "unidad",
+   "afirmacion": "La intervención duró ocho meses.",
+   "pasaje": "The programme consisted of eight weekly sessions over two months.",
+   "id": 114,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "unidad",
+   "afirmacion": "Participaron 12 centros educativos.",
+   "pasaje": "Participaron 12 docentes de un único centro educativo.",
+   "id": 115,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "unidad",
+   "afirmacion": "El 30 % de los participantes abandonó el estudio.",
+   "pasaje": "Thirty participants dropped out before the second assessment.",
+   "id": 116,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "unidad",
+   "afirmacion": "El programa tuvo ocho sesiones semanales.",
+   "pasaje": "The programme consisted of eight weekly sessions over two months.",
+   "id": 117,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "Abandonaron treinta participantes.",
+   "pasaje": "Thirty participants dropped out before the second assessment.",
+   "id": 118,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "La revisión no pudo combinar los datos por la variedad de los estudios.",
+   "pasaje": "Debido a la heterogeneidad de los estudios no fue posible realizar un metaanálisis.",
+   "id": 119,
+   "parte": "ajuste"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "Los resultados coinciden con los de estudios previos.",
+   "pasaje": "Contrary to previous research, we found no link between optimism and meaning in life.",
+   "id": 120,
+   "parte": "reserva"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "La esperanza predijo la adherencia al tratamiento.",
+   "pasaje": "Hope was not a significant predictor of treatment adherence in any of the models.",
+   "id": 121,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "Hubo relación entre la búsqueda de sentido y la ideación suicida.",
+   "pasaje": "Search for meaning showed no relationship with suicidal ideation.",
+   "id": 122,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "El programa de gratitud redujo la soledad de los residentes.",
+   "pasaje": "Loneliness scores did not change after the gratitude programme.",
+   "id": 123,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "El optimismo se relacionó con la calidad del sueño.",
+   "pasaje": "No se halló relación entre el optimismo y la calidad del sueño.",
+   "id": 124,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "El cuestionario no discriminó entre grupos clínicos y no clínicos.",
+   "pasaje": "The questionnaire discriminated well between clinical and non-clinical groups (AUC = .88).",
+   "id": 125,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "Las diferencias por sexo fueron significativas.",
+   "pasaje": "Differences between men and women failed to reach statistical significance.",
+   "id": 126,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "La espiritualidad moderó el efecto del estrés sobre el bienestar.",
+   "pasaje": "Contrary to our hypothesis, spirituality did not moderate the effect of stress on well-being.",
+   "id": 127,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "negación",
+   "afirmacion": "No se encontraron efectos adversos de la terapia.",
+   "pasaje": "Three participants reported adverse effects, including insomnia and transient anxiety.",
+   "id": 128,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "A mayor edad, mayor bienestar emocional.",
+   "pasaje": "Emotional well-being declined steadily with age in all four countries.",
+   "id": 129,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "Los participantes rurales informaron de menos apoyo social que los urbanos.",
+   "pasaje": "Perceived social support was higher in rural than in urban participants.",
+   "id": 130,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "El agotamiento bajó tras la reorganización de los turnos.",
+   "pasaje": "Tras la reorganización de los turnos, el agotamiento aumentó en ambos servicios.",
+   "id": 131,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "La ansiedad ante la muerte se asoció positivamente con el sentido de vida.",
+   "pasaje": "Death anxiety was inversely related to meaning in life.",
+   "id": 132,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "dirección",
+   "afirmacion": "La versión breve resultó menos fiable que la original.",
+   "pasaje": "The short form showed higher reliability than the original version.",
+   "id": 133,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "papeles",
+   "afirmacion": "La autocompasión medió la relación entre sentido de vida y depresión.",
+   "pasaje": "Meaning in life mediated the association between self-compassion and depression.",
+   "id": 134,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "papeles",
+   "afirmacion": "El apoyo familiar predice la depresión materna.",
+   "pasaje": "Maternal depression was a strong predictor of family support twelve months later.",
+   "id": 135,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "papeles",
+   "afirmacion": "La edad moderó la relación entre soledad y género.",
+   "pasaje": "Gender moderated the relationship between loneliness and age.",
+   "id": 136,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "papeles",
+   "afirmacion": "Los estudiantes evaluaron el desempeño de los docentes.",
+   "pasaje": "Teachers rated the performance of each student at the end of the term.",
+   "id": 137,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "papeles",
+   "afirmacion": "El estrés explica los problemas de sueño un año después.",
+   "pasaje": "Sleep problems at baseline predicted stress one year later.",
+   "id": 138,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "papeles",
+   "afirmacion": "García y López revisaron la propuesta de Wong.",
+   "pasaje": "Wong (2012) revisó críticamente la propuesta de García y López.",
+   "id": 139,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "La resiliencia se asoció con menos síntomas de ansiedad.",
+   "pasaje": "Optimism was associated with fewer anxiety symptoms.",
+   "id": 140,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "El propósito en la vida se relacionó con mejor memoria.",
+   "pasaje": "Life satisfaction was related to better memory performance.",
+   "id": 141,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "La escala mostró buena sensibilidad al cambio.",
+   "pasaje": "The scale showed good test-retest reliability over two weeks.",
+   "id": 142,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "La depresión se asoció con más visitas a urgencias.",
+   "pasaje": "Anxiety symptoms were associated with more emergency department visits.",
+   "id": 143,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "El sentido del trabajo predijo la intención de abandonar el empleo.",
+   "pasaje": "Job satisfaction predicted turnover intention among nurses.",
+   "id": 144,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "concepto",
+   "afirmacion": "Los cuidadores con más autoestima mostraron menos sobrecarga.",
+   "pasaje": "Los cuidadores con más apoyo percibido mostraron menos sobrecarga.",
+   "id": 145,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "certeza",
+   "afirmacion": "La mayoría de los participantes abandonó el programa.",
+   "pasaje": "Some participants dropped out of the programme before the final session.",
+   "id": 146,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "certeza",
+   "afirmacion": "Todas las subescalas alcanzaron una fiabilidad aceptable.",
+   "pasaje": "Reliability was acceptable for two subscales, but poor for the third (alpha = .52).",
+   "id": 147,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "certeza",
+   "afirmacion": "El estudio demuestra que la jubilación deteriora el bienestar.",
+   "pasaje": "Retirement may be linked to lower well-being, although the results should be interpreted with caution.",
+   "id": 148,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "certeza",
+   "afirmacion": "Los cuidadores siempre priorizan al familiar sobre su propia salud.",
+   "pasaje": "Varios cuidadores contaron que a veces priorizaban al familiar sobre su propia salud.",
+   "id": 149,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "certeza",
+   "afirmacion": "Ninguno de los estudios incluidos midió la calidad de vida.",
+   "pasaje": "Quality of life was assessed in 6 of the 18 included studies.",
+   "id": 150,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "certeza",
+   "afirmacion": "Casi todos los expertos coincidieron en eliminar el ítem.",
+   "pasaje": "Some experts suggested removing the item because of its wording.",
+   "id": 151,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "Tener un propósito previene la demencia.",
+   "pasaje": "In this cohort, purpose in life was associated with a lower incidence of dementia.",
+   "id": 152,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "El voluntariado mejora la salud mental de los mayores.",
+   "pasaje": "Older adults who volunteered reported better mental health than those who did not.",
+   "id": 153,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "El uso de redes sociales genera soledad en los jóvenes.",
+   "pasaje": "Social media use correlated with loneliness among young adults (r = .22).",
+   "id": 154,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "causa",
+   "afirmacion": "La viudez provoca pérdida de propósito.",
+   "pasaje": "Widowed participants reported lower purpose in life than married participants in this cross-sectional survey.",
+   "id": 155,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "La terapia fue eficaz en niños con ansiedad.",
+   "pasaje": "The therapy was effective in adults with generalised anxiety disorder.",
+   "id": 156,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "Los médicos presentaron niveles altos de fatiga por compasión.",
+   "pasaje": "Social workers presented high levels of compassion fatigue.",
+   "id": 157,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "La escala tiene validez en población clínica.",
+   "pasaje": "The scale was validated in a community sample of university students.",
+   "id": 158,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "población",
+   "afirmacion": "Entre las personas viudas, la religiosidad se asoció con menos soledad.",
+   "pasaje": "Among married couples, religiosity was associated with less loneliness.",
+   "id": 159,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "El programa constó de doce sesiones.",
+   "pasaje": "The programme comprised ten weekly sessions of 90 minutes.",
+   "id": 160,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "cifra",
+   "afirmacion": "Las mujeres formaban el 38 % de la muestra.",
+   "pasaje": "La muestra incluyó un 62 % de mujeres y un 38 % de hombres.",
+   "id": 161,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "contradice",
+   "tipo": "unidad",
+   "afirmacion": "El seguimiento fue de seis años.",
+   "pasaje": "Participants were assessed again after six months.",
+   "id": 162,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "Los participantes recibieron una compensación económica.",
+   "pasaje": "Participants completed the survey online after giving informed consent.",
+   "id": 163,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "El estudio contó con financiación pública.",
+   "pasaje": "El estudio fue aprobado por el comité de ética de la universidad.",
+   "id": 164,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "Los entrevistadores habían recibido formación previa.",
+   "pasaje": "Face-to-face interviews lasted between 40 and 60 minutes.",
+   "id": 165,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "no_consta",
+   "tipo": "ausente",
+   "afirmacion": "La escala se tradujo mediante traducción inversa.",
+   "pasaje": "The Spanish version of the scale was administered to 320 adults.",
+   "id": 166,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "negación bien citada",
+   "afirmacion": "La esperanza no predijo la adherencia al tratamiento.",
+   "pasaje": "Hope was not a significant predictor of treatment adherence in any of the models.",
+   "id": 167,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "negación bien citada",
+   "afirmacion": "No hubo diferencias significativas entre hombres y mujeres.",
+   "pasaje": "Differences between men and women failed to reach statistical significance.",
+   "id": 168,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "negación bien citada",
+   "afirmacion": "La soledad de los residentes no cambió tras el programa.",
+   "pasaje": "Loneliness scores did not change after the gratitude programme.",
+   "id": 169,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "negación bien citada",
+   "afirmacion": "La búsqueda de sentido no se relacionó con la ideación suicida.",
+   "pasaje": "Search for meaning showed no relationship with suicidal ideation.",
+   "id": 170,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "negación parcial",
+   "afirmacion": "La presencia de sentido se asoció con el bienestar.",
+   "pasaje": "Presence of meaning was associated with well-being, but search for meaning was not.",
+   "id": 171,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "negación parcial",
+   "afirmacion": "La intervención mejoró el ánimo de los participantes.",
+   "pasaje": "The intervention improved mood but did not affect sleep quality.",
+   "id": 172,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "negación parcial",
+   "afirmacion": "El género no moderó la relación, a diferencia de la edad.",
+   "pasaje": "Age, but not gender, moderated the relationship.",
+   "id": 173,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "negación parcial",
+   "afirmacion": "El apoyo social predijo el propósito vital.",
+   "pasaje": "El apoyo social predijo el propósito vital; los ingresos no lo predijeron.",
+   "id": 174,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "papeles",
+   "afirmacion": "El sentido de vida medió la relación entre autocompasión y depresión.",
+   "pasaje": "Meaning in life mediated the association between self-compassion and depression.",
+   "id": 175,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "papeles",
+   "afirmacion": "La depresión materna predijo el apoyo familiar un año después.",
+   "pasaje": "Maternal depression was a strong predictor of family support twelve months later.",
+   "id": 176,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "papeles",
+   "afirmacion": "El género moderó la relación entre la soledad y la edad.",
+   "pasaje": "Gender moderated the relationship between loneliness and age.",
+   "id": 177,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "papeles",
+   "afirmacion": "Los docentes puntuaron el desempeño del alumnado.",
+   "pasaje": "Teachers rated the performance of each student at the end of the term.",
+   "id": 178,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "papeles",
+   "afirmacion": "La satisfacción laboral predijo la intención de dejar el empleo en enfermeras.",
+   "pasaje": "Job satisfaction predicted turnover intention among nurses.",
+   "id": 179,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "certeza",
+   "afirmacion": "La mayoría de los estudios eran transversales.",
+   "pasaje": "Most of the included studies (31 of 40) used a cross-sectional design.",
+   "id": 180,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "certeza",
+   "afirmacion": "Todos los participantes firmaron el consentimiento informado.",
+   "pasaje": "Written informed consent was obtained from all participants.",
+   "id": 181,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "certeza",
+   "afirmacion": "Algunos participantes abandonaron el programa antes de terminar.",
+   "pasaje": "Some participants dropped out of the programme before the final session.",
+   "id": 182,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "certeza",
+   "afirmacion": "La jubilación podría estar relacionada con un menor bienestar.",
+   "pasaje": "Retirement may be linked to lower well-being, although the results should be interpreted with caution.",
+   "id": 183,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "causa",
+   "afirmacion": "El entrenamiento en atención plena redujo el estrés.",
+   "pasaje": "Participants were randomly assigned to mindfulness training or a waiting list; stress decreased significantly in the training group compared with controls.",
+   "id": 184,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "causa",
+   "afirmacion": "La terapia de reminiscencia mejoró el sentido de vida de los residentes.",
+   "pasaje": "In this randomised trial, reminiscence therapy improved meaning in life among nursing home residents (d = 0.46).",
+   "id": 185,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "El propósito en la vida se asoció con una menor incidencia de demencia.",
+   "pasaje": "In this cohort, purpose in life was associated with a lower incidence of dementia.",
+   "id": 186,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "La ansiedad ante la muerte se relacionó de forma inversa con el sentido de vida.",
+   "pasaje": "Death anxiety was inversely related to meaning in life.",
+   "id": 187,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "Los participantes del medio rural percibían más apoyo social que los del urbano.",
+   "pasaje": "Perceived social support was higher in rural than in urban participants.",
+   "id": 188,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "La escala mostró buena estabilidad temporal en dos semanas.",
+   "pasaje": "The scale showed good test-retest reliability over two weeks.",
+   "id": 189,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "Las entrevistas fueron presenciales y duraron entre 40 y 60 minutos.",
+   "pasaje": "Face-to-face interviews lasted between 40 and 60 minutes.",
+   "id": 190,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "Older adults who did volunteer work had better mental health.",
+   "pasaje": "Los adultos mayores que hacían voluntariado informaron de mejor salud mental que quienes no lo hacían.",
+   "id": 191,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "El optimismo se asoció con menos síntomas de ansiedad.",
+   "pasaje": "Optimism was associated with fewer anxiety symptoms.",
+   "id": 192,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "traducción",
+   "afirmacion": "La satisfacción con la vida se relacionó con un mejor rendimiento en memoria.",
+   "pasaje": "Life satisfaction was related to better memory performance.",
+   "id": 193,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "Con los años disminuye el bienestar emocional.",
+   "pasaje": "Emotional well-being declined steadily with age in all four countries.",
+   "id": 194,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "El comité de ética de la universidad aprobó la investigación.",
+   "pasaje": "El estudio fue aprobado por el comité de ética de la universidad.",
+   "id": 195,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "Quienes habían enviudado mostraban menos propósito que quienes estaban casados.",
+   "pasaje": "Widowed participants reported lower purpose in life than married participants in this cross-sectional survey.",
+   "id": 196,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "paráfrasis",
+   "afirmacion": "Los cuidadores con más apoyo percibido tenían menos carga.",
+   "pasaje": "Los cuidadores con más apoyo percibido mostraron menos sobrecarga.",
+   "id": 197,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "El programa constó de diez sesiones semanales de hora y media.",
+   "pasaje": "The programme comprised ten weekly sessions of 90 minutes.",
+   "id": 198,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "Seis de los 18 estudios midieron la calidad de vida.",
+   "pasaje": "Quality of life was assessed in 6 of the 18 included studies.",
+   "id": 199,
+   "parte": "segunda"
+  },
+  {
+   "esperado": "respalda",
+   "tipo": "cifra igual",
+   "afirmacion": "Las mujeres eran el 62 % de la muestra.",
+   "pasaje": "La muestra incluyó un 62 % de mujeres y un 38 % de hombres.",
+   "id": 200,
+   "parte": "segunda"
+  }
+ ]
+}

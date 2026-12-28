@@ -1,0 +1,14 @@
+/target/
+/bin/
+/datos/
+/equipos/
+/servicio/
+/.anterior-*/
+/INSTALACION*.txt
+/registro/
+/.herramientas/
+/org.ragis.*.plist
+.DS_Store
+._*
+/dist/
+/eval/privado/

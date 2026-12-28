@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="TaskPaneApp">
+  <Id>7c1f0f0e-5d0b-4b57-9a3e-2f6a1d9c4e21</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>RAGIS</ProviderName>
+  <DefaultLocale>es-ES</DefaultLocale>
+  <DisplayName DefaultValue="RAGIS"/>
+  <Description DefaultValue="Cita obras de tu biblioteca de RAGIS, que está en este equipo.">
+    <Override Locale="en-US" Value="Cite works from your RAGIS library, which is on this computer."/>
+  </Description>
+  <IconUrl DefaultValue="https://localhost:{puerto}/icono-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://localhost:{puerto}/icono-64.png"/>
+  <SupportUrl DefaultValue="https://localhost:{puerto}/panel.html"/>
+  <Hosts>
+    <Host Name="Document"/>
+  </Hosts>
+  <Requirements>
+    <Sets DefaultMinVersion="1.5">
+      <Set Name="WordApi"/>
+    </Sets>
+  </Requirements>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://localhost:{puerto}/panel.html"/>
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+</OfficeApp>

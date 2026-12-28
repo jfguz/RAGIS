@@ -1,0 +1,96 @@
+{
+ "particion": "reservada",
+ "fecha": "2026-12-26",
+ "temas": [
+  {
+   "tema": "Educación: aula invertida en enfermería",
+   "conocidos": 52,
+   "gemelas": 0,
+   "en_100": 24,
+   "en_100_sin_filtro": 24,
+   "en_todas": 36,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 35.3,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 27,
+    "comparten_referencias": 16,
+    "se_citan_juntas": 5,
+    "ninguna": 4
+   }
+  },
+  {
+   "tema": "Materiales: celdas solares de perovskita",
+   "conocidos": 36,
+   "gemelas": 0,
+   "en_100": 17,
+   "en_100_sin_filtro": 16,
+   "en_todas": 22,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 40.4,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 30,
+    "comparten_referencias": 1,
+    "se_citan_juntas": 5,
+    "ninguna": 0
+   }
+  },
+  {
+   "tema": "Economía: transferencias monetarias condicionadas",
+   "conocidos": 33,
+   "gemelas": 0,
+   "en_100": 10,
+   "en_100_sin_filtro": 10,
+   "en_todas": 12,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 25.3,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 12,
+    "comparten_referencias": 13,
+    "se_citan_juntas": 6,
+    "ninguna": 2
+   }
+  },
+  {
+   "tema": "Lingüística: bilingüismo y funciones ejecutivas",
+   "conocidos": 43,
+   "gemelas": 0,
+   "en_100": 22,
+   "en_100_sin_filtro": 21,
+   "en_todas": 31,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 31.4,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 12,
+    "comparten_referencias": 28,
+    "se_citan_juntas": 3,
+    "ninguna": 0
+   }
+  },
+  {
+   "tema": "América Latina: diagnóstico nutricional de cultivos, DRIS (en español)",
+   "conocidos": 58,
+   "gemelas": 0,
+   "en_100": 16,
+   "en_100_sin_filtro": 16,
+   "en_todas": 31,
+   "sugerencias": 400,
+   "con_motivo": 400,
+   "segundos": 19.3,
+   "aviso": "",
+   "relaciones": {
+    "se_citan": 15,
+    "comparten_referencias": 34,
+    "se_citan_juntas": 2,
+    "ninguna": 7
+   }
+  }
+ ]
+}

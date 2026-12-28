@@ -1,0 +1,641 @@
+{
+ "descripcion": "Conjunto de referencia para comparar versiones de la búsqueda de literatura de RAGIS. Cada consulta lleva sus trabajos «imprescindibles» (DOI, título y año, comprobados contra Crossref y doi.org). AVISO: lo eligió un modelo de IA, no expertos del tema; las consultas en inglés se escogieron de memoria entre trabajos fundamentales y las de español entre los trabajos en español más citados de cada tema, revisados uno a uno. Sirve para comparar versiones, no como medida absoluta de calidad.",
+ "creado": "2026-12-15",
+ "consultas": [
+  {
+   "consulta": "meaning in life questionnaire presence search",
+   "idioma": "en",
+   "area": "psicología",
+   "imprescindibles": [
+    {
+     "doi": "10.1037/0022-0167.53.1.80",
+     "titulo": "The meaning in life questionnaire: Assessing the presence of and search for meaning in life.",
+     "anio": 2006
+    },
+    {
+     "doi": "10.1037/0022-3514.57.6.1069",
+     "titulo": "Happiness is everything, or is it? Explorations on the meaning of psychological well-being.",
+     "anio": 1989
+    },
+    {
+     "doi": "10.1207/s15327752jpa4901_13",
+     "titulo": "The Satisfaction With Life Scale",
+     "anio": 1985
+    }
+   ]
+  },
+  {
+   "consulta": "self-efficacy theory behavioral change",
+   "idioma": "en",
+   "area": "psicología",
+   "imprescindibles": [
+    {
+     "doi": "10.1037/0033-295x.84.2.191",
+     "titulo": "Self-efficacy: Toward a unifying theory of behavioral change.",
+     "anio": 1977
+    },
+    {
+     "doi": "10.1037/0003-066x.37.2.122",
+     "titulo": "Self-efficacy mechanism in human agency.",
+     "anio": 1982
+    },
+    {
+     "doi": "10.1146/annurev.psych.52.1.1",
+     "titulo": "Social Cognitive Theory: An Agentic Perspective",
+     "anio": 2001
+    }
+   ]
+  },
+  {
+   "consulta": "resilience construct risk adversity",
+   "idioma": "en",
+   "area": "psicología",
+   "imprescindibles": [
+    {
+     "doi": "10.1111/1467-8624.00164",
+     "titulo": "The Construct of Resilience: A Critical Evaluation and Guidelines for Future Work",
+     "anio": 2000
+    },
+    {
+     "doi": "10.1002/da.10113",
+     "titulo": "Development of a new resilience scale: The Connor-Davidson Resilience Scale (CD-RISC)",
+     "anio": 2003
+    },
+    {
+     "doi": "10.1037/0003-066x.59.1.20",
+     "titulo": "Loss, Trauma, and Human Resilience: Have We Underestimated the Human Capacity to Thrive After Extremely Aversive Events?",
+     "anio": 2004
+    }
+   ]
+  },
+  {
+   "consulta": "cognitive behavioral therapy efficacy meta-analyses",
+   "idioma": "en",
+   "area": "psicología",
+   "imprescindibles": [
+    {
+     "doi": "10.1007/s10608-012-9476-1",
+     "titulo": "The Efficacy of Cognitive Behavioral Therapy: A Review of Meta-analyses",
+     "anio": 2012
+    },
+    {
+     "doi": "10.1016/j.cpr.2005.07.003",
+     "titulo": "The empirical status of cognitive-behavioral therapy: A review of meta-analyses",
+     "anio": 2006
+    }
+   ]
+  },
+  {
+   "consulta": "PRISMA statement systematic reviews reporting",
+   "idioma": "en",
+   "area": "medicina clínica",
+   "imprescindibles": [
+    {
+     "doi": "10.1371/journal.pmed.1000097",
+     "titulo": "Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement",
+     "anio": 2009
+    },
+    {
+     "doi": "10.1136/bmj.n71",
+     "titulo": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+     "anio": 2021
+    },
+    {
+     "doi": "10.1136/bmj.b2700",
+     "titulo": "The PRISMA statement for reporting systematic reviews and meta-analyses of studies that evaluate healthcare interventions: explanation and elaboration",
+     "anio": 2009
+    }
+   ]
+  },
+  {
+   "consulta": "CONSORT randomised trials reporting guideline",
+   "idioma": "en",
+   "area": "medicina clínica",
+   "imprescindibles": [
+    {
+     "doi": "10.1136/bmj.c332",
+     "titulo": "CONSORT 2010 Statement: updated guidelines for reporting parallel group randomised trials",
+     "anio": 2010
+    },
+    {
+     "doi": "10.1136/bmj.c869",
+     "titulo": "CONSORT 2010 Explanation and Elaboration: updated guidelines for reporting parallel group randomised trials",
+     "anio": 2010
+    },
+    {
+     "doi": "10.1136/bmj.d5928",
+     "titulo": "The Cochrane Collaboration's tool for assessing risk of bias in randomised trials",
+     "anio": 2011
+    }
+   ]
+  },
+  {
+   "consulta": "heterogeneity inconsistency meta-analysis bias",
+   "idioma": "en",
+   "area": "medicina clínica",
+   "imprescindibles": [
+    {
+     "doi": "10.1136/bmj.327.7414.557",
+     "titulo": "Measuring inconsistency in meta-analyses",
+     "anio": 2003
+    },
+    {
+     "doi": "10.1016/0197-2456(86)90046-2",
+     "titulo": "Meta-analysis in clinical trials",
+     "anio": 1986
+    },
+    {
+     "doi": "10.1136/bmj.315.7109.629",
+     "titulo": "Bias in meta-analysis detected by a simple, graphical test",
+     "anio": 1997
+    }
+   ]
+  },
+  {
+   "consulta": "COVID-19 pandemic mental health quarantine",
+   "idioma": "en",
+   "area": "salud pública",
+   "imprescindibles": [
+    {
+     "doi": "10.1016/s0140-6736(20)30460-8",
+     "titulo": "The psychological impact of quarantine and how to reduce it: rapid review of the evidence",
+     "anio": 2020
+    },
+    {
+     "doi": "10.1016/s2215-0366(20)30168-1",
+     "titulo": "Multidisciplinary research priorities for the COVID-19 pandemic: a call for action for mental health science",
+     "anio": 2020
+    },
+    {
+     "doi": "10.1056/nejmp2008017",
+     "titulo": "Mental Health and the Covid-19 Pandemic",
+     "anio": 2020
+    }
+   ]
+  },
+  {
+   "consulta": "physical activity health benefits inactivity",
+   "idioma": "en",
+   "area": "salud pública",
+   "imprescindibles": [
+    {
+     "doi": "10.1503/cmaj.051351",
+     "titulo": "Health benefits of physical activity: the evidence",
+     "anio": 2006
+    },
+    {
+     "doi": "10.1136/bjsports-2020-102955",
+     "titulo": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+     "anio": 2020
+    },
+    {
+     "doi": "10.1016/s0140-6736(12)61031-9",
+     "titulo": "Effect of physical inactivity on major non-communicable diseases worldwide: an analysis of burden of disease and life expectancy",
+     "anio": 2012
+    }
+   ]
+  },
+  {
+   "consulta": "loneliness social isolation mortality risk",
+   "idioma": "en",
+   "area": "salud pública",
+   "imprescindibles": [
+    {
+     "doi": "10.1371/journal.pmed.1000316",
+     "titulo": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+     "anio": 2010
+    },
+    {
+     "doi": "10.1177/1745691614568352",
+     "titulo": "Loneliness and Social Isolation as Risk Factors for Mortality",
+     "anio": 2015
+    },
+    {
+     "doi": "10.1007/s12160-010-9210-8",
+     "titulo": "Loneliness Matters: A Theoretical and Empirical Review of Consequences and Mechanisms",
+     "anio": 2010
+    }
+   ]
+  },
+  {
+   "consulta": "formative assessment learning achievement feedback",
+   "idioma": "en",
+   "area": "educación",
+   "imprescindibles": [
+    {
+     "doi": "10.1080/0969595980050102",
+     "titulo": "Assessment and Classroom Learning",
+     "anio": 1998
+    },
+    {
+     "doi": "10.3102/003465430298487",
+     "titulo": "The Power of Feedback",
+     "anio": 2007
+    },
+    {
+     "doi": "10.1007/bf00117714",
+     "titulo": "Formative assessment and the design of instructional systems",
+     "anio": 1989
+    }
+   ]
+  },
+  {
+   "consulta": "problem-based learning effectiveness instruction",
+   "idioma": "en",
+   "area": "educación",
+   "imprescindibles": [
+    {
+     "doi": "10.1023/b:edpr.0000034022.16470.f3",
+     "titulo": "Problem-Based Learning: What and How Do Students Learn?",
+     "anio": 2004
+    },
+    {
+     "doi": "10.1207/s15326985ep4102_1",
+     "titulo": "Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching",
+     "anio": 2006
+    },
+    {
+     "doi": "10.1016/s0959-4752(02)00025-7",
+     "titulo": "Effects of problem-based learning: a meta-analysis",
+     "anio": 2003
+    }
+   ]
+  },
+  {
+   "consulta": "deep learning neural networks review",
+   "idioma": "en",
+   "area": "informática y métodos",
+   "imprescindibles": [
+    {
+     "doi": "10.1038/nature14539",
+     "titulo": "Deep learning",
+     "anio": 2015
+    },
+    {
+     "doi": "10.1023/a:1010933404324",
+     "titulo": "Random Forests",
+     "anio": 2001
+    },
+    {
+     "doi": "10.1162/neco.1997.9.8.1735",
+     "titulo": "Long Short-Term Memory",
+     "anio": 1997
+    }
+   ]
+  },
+  {
+   "consulta": "statistical power effect size sample",
+   "idioma": "en",
+   "area": "informática y métodos",
+   "imprescindibles": [
+    {
+     "doi": "10.1037/0033-2909.112.1.155",
+     "titulo": "A power primer.",
+     "anio": 1992
+    },
+    {
+     "doi": "10.3758/bf03193146",
+     "titulo": "G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences",
+     "anio": 2007
+    },
+    {
+     "doi": "10.1038/nrn3475",
+     "titulo": "Power failure: why small sample size undermines the reliability of neuroscience",
+     "anio": 2013
+    }
+   ]
+  },
+  {
+   "consulta": "thematic analysis qualitative research psychology",
+   "idioma": "en",
+   "area": "ciencias sociales",
+   "imprescindibles": [
+    {
+     "doi": "10.1191/1478088706qp063oa",
+     "titulo": "Using thematic analysis in psychology",
+     "anio": 2006
+    },
+    {
+     "doi": "10.1093/intqhc/mzm042",
+     "titulo": "Consolidated criteria for reporting qualitative research (COREQ): a 32-item checklist for interviews and focus groups",
+     "anio": 2007
+    },
+    {
+     "doi": "10.1177/1049732305276687",
+     "titulo": "Three Approaches to Qualitative Content Analysis",
+     "anio": 2005
+    }
+   ]
+  },
+  {
+   "consulta": "resiliencia definición características concepto",
+   "idioma": "es",
+   "area": "psicología",
+   "imprescindibles": [
+    {
+     "doi": "10.5944/rppc.vol.11.num.3.2006.4024",
+     "titulo": "Resiliencia : definición, características y utilidad del concepto",
+     "anio": 2006
+    },
+    {
+     "doi": "10.11600/rlcsnj.11.1.833",
+     "titulo": "Desarrollo teórico de la Resiliencia y su aplicación en situaciones adversas: Una revisión analítica",
+     "anio": 2025
+    }
+   ]
+  },
+  {
+   "consulta": "síndrome de burnout profesionales de la salud",
+   "idioma": "es",
+   "area": "medicina clínica",
+   "imprescindibles": [
+    {
+     "doi": "10.15178/va.2010.112.42-80",
+     "titulo": "El síndrome de Burnout. Evolución conceptual y estado actual de la cuestión",
+     "anio": 2010
+    },
+    {
+     "doi": "10.1590/s0036-36342002000100005",
+     "titulo": "Validez factorial de la adaptación al español del Maslach Burnout Inventory-General Survey",
+     "anio": 2002
+    },
+    {
+     "doi": "10.1590/s1135-57271997000300008",
+     "titulo": "Aspectos epidemiológicos del síndrome de Burnout en personal sanitario",
+     "anio": 1997
+    }
+   ]
+  },
+  {
+   "consulta": "calidad de vida relacionada con la salud",
+   "idioma": "es",
+   "area": "salud pública",
+   "imprescindibles": [
+    {
+     "doi": "10.4067/s0717-95532003000200002",
+     "titulo": "CALIDAD DE VIDA RELACIONADA CON LA SALUD: ASPECTOS CONCEPTUALES",
+     "anio": 2003
+    },
+    {
+     "doi": "10.4067/s0718-48082012000100006",
+     "titulo": "Calidad de vida: Una revisión teórica del concepto",
+     "anio": 2012
+    },
+    {
+     "doi": "10.1016/s0212-6567(01)70406-4",
+     "titulo": "El EuroQol-5D: una alternativa sencilla para la medición de la calidad de vida relacionada con la salud en atención primaria",
+     "anio": 2001
+    }
+   ]
+  },
+  {
+   "consulta": "bienestar psicológico apoyo social adultos mayores",
+   "idioma": "es",
+   "area": "psicología",
+   "imprescindibles": [
+    {
+     "doi": "10.4067/s0718-48082012000200002",
+     "titulo": "Bienestar Psicológico, Apoyo Social Percibido y Percepción de Salud en Adultos Mayores",
+     "anio": 2012
+    },
+    {
+     "doi": "10.18800/psico.200001.002",
+     "titulo": "Evaluación del bienestar psicológico en estudiantes adolescentes argentinos",
+     "anio": 2000
+    }
+   ]
+  },
+  {
+   "consulta": "diseños de investigación y validación de instrumentos en psicología",
+   "idioma": "es",
+   "area": "informática y métodos",
+   "imprescindibles": [
+    {
+     "doi": "10.6018/analesps.29.3.178511",
+     "titulo": "Un sistema de clasificación de los diseños de investigación en psicología",
+     "anio": 2013
+    },
+    {
+     "doi": "10.6018/analesps.30.3.199361",
+     "titulo": "El análisis factorial exploratorio de los ítems: una guía práctica, revisada y actualizada",
+     "anio": 2014
+    },
+    {
+     "doi": "10.7334/psicothema2013.24",
+     "titulo": "Directrices para la traducción y adaptación de los tests: segunda edición",
+     "anio": 2013
+    }
+   ]
+  },
+  {
+   "consulta": "declaración PRISMA revisiones sistemáticas",
+   "idioma": "es",
+   "area": "medicina clínica",
+   "imprescindibles": [
+    {
+     "doi": "10.1016/j.recesp.2021.06.016",
+     "titulo": "Declaración PRISMA 2020: una guía actualizada para la publicación de revisiones sistemáticas",
+     "anio": 2021
+    },
+    {
+     "doi": "10.1016/j.rec.2021.07.010",
+     "titulo": "Declaración PRISMA 2020: una guía actualizada para la publicación de revisiones sistemáticas",
+     "anio": 2021
+    },
+    {
+     "doi": "10.1016/j.medcli.2016.02.025",
+     "titulo": "La extensión de la declaración PRISMA para revisiones sistemáticas que incorporan metaanálisis en red: PRISMA-NMA",
+     "anio": 2016
+    }
+   ]
+  },
+  {
+   "consulta": "competencia digital docente",
+   "idioma": "es",
+   "area": "educación",
+   "imprescindibles": [
+    {
+     "doi": "10.21071/edmetic.v9i1.12462",
+     "titulo": "Marco Europeo de Competencia Digital Docente «DigCompEdu». Traducción y adaptación del cuestionario «DigCompEdu Check-In»",
+     "anio": 2020
+    },
+    {
+     "doi": "10.6018/riite2016/257631",
+     "titulo": "Competencia digital y competencia digital docente: una panorámica sobre el estado de la cuestión",
+     "anio": 2016
+    },
+    {
+     "doi": "10.30827/profesorado.v23i3.9421",
+     "titulo": "Las TIC y la formación inicial de los docentes. Modelos y competencias digitales",
+     "anio": 2019
+    }
+   ]
+  },
+  {
+   "consulta": "educación a distancia en la pandemia de COVID-19",
+   "idioma": "es",
+   "area": "educación",
+   "imprescindibles": [
+    {
+     "doi": "10.5944/ried.24.1.28080",
+     "titulo": "COVID-19 y educación a distancia digital: preconfinamiento, confinamiento y posconfinamiento",
+     "anio": 2020
+    },
+    {
+     "doi": "10.14201/eks.23013",
+     "titulo": "La evaluación online en la educación superior en tiempos de la COVID-19",
+     "anio": 2020
+    },
+    {
+     "doi": "10.14201/eks.20327",
+     "titulo": "Educación virtual para todos: una revisión sistemática",
+     "anio": 2020
+    }
+   ]
+  },
+  {
+   "consulta": "salud mental del personal de salud durante la COVID-19",
+   "idioma": "es",
+   "area": "salud pública",
+   "imprescindibles": [
+    {
+     "doi": "10.20453/rnp.v83i1.3687",
+     "titulo": "Impacto de  la  epidemia del Coronavirus (COVID-19) en la salud mental del personal de salud y en la población general de China",
+     "anio": 2020
+    },
+    {
+     "doi": "10.1590/0102-311x00054020",
+     "titulo": "Niveles de estrés, ansiedad y depresión en la primera fase del brote del COVID-19 en una muestra recogida en el norte de España",
+     "anio": 2020
+    },
+    {
+     "doi": "10.29375/01237047.3890",
+     "titulo": "Estrés laboral, ansiedad y miedo al COVID-19 en médicos generales colombianos",
+     "anio": 2020
+    }
+   ]
+  },
+  {
+   "consulta": "competencias emocionales en la educación",
+   "idioma": "es",
+   "area": "educación",
+   "imprescindibles": [
+    {
+     "doi": "10.5944/educxx1.1.10.297",
+     "titulo": "Las competencias emocionales",
+     "anio": 2007
+    },
+    {
+     "doi": "10.22201/iisue.20072872e.2015.16.154",
+     "titulo": "Inteligencia emocional y competencias emocionales en educación superior ¿un mismo concepto?",
+     "anio": 2015
+    },
+    {
+     "doi": "10.35362/rie3334005",
+     "titulo": "La importancia de desarrollar la inteligencia emocional en el profesorado",
+     "anio": 2004
+    }
+   ]
+  },
+  {
+   "consulta": "rendimiento académico y motivación en estudiantes",
+   "idioma": "es",
+   "area": "educación",
+   "imprescindibles": [
+    {
+     "doi": "10.15517/revedu.v31i1.1252",
+     "titulo": "Factores asociados al rendimiento académico en estudiantes universitarios, una reflexión desde la calidad de la educación superior pública",
+     "anio": 2012
+    },
+    {
+     "doi": "10.15517/revedu.v33i2.510",
+     "titulo": "Motivación: perspectivas teóricas y algunas consideraciones de su importancia en el ámbito educativo",
+     "anio": 2009
+    },
+    {
+     "doi": "10.15517/ap.v32i125.32123",
+     "titulo": "Motivación escolar, inteligencia emocional y rendimiento académico en estudiantes de Educación Secundaria Obligatoria",
+     "anio": 2018
+    }
+   ]
+  },
+  {
+   "consulta": "técnicas de muestreo y encuesta en investigación",
+   "idioma": "es",
+   "area": "informática y métodos",
+   "imprescindibles": [
+    {
+     "doi": "10.4067/s0717-95022017000100037",
+     "titulo": "Técnicas de Muestreo sobre una Población a Estudio",
+     "anio": 2017
+    },
+    {
+     "doi": "10.1016/s0212-6567(03)70728-8",
+     "titulo": "La encuesta como técnica de investigación. Elaboración de cuestionarios y tratamiento estadístico de los datos (I)",
+     "anio": 2003
+    },
+    {
+     "doi": "10.29262/ram.v63i2.181",
+     "titulo": "El protocolo de investigación III: la población de estudio",
+     "anio": 2016
+    }
+   ]
+  },
+  {
+   "consulta": "convivencia escolar concepto",
+   "idioma": "es",
+   "area": "ciencias sociales",
+   "imprescindibles": [
+    {
+     "doi": "10.5027/psicoperspectivas-vol18-issue1-fulltext-1486",
+     "titulo": "Convivencia Escolar: Una revisión del concepto",
+     "anio": 2019
+    },
+    {
+     "doi": "10.30827/dreh.v0i1.7166",
+     "titulo": "Convivencia escolar en Educación Primaria. Las habilidades sociales del alumnado como variable moduladora",
+     "anio": 2011
+    }
+   ]
+  },
+  {
+   "consulta": "investigación cualitativa participativa triangulación fenomenológica",
+   "idioma": "es",
+   "area": "ciencias sociales",
+   "imprescindibles": [
+    {
+     "doi": "10.18175/vys3.1.2012.07",
+     "titulo": "Investigación-acción participativa: una metodología integradora del conocimiento y la acción",
+     "anio": 2012
+    },
+    {
+     "doi": "10.12795/pixelbit.2015.i47.05",
+     "titulo": "La triangulación de datos como estrategia en investigación educativa",
+     "anio": 2015
+    },
+    {
+     "doi": "10.16925/2382-3984.2019.01.03",
+     "titulo": "Análisis fenomenológico interpretativo",
+     "anio": 2019
+    }
+   ]
+  },
+  {
+   "consulta": "inteligencia artificial en la educación superior",
+   "idioma": "es",
+   "area": "informática y métodos",
+   "imprescindibles": [
+    {
+     "doi": "10.20511/pyr2019.v7n2.274",
+     "titulo": "Inteligencia artificial y sus implicaciones en la educación superior",
+     "anio": 2019
+    },
+    {
+     "doi": "10.5944/ried.25.2.32332",
+     "titulo": "La Inteligencia Artificial como recurso educativo durante la formación inicial del profesorado",
+     "anio": 2022
+    }
+   ]
+  }
+ ]
+}

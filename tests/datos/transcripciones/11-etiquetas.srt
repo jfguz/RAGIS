@@ -1,0 +1,7 @@
+1
+00:00:01,000 --> 00:00:03,000
+<i>En cursiva</i> y <font color="#ff0000">en rojo</font> {\an8}arriba.
+
+2
+00:00:03,500 --> 00:00:05,000
+Si a < b y b > c, entonces 3 &lt; 4 &amp; ya.

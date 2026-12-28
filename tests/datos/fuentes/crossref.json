@@ -1,0 +1,14 @@
+{"status": "ok", "message-type": "work-list", "message": {"total-results": 5000, "items": [
+ {"DOI": "10.5555/RAGIS.CR.1", "type": "journal-article", "title": ["Estudio inventado sobre el sentido de la vida"],
+  "author": [{"family": "Ficticio", "given": "Pedro"}, {"family": "Prueba", "given": "Marta"}],
+  "issued": {"date-parts": [[2018, 5]]}, "container-title": ["Revista Imaginaria de Prueba"], "volume": "7", "issue": "2", "page": "10-20",
+  "is-referenced-by-count": 77, "abstract": "<jats:p>Resumen inventado <jats:italic>sin</jats:italic> texto real.</jats:p>"},
+ {"DOI": "10.5555/ragis.cr.2", "type": "journal-article", "title": ["Trabajo inventado y retractado"], "author": [{"name": "Grupo Ficticio"}],
+  "issued": {"date-parts": [[2015]]}, "container-title": ["Revista Imaginaria de Prueba"], "is-referenced-by-count": 900,
+  "updated-by": [
+   {"DOI": "10.5555/RAGIS.CR.AVISO", "type": "retraction", "label": "Retraction", "source": "retraction-watch", "updated": {"date-parts": [[2020, 2, 6]]}},
+   {"DOI": "10.5555/ragis.cr.fe", "type": "erratum", "label": "Erratum", "source": "publisher", "updated": {"date-parts": [[2016, 1, 1]]}}]},
+ {"DOI": "10.5555/ragis.cr.comp", "type": "component", "title": ["Figura 1 inventada"], "issued": {"date-parts": [[2018]]}},
+ {"DOI": "10.5555/ragis.cr.sintitulo", "type": "journal-article", "issued": {"date-parts": [[2018]]}},
+ {"DOI": "10.5555/ragis.cr.pre", "type": "posted-content", "title": ["Preprint inventado"], "author": [{"family": "Borrador", "given": "Eva"}], "issued": {"date-parts": [[2024]]}}
+]}}

@@ -1,0 +1,2824 @@
+{
+ "leeme": [
+  "Diez temas para «Descubrir». Cada uno es una revisión publicada: cinco de sus referencias son las semillas y las demás, lo que hay que encontrar.",
+  "Se eligieron con una regla fija, antes de medir nada: por tema, la primera revisión que da Crossref por relevancia (2014-2022) con la palabra del tema y review/survey/revisión en el título, 30 a 90 referencias en Crossref y 30 a 80 en OpenAlex, sin retractar.",
+  "Semillas: de las referencias con DOI, que son artículos con diez o más referencias en OpenAlex y comparten alguna palabra con el título de la revisión, las cinco primeras según sha256(DOI de la revisión + identificador).",
+  "«ajuste» sirvió para elegir los pesos; «reservada» se mide una sola vez, al final."
+ ],
+ "temas": [
+  {
+   "tema": "Psicología: sentido de la vida en salud mental",
+   "particion": "ajuste",
+   "revision": {
+    "doi": "10.1080/01612840.2016.1253804",
+    "titulo": "Meaning in Life and Meaning of Life in Mental Health Care: An Integrative Literature Review",
+    "anio": 2016
+   },
+   "semillas": [
+    "10.1037/0022-0167.52.4.574",
+    "10.1080/13607869856812",
+    "10.1002/jclp.22053",
+    "10.1002/1097-4679(198601)42:1<5::aid-jclp2270420102>3.0.co;2-9",
+    "10.1177/0022167813477733"
+   ],
+   "conocidos": [
+    {
+     "id": "W1547450212",
+     "doi": "10.3233/efi-2004-22201",
+     "titulo": "Strategies for ensuring trustworthiness in qualitative research projects",
+     "anio": 2004
+    },
+    {
+     "id": "W1559496265",
+     "doi": "10.4324/9780203991701",
+     "titulo": "Modern Man in Search of a Soul",
+     "anio": 1935
+    },
+    {
+     "id": "W1567757706",
+     "doi": "",
+     "titulo": "Conceptual models of nursing : analysis and application",
+     "anio": 2005
+    },
+    {
+     "id": "W1680898947",
+     "doi": "10.1093/oxfordhb/9780195187243.013.0064",
+     "titulo": "Meaning in Life",
+     "anio": 2009
+    },
+    {
+     "id": "W1851015044",
+     "doi": "10.1111/ecc.12152",
+     "titulo": "Sources of meaning in cancer patients - influences on global meaning, anxiety and depression in a longitudinal study",
+     "anio": 2013
+    },
+    {
+     "id": "W1927416050",
+     "doi": "10.1080/00332747.1973.11023774",
+     "titulo": "The Development of Meaning in Life",
+     "anio": 1973
+    },
+    {
+     "id": "W1966603703",
+     "doi": "10.1037/0022-3514.57.6.1069",
+     "titulo": "Happiness is everything, or is it? Explorations on the meaning of psychological well-being.",
+     "anio": 1989
+    },
+    {
+     "id": "W1968145646",
+     "doi": "10.2466/pr0.1983.52.2.427",
+     "titulo": "Young Adolescents' Meaning in Life",
+     "anio": 1983
+    },
+    {
+     "id": "W1978877190",
+     "doi": "10.1002/1097-4679(196404)20:2<200::aid-jclp2270200203>3.0.co;2-u",
+     "titulo": "An experimental study in existentialism: The psychometric approach to Frankl's concept ofnoogenic neurosis",
+     "anio": 1964
+    },
+    {
+     "id": "W1996054623",
+     "doi": "10.1080/17439760.2013.830760",
+     "titulo": "The mind’s eye: A photographic method for understanding meaning in people’s lives",
+     "anio": 2013
+    },
+    {
+     "id": "W1999224230",
+     "doi": "10.2466/pr0.1981.49.1.87",
+     "titulo": "Adults' Meaning in Life",
+     "anio": 1981
+    },
+    {
+     "id": "W2003733704",
+     "doi": "10.1080/17439760.2013.830761",
+     "titulo": "Sources and motives for personal meaning in adulthood",
+     "anio": 2013
+    },
+    {
+     "id": "W2003992794",
+     "doi": "10.1111/j.2044-8295.1992.tb02429.x",
+     "titulo": "On the relation between meaning in life and psychological well‐being",
+     "anio": 1992
+    },
+    {
+     "id": "W2009716067",
+     "doi": "10.1300/j074v09n03_04",
+     "titulo": "Sources of Personal Meaning in Life for a Sample of Younger and Older Urban Australian Women",
+     "anio": 1997
+    },
+    {
+     "id": "W2015174326",
+     "doi": "10.1177/0022167807300204",
+     "titulo": "Meaning in Psychologists' Personal and Professional Lives",
+     "anio": 2007
+    },
+    {
+     "id": "W2024931905",
+     "doi": "10.1037/0090-5550.48.2.100",
+     "titulo": "Purpose in life as a mediator of adjustment after spinal cord injury.",
+     "anio": 2003
+    },
+    {
+     "id": "W2029545711",
+     "doi": "10.1300/j018v17n03_04",
+     "titulo": "The Sources of Meaning Profile (SOMP) with Aged Subjects Exhibiting Depressive Symptomatology",
+     "anio": 1997
+    },
+    {
+     "id": "W2031183410",
+     "doi": "10.2466/pr0.1972.30.1.79",
+     "titulo": "Validation of the Seeking of Noetic Goals Test with Schizophrenic and Normal S s",
+     "anio": 1972
+    },
+    {
+     "id": "W2043338082",
+     "doi": "10.1016/s0890-4065(96)90009-2",
+     "titulo": "Exploring personal meaning in an age-differentiated Australian sample: Another look at the Sources Of Meaning Profile (SOMP)",
+     "anio": 1996
+    },
+    {
+     "id": "W2048471852",
+     "doi": "10.1080/17439760802303127",
+     "titulo": "Meaning in life across the life span: Levels and correlates of meaning in life from emerging adulthood to older adulthood",
+     "anio": 2009
+    },
+    {
+     "id": "W2050246856",
+     "doi": "10.1016/0191-8869(89)90245-6",
+     "titulo": "Psychoticism and purpose in life",
+     "anio": 1989
+    },
+    {
+     "id": "W2051718698",
+     "doi": "10.1016/j.jpsychores.2009.02.006",
+     "titulo": "Meaning in life, anxiety, depression, and general health among smoking cessation patients",
+     "anio": 2009
+    },
+    {
+     "id": "W2053133047",
+     "doi": "10.1037/0003-066x.55.1.5",
+     "titulo": "Positive psychology: An introduction.",
+     "anio": 2000
+    },
+    {
+     "id": "W2054517267",
+     "doi": "10.1016/j.nedt.2012.02.022",
+     "titulo": "A structured approach to documenting a search strategy for publication: A 12 step guideline for authors",
+     "anio": 2012
+    },
+    {
+     "id": "W2056933617",
+     "doi": "10.1080/15325020802173660",
+     "titulo": "Terrorism in Two Cultures: Stress and Growth Following September 11 and the Madrid Train Bombings",
+     "anio": 2008
+    },
+    {
+     "id": "W2061687508",
+     "doi": "10.2466/pr0.1980.46.2.387",
+     "titulo": "Categorization of College Students' Meaning of Life",
+     "anio": 1980
+    },
+    {
+     "id": "W2069826700",
+     "doi": "10.1037/1089-2680.1.2.115",
+     "titulo": "Meaning in the Context of Stress and Coping",
+     "anio": 1997
+    },
+    {
+     "id": "W2072626374",
+     "doi": "10.1177/0022167802238816",
+     "titulo": "What Eminent People Have Said About The Meaning Of Life",
+     "anio": 2003
+    },
+    {
+     "id": "W2078226441",
+     "doi": "10.1002/jts.20460",
+     "titulo": "Posttraumatic stress disorder, guilt, depression, and meaning in life among military veterans",
+     "anio": 2009
+    },
+    {
+     "id": "W2078706917",
+     "doi": "10.2466/pr0.1990.67.1.3",
+     "titulo": "SOURCES OF MEANING THROUGH THE LIFESPAN",
+     "anio": 1990
+    },
+    {
+     "id": "W2080286621",
+     "doi": "10.1002/1097-4679(197410)30:4<562::aid-jclp2270300428>3.0.co;2-d",
+     "titulo": "Purpose-in-life and the Eysenck Personality Inventory",
+     "anio": 1974
+    },
+    {
+     "id": "W2083393856",
+     "doi": "10.1111/j.2044-8295.1996.tb02602.x",
+     "titulo": "Dimensions of life meaning: A qualitative investigation at mid‐life",
+     "anio": 1996
+    },
+    {
+     "id": "W2084544130",
+     "doi": "",
+     "titulo": "Mental health-psychiatric nursing : a holistic life-cycle approach",
+     "anio": 1984
+    },
+    {
+     "id": "W2101544921",
+     "doi": "10.1111/j.1365-2850.2008.01329.x",
+     "titulo": "Varying views of life among people with long‐term mental illness",
+     "anio": 2009
+    },
+    {
+     "id": "W2106343304",
+     "doi": "10.1037/0022-3514.82.6.1007",
+     "titulo": "Optimizing well-being: The empirical encounter of two traditions.",
+     "anio": 2002
+    },
+    {
+     "id": "W2111397943",
+     "doi": "10.1093/geronj/42.1.44",
+     "titulo": "Meaning and Purpose in Life and Well-being: a Life-span Perspective",
+     "anio": 1987
+    },
+    {
+     "id": "W2113373290",
+     "doi": "10.1111/j.1365-2648.2005.03621.x",
+     "titulo": "The integrative review: updated methodology",
+     "anio": 2005
+    },
+    {
+     "id": "W2113540035",
+     "doi": "10.1017/s0144686x96006307",
+     "titulo": "Sources of Personal Meaning For Older and Younger Australian and Israeli Women: Profiles and Comparisons",
+     "anio": 1997
+    },
+    {
+     "id": "W2115795251",
+     "doi": "10.1007/s10902-006-9011-8",
+     "titulo": "Stability and specificity of meaning in life and life satisfaction over one year",
+     "anio": 2006
+    },
+    {
+     "id": "W2121259211",
+     "doi": "10.1177/0146167213499186",
+     "titulo": "To Belong Is to Matter: Sense of Belonging Enhances Meaning in Life",
+     "anio": 2013
+    },
+    {
+     "id": "W2126252177",
+     "doi": "10.1002/1097-4679(197707)33:3<688::aid-jclp2270330316>3.0.co;2-f",
+     "titulo": "The purpose-in-life test in an inmate population: An empirical investigation",
+     "anio": 1977
+    },
+    {
+     "id": "W2131178548",
+     "doi": "10.2190/wbug-nrkm-xj7a-5qwp",
+     "titulo": "Meaning in Life in Three Samples of Elderly Persons with High Cognitive Functioning",
+     "anio": 2001
+    },
+    {
+     "id": "W2132939537",
+     "doi": "10.1177/0022167899394003",
+     "titulo": "Sources of Meaning: An Investigation of Significant Commitments in Life",
+     "anio": 1999
+    },
+    {
+     "id": "W2135099581",
+     "doi": "10.1037/a0018301",
+     "titulo": "Making sense of the meaning literature: An integrative review of meaning making and its effects on adjustment to stressful life events.",
+     "anio": 2010
+    },
+    {
+     "id": "W2135925296",
+     "doi": "10.1007/s10902-006-9019-0",
+     "titulo": "Know Thyself and Become What You Are: A Eudaimonic Approach to Psychological Well-Being",
+     "anio": 2006
+    },
+    {
+     "id": "W2148014645",
+     "doi": "10.1002/1097-4679(198007)36:3<661::aid-jclp2270360309>3.0.co;2-g",
+     "titulo": "Purpose in life, depression, and locus of control",
+     "anio": 1980
+    },
+    {
+     "id": "W2149637903",
+     "doi": "10.1111/j.1467-6494.2007.00484.x",
+     "titulo": "Understanding the Search for Meaning in Life: Personality, Cognitive Style, and the Dynamic Between Seeking and Experiencing Meaning",
+     "anio": 2008
+    },
+    {
+     "id": "W2150174579",
+     "doi": "10.1037/a0015416",
+     "titulo": "Depression and everyday social activity, belonging, and well-being.",
+     "anio": 2009
+    },
+    {
+     "id": "W2152295326",
+     "doi": "10.1177/0739986309334799",
+     "titulo": "Psychological Health and Meaning in Life: Stress, Social Support, and Religious Coping in Latina/Latino Immigrants",
+     "anio": 2009
+    },
+    {
+     "id": "W2160687272",
+     "doi": "10.1177/2158244011405217",
+     "titulo": "Personal Meaning Orientations and Psychosocial Adaptation in Older Adults",
+     "anio": 2011
+    },
+    {
+     "id": "W2160691114",
+     "doi": "10.1080/17439760.2010.516616",
+     "titulo": "Family as a salient source of meaning in young adulthood",
+     "anio": 2010
+    },
+    {
+     "id": "W2254469439",
+     "doi": "10.1080/00332747.1973.11023773",
+     "titulo": "A Psychometric and Clinical Investigation of Frankl’s Concept of Existential Vacuum and of Anomia",
+     "anio": 1973
+    },
+    {
+     "id": "W2277633149",
+     "doi": "10.1037/0022-0167.53.1.80",
+     "titulo": "The meaning in life questionnaire: Assessing the presence of and search for meaning in life.",
+     "anio": 2006
+    },
+    {
+     "id": "W2285510030",
+     "doi": "10.1176/ajp.1979.136.4b.530",
+     "titulo": "Depressed Mood and Subsequent Physical Illness",
+     "anio": 1979
+    },
+    {
+     "id": "W4234193547",
+     "doi": "10.1037/0022-3514.69.4.719",
+     "titulo": "The structure of psychological well-being revisited.",
+     "anio": 1995
+    }
+   ]
+  },
+  {
+   "tema": "Ecología: proteína del polen y abejas",
+   "particion": "ajuste",
+   "revision": {
+    "doi": "10.7717/peerj.7394",
+    "titulo": "Pollen report: quantitative review of pollen crude protein concentrations offered by bee pollinated flowers in agricultural and non-agricultural landscapes",
+    "anio": 2019
+   },
+   "semillas": [
+    "10.1051/apido:2008017",
+    "10.7717/peerj.6329",
+    "10.1073/pnas.1606101113",
+    "10.1111/1365-2664.13296",
+    "10.1371/journal.pone.0205821"
+   ],
+   "conocidos": [
+    {
+     "id": "W22293019",
+     "doi": "",
+     "titulo": "Status and trends of European pollinators. Key findings of the STEP project",
+     "anio": 2015
+    },
+    {
+     "id": "W329388626",
+     "doi": "10.1080/00218839.1990.11101210",
+     "titulo": "The Nutrient Composition of Honeybee-Collected Pollen in Otago, New Zealand",
+     "anio": 1990
+    },
+    {
+     "id": "W1833728441",
+     "doi": "10.1242/jeb.118554",
+     "titulo": "How to know which food is good for you: bumblebees use taste to discriminate between different concentrations of food differing in nutrient content",
+     "anio": 2015
+    },
+    {
+     "id": "W1924078573",
+     "doi": "10.1111/1365-2664.12479",
+     "titulo": "Local and landscape‐level floral resources explain effects of wildflower strips on wild bees across four European countries",
+     "anio": 2015
+    },
+    {
+     "id": "W1979760723",
+     "doi": "10.1093/ee/11.1.246",
+     "titulo": "Interspecific Differences in the Relative Importance of Pollen and Nectar to Bee Species Foraging on Sunflowers",
+     "anio": 1982
+    },
+    {
+     "id": "W1985041956",
+     "doi": "10.1016/j.pbi.2013.05.002",
+     "titulo": "What's the ‘buzz’ about? The ecology and evolutionary significance of buzz-pollination",
+     "anio": 2013
+    },
+    {
+     "id": "W2018249710",
+     "doi": "10.1890/0012-9615(2000)070[0617:wgpcop]2.0.co;2",
+     "titulo": "WHAT GOVERNS PROTEIN CONTENT OF POLLEN: POLLINATOR PREFERENCES, POLLEN–PISTIL INTERACTIONS, OR PHYLOGENY?",
+     "anio": 2000
+    },
+    {
+     "id": "W2037145972",
+     "doi": "10.1371/journal.pone.0072016",
+     "titulo": "Influence of Pollen Nutrition on Honey Bee Health: Do Pollen Quality and Diversity Matter?",
+     "anio": 2013
+    },
+    {
+     "id": "W2040880182",
+     "doi": "10.1146/annurev.en.41.010196.001353",
+     "titulo": "Floral Resource Utilization by Solitary Bees (Hymenoptera: Apoidea) and Exploitation of Their Stored Foods by Natural Enemies",
+     "anio": 1996
+    },
+    {
+     "id": "W2042753380",
+     "doi": "10.1371/journal.pone.0086209",
+     "titulo": "How Does Pollen Chemistry Impact Development and Feeding Behaviour of Polylectic Bees?",
+     "anio": 2014
+    },
+    {
+     "id": "W2046164866",
+     "doi": "10.1007/s002650050607",
+     "titulo": "Division of labor in a dynamic environment: response by honeybees ( Apis mellifera ) to graded changes in colony pollen stores",
+     "anio": 1999
+    },
+    {
+     "id": "W2049172582",
+     "doi": "10.1007/s002650100412",
+     "titulo": "The influence of pollen quality on foraging behavior in honeybees ( Apis mellifera L.)",
+     "anio": 2001
+    },
+    {
+     "id": "W2074382743",
+     "doi": "10.1126/science.1078710",
+     "titulo": "Assessing the Impact of the Green Revolution, 1960 to 2000",
+     "anio": 2003
+    },
+    {
+     "id": "W2074602212",
+     "doi": "10.1080/14486563.2005.10648662",
+     "titulo": "Prioritising Integrated Landscape Change Through Rural Land Stewardship for Ecosystem Services",
+     "anio": 2005
+    },
+    {
+     "id": "W2086702007",
+     "doi": "10.1111/1365-2656.12168",
+     "titulo": "Pollen mixing in pollen generalist solitary bees: a possible strategy to complement or mitigate unfavourable pollen properties?",
+     "anio": 2014
+    },
+    {
+     "id": "W2095867549",
+     "doi": "10.1073/pnas.0912953109",
+     "titulo": "Green Revolution: Impacts, limits, and the path ahead",
+     "anio": 2012
+    },
+    {
+     "id": "W2112786138",
+     "doi": "10.1046/j.1365-2311.2003.00548.x",
+     "titulo": "Are honey bees' foraging preferences affected by pollen amino acid composition?",
+     "anio": 2003
+    },
+    {
+     "id": "W2122180940",
+     "doi": "10.1111/j.1365-2435.2010.01828.x",
+     "titulo": "Closely related pollen generalist bees differ in their ability to develop on the same pollen diet: evidence for physiological adaptations to digest pollen",
+     "anio": 2011
+    },
+    {
+     "id": "W2127718964",
+     "doi": "10.1016/j.biocon.2009.03.032",
+     "titulo": "Assessing the value of Rural Stewardship schemes for providing foraging resources and nesting habitat for bumblebee queens (Hymenoptera: Apidae)",
+     "anio": 2009
+    },
+    {
+     "id": "W2131680892",
+     "doi": "10.1051/apido:2004016",
+     "titulo": "Pollen consumption in honey bee larvae: a step forward in the risk assessment of transgenic plants",
+     "anio": 2004
+    },
+    {
+     "id": "W2135011388",
+     "doi": "10.1016/j.tree.2010.01.007",
+     "titulo": "Global pollinator declines: trends, impacts and drivers",
+     "anio": 2010
+    },
+    {
+     "id": "W2136412993",
+     "doi": "10.1007/s13592-012-0166-5",
+     "titulo": "Chemical composition of the ‘low quality’ pollen of sunflower (Helianthus annuus, Asteraceae)",
+     "anio": 2012
+    },
+    {
+     "id": "W2138832709",
+     "doi": "10.1126/science.1255957",
+     "titulo": "Bee declines driven by combined stress from parasites, pesticides, and lack of flowers",
+     "anio": 2015
+    },
+    {
+     "id": "W2143277428",
+     "doi": "10.1111/1365-2435.12021",
+     "titulo": "Intra‐ and interpopulational variation in the ability of a solitary bee species to develop on non‐host pollen: implications for host range expansion",
+     "anio": 2013
+    },
+    {
+     "id": "W2164287526",
+     "doi": "10.1051/apido/2010012",
+     "titulo": "Nutrition and health in honey bees",
+     "anio": 2010
+    },
+    {
+     "id": "W2164785005",
+     "doi": "10.1051/apido:2000130",
+     "titulo": "Pollen quality of fresh and 1-year-old single pollen diets for worker honey bees (Apis mellifera L.)",
+     "anio": 2000
+    },
+    {
+     "id": "W2171259412",
+     "doi": "10.1146/annurev-ento-120709-144802",
+     "titulo": "The Role of Resources and Risks in Regulating Wild Bee Populations",
+     "anio": 2010
+    },
+    {
+     "id": "W2190817175",
+     "doi": "10.1016/j.cois.2015.05.008",
+     "titulo": "Bee nutrition and floral resource restoration",
+     "anio": 2015
+    },
+    {
+     "id": "W2357103619",
+     "doi": "10.1111/1365-2664.12718",
+     "titulo": "Providing foraging resources for solitary bees on farmland: current schemes for pollinators benefit a limited suite of species",
+     "anio": 2016
+    },
+    {
+     "id": "W2520537584",
+     "doi": "10.1111/icad.12197",
+     "titulo": "Floral abundance and resource quality influence pollinator choice",
+     "anio": 2016
+    },
+    {
+     "id": "W2527979192",
+     "doi": "10.1111/1365-2435.12778",
+     "titulo": "Assessment of pollen rewards by foraging bees",
+     "anio": 2016
+    },
+    {
+     "id": "W2894887132",
+     "doi": "10.1002/ecm.1335",
+     "titulo": "Chemistry of floral rewards: intra‐ and interspecific variability of nectar and pollen secondary metabolites across taxa",
+     "anio": 2018
+    }
+   ]
+  },
+  {
+   "tema": "Informática: clasificar tráfico de red cifrado",
+   "particion": "ajuste",
+   "revision": {
+    "doi": "10.1109/access.2019.2912896",
+    "titulo": "A Survey of Techniques for Mobile Service Encrypted Traffic Classification Using Deep Learning",
+    "anio": 2019
+   },
+   "semillas": [
+    "10.1109/mnet.2012.6135854",
+    "10.1109/jproc.2017.2761740",
+    "10.1109/access.2017.2780250",
+    "10.1109/access.2018.2841878",
+    "10.1002/nem.1901"
+   ],
+   "conocidos": [
+    {
+     "id": "W1495633614",
+     "doi": "10.1109/mascots.2006.6",
+     "titulo": "A Longitudinal Study of P2P Traffic Classification",
+     "anio": 2006
+    },
+    {
+     "id": "W1521553548",
+     "doi": "10.1007/978-3-540-31966-5_4",
+     "titulo": "Toward the Accurate Identification of Network Applications",
+     "anio": 2005
+    },
+    {
+     "id": "W1994956399",
+     "doi": "10.1145/1298306.1298307",
+     "titulo": "Legal issues surrounding monitoring during network research",
+     "anio": 2007
+    },
+    {
+     "id": "W2053550965",
+     "doi": "10.1109/comst.2014.2321898",
+     "titulo": "Flow Monitoring Explained: From Packet Capture to Data Analysis With NetFlow and IPFIX",
+     "anio": 2014
+    },
+    {
+     "id": "W2062401262",
+     "doi": "10.1109/surv.2013.100613.00161",
+     "titulo": "A Survey of Payload-Based Traffic Classification Approaches",
+     "anio": 2013
+    },
+    {
+     "id": "W2076063813",
+     "doi": "10.1016/j.neunet.2014.09.003",
+     "titulo": "Deep learning in neural networks: An overview",
+     "anio": 2014
+    },
+    {
+     "id": "W2096118443",
+     "doi": "10.1109/surv.2008.080406",
+     "titulo": "A survey of techniques for internet traffic classification using machine learning",
+     "anio": 2008
+    },
+    {
+     "id": "W2098260898",
+     "doi": "10.1109/glocom.2010.5683649",
+     "titulo": "An Novel Hybrid Method for Effectively Classifying Encrypted Traffic",
+     "anio": 2010
+    },
+    {
+     "id": "W2134632326",
+     "doi": "",
+     "titulo": "C.Wright, F.Monrose and G. Masson On Inferring Application Protocol Behaviors in Encrypted Network Traffic",
+     "anio": null
+    },
+    {
+     "id": "W2163922914",
+     "doi": "10.1109/tpami.2013.50",
+     "titulo": "Representation Learning: A Review and New Perspectives",
+     "anio": 2013
+    },
+    {
+     "id": "W2170916850",
+     "doi": "10.1109/cisda.2011.5945941",
+     "titulo": "A Comparison of three machine learning techniques for encrypted network traffic analysis",
+     "anio": 2011
+    },
+    {
+     "id": "W2343828539",
+     "doi": "10.5220/0005740704070414",
+     "titulo": "Characterization of Encrypted and VPN Traffic using Time-related Features",
+     "anio": 2016
+    },
+    {
+     "id": "W2476815403",
+     "doi": "10.1109/icctict.2016.7514608",
+     "titulo": "Detection of Application Layer DDoS attack by feature learning using Stacked AutoEncoder",
+     "anio": 2016
+    },
+    {
+     "id": "W2556467266",
+     "doi": "10.48550/arxiv.1611.02648",
+     "titulo": "Deep Unsupervised Clustering with Gaussian Mixture Variational Autoencoders",
+     "anio": 2016
+    },
+    {
+     "id": "W2567456068",
+     "doi": "10.1145/3011077.3011132",
+     "titulo": "Learning from imbalanced data for encrypted traffic identification problem",
+     "anio": 2016
+    },
+    {
+     "id": "W2605422749",
+     "doi": "10.1109/tifs.2017.2692682",
+     "titulo": "Classification of Encrypted Traffic With Second-Order Markov Chains and Application Attribute Bigrams",
+     "anio": 2017
+    },
+    {
+     "id": "W2606697812",
+     "doi": "10.1109/icoin.2017.7899588",
+     "titulo": "Malware traffic classification using convolutional neural network for representation learning",
+     "anio": 2017
+    },
+    {
+     "id": "W2612866063",
+     "doi": "10.48550/arxiv.1705.03387",
+     "titulo": "Generative Adversarial Trainer: Defense to Adversarial Perturbations with GAN",
+     "anio": 2017
+    },
+    {
+     "id": "W2736937187",
+     "doi": "10.1109/cscloud.2017.39",
+     "titulo": "Network Anomaly Detection with Stochastically Improved Autoencoder Based Models",
+     "anio": 2017
+    },
+    {
+     "id": "W2743678626",
+     "doi": "10.1109/isi.2017.8004872",
+     "titulo": "End-to-end encrypted traffic classification with one-dimensional convolution neural networks",
+     "anio": 2017
+    },
+    {
+     "id": "W2750674396",
+     "doi": "10.1109/access.2017.2747560",
+     "titulo": "Network Traffic Classifier With Convolutional and Recurrent Neural Networks for Internet of Things",
+     "anio": 2017
+    },
+    {
+     "id": "W2753434589",
+     "doi": "10.1007/s00500-019-04030-2",
+     "titulo": "Deep packet: a novel approach for encrypted traffic classification using deep learning",
+     "anio": 2019
+    },
+    {
+     "id": "W2766736793",
+     "doi": "10.21236/ada164453",
+     "titulo": "Learning Internal Representations by Error Propagation",
+     "anio": 1985
+    },
+    {
+     "id": "W2767092890",
+     "doi": "10.1007/978-3-319-70087-8_58",
+     "titulo": "Malware Detection Using Deep Transferred Generative Adversarial Networks",
+     "anio": 2017
+    },
+    {
+     "id": "W2771013472",
+     "doi": "10.1109/lcn.2017.57",
+     "titulo": "Unsupervised Traffic Flow Classification Using a Neural Autoencoder",
+     "anio": 2017
+    },
+    {
+     "id": "W2772303842",
+     "doi": "10.1145/3155133.3155175",
+     "titulo": "A Deep Learning Based Method for Handling Imbalanced Problem in Network Traffic Classification",
+     "anio": 2017
+    },
+    {
+     "id": "W2783384500",
+     "doi": "10.1109/icmla.2017.00-36",
+     "titulo": "Catch It If You Can: Real-Time Network Anomaly Detection with Low False Alarm Rates",
+     "anio": 2017
+    },
+    {
+     "id": "W2784189535",
+     "doi": "10.1109/bigdata.2017.8258054",
+     "titulo": "Seq2Img: A sequence-to-image based approach towards IP traffic classification using convolutional neural networks",
+     "anio": 2017
+    },
+    {
+     "id": "W2786585314",
+     "doi": "10.1109/cis.2017.00046",
+     "titulo": "A Method of Improved CNN Traffic Classification",
+     "anio": 2017
+    },
+    {
+     "id": "W2787505794",
+     "doi": "10.1109/cis.2017.00069",
+     "titulo": "Traffic Identification of Mobile Apps Based on Variational Autoencoder Network",
+     "anio": 2017
+    },
+    {
+     "id": "W2787957674",
+     "doi": "10.14722/ndss.2018.23204",
+     "titulo": "Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection",
+     "anio": 2018
+    },
+    {
+     "id": "W2789985949",
+     "doi": "10.1002/itl2.42",
+     "titulo": "Smart devices information extraction in home Wi‐Fi networks",
+     "anio": 2018
+    },
+    {
+     "id": "W2791738704",
+     "doi": "10.1109/cicn.2017.8319360",
+     "titulo": "Comparative study of two most popular packet sniffing tools-Tcpdump and Wireshark",
+     "anio": 2017
+    },
+    {
+     "id": "W2806273732",
+     "doi": "10.1109/access.2018.2841962",
+     "titulo": "Performance Modeling and Suitability Assessment of Data Center Based on Fog Computing in Smart Systems",
+     "anio": 2018
+    },
+    {
+     "id": "W2806935606",
+     "doi": "10.18653/v1/w19-4114",
+     "titulo": "Multi-turn Dialogue Response Generation in an Adversarial Learning Framework",
+     "anio": 2019
+    },
+    {
+     "id": "W2886533716",
+     "doi": "10.1109/spw.2018.00019",
+     "titulo": "Bringing a GAN to a Knife-Fight: Adapting Malware Communication to Avoid Detection",
+     "anio": 2018
+    },
+    {
+     "id": "W2891570868",
+     "doi": "10.1109/glocom.2018.8647128",
+     "titulo": "A Novel QUIC Traffic Classifier Based on Convolutional Neural Networks",
+     "anio": 2018
+    },
+    {
+     "id": "W2892460540",
+     "doi": "10.1109/access.2018.2872430",
+     "titulo": "Datanet: Deep Learning Based Encrypted Network Traffic Classification in SDN Home Gateway",
+     "anio": 2018
+    },
+    {
+     "id": "W2898413119",
+     "doi": "10.23919/tma.2018.8506558",
+     "titulo": "Mobile Encrypted Traffic Classification Using Deep Learning",
+     "anio": 2018
+    },
+    {
+     "id": "W2902805725",
+     "doi": "10.1109/icpr.2018.8546162",
+     "titulo": "An Effective Deep Learning Based Scheme for Network Intrusion Detection",
+     "anio": 2018
+    },
+    {
+     "id": "W2906493541",
+     "doi": "10.48550/arxiv.1812.09761",
+     "titulo": "How to Achieve High Classification Accuracy with Just a Few Labels: A Semi-supervised Approach Using Sampled Packets",
+     "anio": 2018
+    },
+    {
+     "id": "W2907487329",
+     "doi": "10.48550/arxiv.1901.00204",
+     "titulo": "Augmentation Scheme for Dealing with Imbalanced Network Traffic Classification Using Deep Learning",
+     "anio": 2019
+    },
+    {
+     "id": "W2914264342",
+     "doi": "10.1016/j.neucom.2018.07.091",
+     "titulo": "Exploratory study on Class Imbalance and solutions for Network Traffic Classification",
+     "anio": 2019
+    },
+    {
+     "id": "W2963092133",
+     "doi": "10.1109/mcom.2018.1701217",
+     "titulo": "A Smart Home Gateway Platform for Data Collection and Awareness",
+     "anio": 2018
+    },
+    {
+     "id": "W2963470893",
+     "doi": "10.1109/cvpr.2017.19",
+     "titulo": "Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network",
+     "anio": 2017
+    },
+    {
+     "id": "W2967969227",
+     "doi": "10.1109/uemcon.2018.8796769",
+     "titulo": "Anomaly Generation Using Generative Adversarial Networks in Host-Based Intrusion Detection",
+     "anio": 2018
+    }
+   ]
+  },
+  {
+   "tema": "Medicina: vitamina D y sueño",
+   "particion": "ajuste",
+   "revision": {
+    "doi": "10.3390/nu14051076",
+    "titulo": "Vitamin D Supplementation and Sleep: A Systematic Review and Meta-Analysis of Intervention Studies",
+    "anio": 2022
+   },
+   "semillas": [
+    "10.1016/j.pnpbp.2019.109651",
+    "10.1002/fsn3.1867",
+    "10.1016/j.bone.2019.115112",
+    "10.1183/20734735.000618",
+    "10.1097/ajp.0b013e318255655d"
+   ],
+   "conocidos": [
+    {
+     "id": "W1527774513",
+     "doi": "",
+     "titulo": "Overview of circadian rhythms.",
+     "anio": 2001
+    },
+    {
+     "id": "W1759247133",
+     "doi": "10.3109/00207459408986068",
+     "titulo": "The prevalence of self-reported sleep disturbances in young adults",
+     "anio": 1994
+    },
+    {
+     "id": "W1784684866",
+     "doi": "10.1096/fj.14-269811",
+     "titulo": "1,25-Dihydroxyvitamin D regulates expression of the tryptophan hydroxylase 2 and leptin genes: implication for behavioral influences of vitamin D",
+     "anio": 2015
+    },
+    {
+     "id": "W1925963981",
+     "doi": "",
+     "titulo": "Overview of sleep & sleep disorders.",
+     "anio": 2010
+    },
+    {
+     "id": "W1981680557",
+     "doi": "10.1016/j.jclinepi.2010.07.017",
+     "titulo": "GRADE guidelines: 4. Rating the quality of evidence—study limitations (risk of bias)",
+     "anio": 2011
+    },
+    {
+     "id": "W2009094350",
+     "doi": "10.2165/11537390-000000000-00000",
+     "titulo": "Economic Implications of Sleep Disorders",
+     "anio": 2010
+    },
+    {
+     "id": "W2024916585",
+     "doi": "10.1007/bf00496810",
+     "titulo": "1,25(OH)2 vitamin D3 sites of action in the brain: An autoradiographic study",
+     "anio": 1987
+    },
+    {
+     "id": "W2032288122",
+     "doi": "10.1016/j.jchemneu.2004.08.006",
+     "titulo": "Distribution of the Vitamin D receptor and 1α-hydroxylase in human brain",
+     "anio": 2004
+    },
+    {
+     "id": "W2091770501",
+     "doi": "10.5664/jcsm.2268",
+     "titulo": "Vitamin D as an Underlying Factor in Sleep-Related Issues",
+     "anio": 2012
+    },
+    {
+     "id": "W2101644587",
+     "doi": "10.3390/nu5104067",
+     "titulo": "The Importance of Dose, Frequency and Duration of Vitamin D Supplementation for Plasma 25-Hydroxyvitamin D",
+     "anio": 2013
+    },
+    {
+     "id": "W2109909789",
+     "doi": "10.1016/s1043-2760(01)00547-1",
+     "titulo": "New clues about vitamin D functions in the nervous system",
+     "anio": 2002
+    },
+    {
+     "id": "W2125118901",
+     "doi": "10.5665/sleep.1846",
+     "titulo": "Sleep: A Health Imperative",
+     "anio": 2012
+    },
+    {
+     "id": "W2125158184",
+     "doi": "10.1146/annurev-psych-010213-115205",
+     "titulo": "Why Sleep Is Important for Health: A Psychoneuroimmunology Perspective",
+     "anio": 2014
+    },
+    {
+     "id": "W2140769511",
+     "doi": "10.1136/bmj.g7260",
+     "titulo": "Effect of monthly vitamin D3 supplementation in healthy adults on adverse effects of earthquakes: randomised controlled trial",
+     "anio": 2014
+    },
+    {
+     "id": "W2141524836",
+     "doi": "10.1007/bf00315874",
+     "titulo": "Nuclear receptor sites for vitamin D-soltriol in midbrain and hindbrain of Siberian hamster (Phodopus sungorus) assessed by autoradiography",
+     "anio": 1992
+    },
+    {
+     "id": "W2143210222",
+     "doi": "10.1146/annurev-physiol-021909-135821",
+     "titulo": "The Mammalian Circadian Timing System: Organization and Coordination of Central and Peripheral Clocks",
+     "anio": 2010
+    },
+    {
+     "id": "W2148894673",
+     "doi": "10.1096/fj.14-268342",
+     "titulo": "Vitamin D and the omega‐3 fatty acids control serotonin synthesis and action, part 2: relevance for ADHD, bipolar disorder, schizophrenia, and impulsive behavior",
+     "anio": 2015
+    },
+    {
+     "id": "W2149248302",
+     "doi": "10.1192/bjp.bp.111.106666",
+     "titulo": "Vitamin D deficiency and depression in adults: systematic review and meta-analysis",
+     "anio": 2013
+    },
+    {
+     "id": "W2156092433",
+     "doi": "10.1177/2156587215580491",
+     "titulo": "Vitamin D: Beyond Metabolism",
+     "anio": 2015
+    },
+    {
+     "id": "W2157326702",
+     "doi": "10.1161/hypertensionaha.110.160929",
+     "titulo": "25-Hydroxyvitamin D Deficiency Is Associated With Inflammation-Linked Vascular Endothelial Dysfunction in Middle-Aged and Older Adults",
+     "anio": 2010
+    },
+    {
+     "id": "W2159447344",
+     "doi": "10.1016/j.anai.2014.01.010",
+     "titulo": "Beneficial role for supplemental vitamin D3 treatment in chronic urticaria: a randomized study",
+     "anio": 2014
+    },
+    {
+     "id": "W2163166459",
+     "doi": "10.1378/chest.14-0970",
+     "titulo": "International Classification of Sleep Disorders-Third Edition",
+     "anio": 2014
+    },
+    {
+     "id": "W2411059775",
+     "doi": "10.1016/b978-0-444-52006-7.00015-0",
+     "titulo": "Cytokines in immune function and sleep regulation",
+     "anio": 2010
+    },
+    {
+     "id": "W2511888449",
+     "doi": "10.1007/s40519-016-0312-6",
+     "titulo": "Vitamin D: not just the bone. Evidence for beneficial pleiotropic extraskeletal effects",
+     "anio": 2016
+    },
+    {
+     "id": "W2526285443",
+     "doi": "10.1016/j.ypmed.2016.09.035",
+     "titulo": "Repletion of vitamin D associated with deterioration of sleep quality among postmenopausal women",
+     "anio": 2016
+    },
+    {
+     "id": "W2560475126",
+     "doi": "10.1080/1028415x.2016.1262097",
+     "titulo": "Effect of vitamin D supplementation as adjunctive therapy to methylphenidate on ADHD symptoms: A randomized, double blind, placebo-controlled trial",
+     "anio": 2016
+    },
+    {
+     "id": "W2561644360",
+     "doi": "10.5664/jcsm.6378",
+     "titulo": "Vitamin D Improves Selected Metabolic Parameters but Not Neuropsychological or Quality of Life Indices in OSA: A Pilot Study",
+     "anio": 2017
+    },
+    {
+     "id": "W2567362164",
+     "doi": "10.1002/9781119536604",
+     "titulo": "Cochrane Handbook for Systematic Reviews of Interventions",
+     "anio": 2019
+    },
+    {
+     "id": "W2611166703",
+     "doi": "10.1080/1028415x.2017.1317395",
+     "titulo": "The effect of vitamin D supplement on the score and quality of sleep in 20–50 year-old people with sleep disorders compared with control group",
+     "anio": 2017
+    },
+    {
+     "id": "W2696457852",
+     "doi": "10.1016/j.pnpbp.2017.06.016",
+     "titulo": "Clinical trial of the effects of vitamin D supplementation on psychological symptoms and metabolic profiles in maintenance methadone treatment patients",
+     "anio": 2017
+    },
+    {
+     "id": "W2806077392",
+     "doi": "10.1093/sleep/zsy083",
+     "titulo": "The economic cost of inadequate sleep",
+     "anio": 2018
+    },
+    {
+     "id": "W2893706304",
+     "doi": "10.3390/nu10101395",
+     "titulo": "The Association between Vitamin D Deficiency and Sleep Disorders: A Systematic Review and Meta-Analysis",
+     "anio": 2018
+    },
+    {
+     "id": "W2895336087",
+     "doi": "10.14196/mjiri.32.29",
+     "titulo": "Effects of vitamin D optimization on quality of life of patients with fibromyalgia: A randomized controlled trial",
+     "anio": 2018
+    },
+    {
+     "id": "W2900581784",
+     "doi": "10.1007/s11325-018-1751-2",
+     "titulo": "Efficacy of vitamin D replacement therapy in restless legs syndrome: a randomized control trial",
+     "anio": 2018
+    },
+    {
+     "id": "W2900906662",
+     "doi": "10.1016/j.sleep.2018.10.033",
+     "titulo": "The lullaby of the sun: the role of vitamin D in sleep disturbance",
+     "anio": 2018
+    },
+    {
+     "id": "W2909450395",
+     "doi": "10.1080/09291016.2019.1579884",
+     "titulo": "The effect of aerobic training and vitamin D supplements on the neurocognitive functions of elderly women with sleep disorders",
+     "anio": 2019
+    },
+    {
+     "id": "W2923498954",
+     "doi": "10.1093/milmed/usy393",
+     "titulo": "A Prospective Cohort Study of Vitamin D Supplementation in AD Soldiers: Preliminary Findings",
+     "anio": 2019
+    },
+    {
+     "id": "W2943327026",
+     "doi": "10.3389/fendo.2019.00249",
+     "titulo": "Melatonin Synthesis and Function: Evolutionary History in Animals and Plants",
+     "anio": 2019
+    },
+    {
+     "id": "W2964018460",
+     "doi": "10.1093/ajcn/nqz141",
+     "titulo": "Vitamin D supplementation for the prevention of depression and poor physical function in older persons: the D-Vitaal study, a randomized clinical trial",
+     "anio": 2019
+    },
+    {
+     "id": "W3011074585",
+     "doi": "10.2174/1381612826666200310145935",
+     "titulo": "Vitamin D and Sleep Regulation: Is there a Role for Vitamin D?",
+     "anio": 2020
+    },
+    {
+     "id": "W3015914129",
+     "doi": "10.5664/jcsm.8440",
+     "titulo": "Vitamin D and sleep in children",
+     "anio": 2020
+    },
+    {
+     "id": "W3039651427",
+     "doi": "10.1002/fsn3.1750",
+     "titulo": "Efficacy of low‐fat milk and yogurt fortified with encapsulated vitamin D3on improvement in symptoms of insomnia and quality of life: Evidence from the SUVINA trial",
+     "anio": 2020
+    },
+    {
+     "id": "W3047395496",
+     "doi": "10.1001/jama.2020.10224",
+     "titulo": "Effect of Long-term Vitamin D 3 Supplementation vs Placebo on Risk of Depression or Clinically Relevant Depressive Symptoms and on Change in Mood Scores: A Randomized Clinical Trial",
+     "anio": 2020
+    },
+    {
+     "id": "W3061830344",
+     "doi": "10.1016/j.sleep.2020.07.048",
+     "titulo": "Sleep deprivation and its association with diseases- a review",
+     "anio": 2020
+    },
+    {
+     "id": "W3087655683",
+     "doi": "10.1002/brb3.1760",
+     "titulo": "Vitamin D supplementation improves anxiety but not depression symptoms in patients with vitamin D deficiency",
+     "anio": 2020
+    },
+    {
+     "id": "W3123497531",
+     "doi": "10.1186/s13643-020-01542-z",
+     "titulo": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+     "anio": 2021
+    },
+    {
+     "id": "W3123893780",
+     "doi": "10.1136/bmj.n160",
+     "titulo": "PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews",
+     "anio": 2021
+    },
+    {
+     "id": "W3191008424",
+     "doi": "10.12775/jehs.2021.11.07.013",
+     "titulo": "Pleiotropic effects of vitamin D3",
+     "anio": 2021
+    },
+    {
+     "id": "W4241638276",
+     "doi": "10.17226/11617",
+     "titulo": "Sleep Disorders and Sleep Deprivation: An Unmet Public Health Problem",
+     "anio": 2006
+    },
+    {
+     "id": "W4249522386",
+     "doi": "10.1093/med/9780199682003.003.0013",
+     "titulo": "Classification of sleep disorders",
+     "anio": 2017
+    }
+   ]
+  },
+  {
+   "tema": "América Latina: violencia simbólica (en español)",
+   "particion": "ajuste",
+   "revision": {
+    "doi": "10.14718/novumjus.2020.14.2.3",
+    "titulo": "Violencia Simbólica: Revisión De Los Estudios Que Acuñan El Concepto En América Latina (2009-2019)",
+    "anio": 2020
+   },
+   "semillas": [
+    "10.1007/s00038-018-1121-7",
+    "10.14198/medcom2019.10.1.21",
+    "10.17141/iconos.64.2019.3144",
+    "10.5565/rev/qp.8",
+    "10.83269/pyg.v23i1.737"
+   ],
+   "conocidos": [
+    {
+     "id": "W144498746",
+     "doi": "",
+     "titulo": "Violencia e inseguridad en las instituciones educativas. Jóvenes en la mira de una sociedad del miedo",
+     "anio": 2013
+    },
+    {
+     "id": "W1500107084",
+     "doi": "",
+     "titulo": "La noción de violencia simbólica en la obra de Pierre Bourdieu: una aproximación crítica",
+     "anio": 2005
+    },
+    {
+     "id": "W1586274047",
+     "doi": "",
+     "titulo": "Una invitación a la sociología reflexiva",
+     "anio": 2005
+    },
+    {
+     "id": "W1647398462",
+     "doi": "",
+     "titulo": "\"Nosotros-otros\", violencia simbólica y representaciones sociales sobre el migrante internacional. Un análisis en las instituciones educativa y judicial en la Ciudad de Buenos Aires y Gran Buenos Aires",
+     "anio": 2013
+    },
+    {
+     "id": "W1711732029",
+     "doi": "",
+     "titulo": "Thinking with Bourdie Against Bourdie: A Methodological Critic of the Linguistic Market (in Spanish)",
+     "anio": 2011
+    },
+    {
+     "id": "W1758042245",
+     "doi": "10.15446/rcs.v38n1.53287",
+     "titulo": "Disposiciones, trayectorias e imaginarios sociales de Estado y ciudadanía en el proceso de reintegración de guerrilleros y paramilitares en Colombia",
+     "anio": 2015
+    },
+    {
+     "id": "W1862790914",
+     "doi": "10.17711/sm.0185-3325.2014.039",
+     "titulo": "La violencia simbólica de la explotación sexual de mujeres en una celebración estudiantil",
+     "anio": 2014
+    },
+    {
+     "id": "W2093904156",
+     "doi": "10.15446/anpol.v27n81.45762",
+     "titulo": "Órdenes locales y conflicto armado. Una metodología comparada",
+     "anio": 2014
+    },
+    {
+     "id": "W2272460530",
+     "doi": "10.15446/anpol.v28n84.54639",
+     "titulo": "LA CLASIFICACIÓN SOCIAL DEL OTRO: FORMAS DE NOMBRAR LA “PELIGROSIDAD” EN EL MARCO DEL CONFLICTO ARMADO COLOMBIANO",
+     "anio": 2015
+    },
+    {
+     "id": "W2289928406",
+     "doi": "10.30972/dpd.11782",
+     "titulo": "Relaciones de género en el campo educativo desde la perspectiva de Bourdieu",
+     "anio": 2012
+    },
+    {
+     "id": "W2314885643",
+     "doi": "10.15332/s0120-8462.2015.0113.08",
+     "titulo": "Herencias coloniales y violencia simbólica en el conflicto armado peruano.",
+     "anio": 2016
+    },
+    {
+     "id": "W2411087615",
+     "doi": "",
+     "titulo": "Enfoques para el Análisis Político. Historia, Epistemología y Perspectivas de la Ciencia Política",
+     "anio": 2016
+    },
+    {
+     "id": "W2582501352",
+     "doi": "",
+     "titulo": "Violencia urbana, conflicto y crimen en Medellín: una revisión de las publicaciones académicas al respecto",
+     "anio": 2016
+    },
+    {
+     "id": "W2619487828",
+     "doi": "",
+     "titulo": "Aniquilar la diferencia: lesbianas, gays, bisexuales y transgeneristas en el marco del conflicto armado colombiano",
+     "anio": 2016
+    },
+    {
+     "id": "W2773423698",
+     "doi": "10.4067/s0718-43602017000100251",
+     "titulo": "Sobre Bourdieu, el habitus y la dominación masculina: tres apuntes",
+     "anio": 2017
+    },
+    {
+     "id": "W2793287459",
+     "doi": "10.28965/2018-024-10",
+     "titulo": "Una teoría de la sociedad",
+     "anio": 2018
+    },
+    {
+     "id": "W2793689596",
+     "doi": "10.21615/cesp.11.1.5",
+     "titulo": "Conflicto y educación superior: narrativas y vivencias de jóvenes universitarios* estudiantes de ciencias sociales y humanas",
+     "anio": 2017
+    },
+    {
+     "id": "W2804248921",
+     "doi": "",
+     "titulo": "Violencia simbólica y reflexividad en el trabajo de campo",
+     "anio": 2017
+    },
+    {
+     "id": "W2809307447",
+     "doi": "10.12804/revistas.urosario.edu.co/sociojuridicos/a.6817",
+     "titulo": "Convertirse en El Más Malo: trayectorias masculinas de violencia en las pandillas de Medellín",
+     "anio": 2018
+    },
+    {
+     "id": "W2884675370",
+     "doi": "10.32870/lv.v6i48.6790",
+     "titulo": "Reivindicaciones femeninas, dominación masculina y violencia simbólica en las canciones de Paquita la del Barrio",
+     "anio": 2018
+    },
+    {
+     "id": "W2886093678",
+     "doi": "",
+     "titulo": "La prohibición de la violencia simbólica y mediática en la Argentina: ¿superación de la dicotomía público/privada?",
+     "anio": 2018
+    },
+    {
+     "id": "W2887092474",
+     "doi": "",
+     "titulo": "Cuerpos que se resisten a ser borrados: acompañamiento psicosocial a personas que habitan la calle.",
+     "anio": 2017
+    },
+    {
+     "id": "W2889998699",
+     "doi": "10.1590/1806-9584-2018v26n344848",
+     "titulo": "Estereotipos de género que fomentan violencia simbólica: desnudez y cabellera",
+     "anio": 2018
+    },
+    {
+     "id": "W2904487221",
+     "doi": "10.30854/anf.v26.n46.2019.554",
+     "titulo": "Percepción de la violencia simbólica en estudiantes universitarias",
+     "anio": 2018
+    },
+    {
+     "id": "W2949053479",
+     "doi": "10.17141/urvio.24.2019.3762",
+     "titulo": "La función social punitiva en Iberoamérica. Circunstancias globales y locales",
+     "anio": 2019
+    },
+    {
+     "id": "W2953671412",
+     "doi": "10.18002/cg.v0i14.5769",
+     "titulo": "La comprensión de la violencia de género como injusticia estructural = Understanding gender violence as structural injustice",
+     "anio": 2019
+    },
+    {
+     "id": "W2956028311",
+     "doi": "",
+     "titulo": "Enfoques para el análisis político : historia, epistemología y perspectivas de la ciencia política",
+     "anio": 2008
+    },
+    {
+     "id": "W2958433087",
+     "doi": "10.4067/s0718-04622019000100049",
+     "titulo": "MISOGINIA Y VIOLENCIA HACIA LAS MUJERES: DIMENSIONES SIMBÓLICAS DEL GÉNERO Y DEL PATRIARCADO",
+     "anio": 2019
+    },
+    {
+     "id": "W2960734880",
+     "doi": "",
+     "titulo": "Sátira política en las elecciones de 1935 y de 2016. Estudio comparativo de representaciones sociales femeninas en Topaze y The Clinic",
+     "anio": 2019
+    },
+    {
+     "id": "W3089788869",
+     "doi": "",
+     "titulo": "La violencia en las relaciones de pareja en Medellín y sus representaciones sociales",
+     "anio": 2011
+    },
+    {
+     "id": "W4212820766",
+     "doi": "10.1007/978-1-137-09514-5_3",
+     "titulo": "Symbolic Violence",
+     "anio": 2003
+    },
+    {
+     "id": "W4247132739",
+     "doi": "10.4185/cac109",
+     "titulo": "Violencia de género y comunicación",
+     "anio": 2017
+    },
+    {
+     "id": "W4293247358",
+     "doi": "",
+     "titulo": "Las nuevas sociologías: Principales corrientes y debates, 1980-2010",
+     "anio": 2013
+    },
+    {
+     "id": "W7104264145",
+     "doi": "10.60794/kk4v-pd60",
+     "titulo": "Análisis de la violencia simbólica en el conflicto armado en Colombia",
+     "anio": 2013
+    }
+   ]
+  },
+  {
+   "tema": "Educación: aula invertida en enfermería",
+   "particion": "reservada",
+   "revision": {
+    "doi": "10.1016/j.nedt.2021.104922",
+    "titulo": "Effectiveness of flipped classroom teaching models in nursing education: A systematic review",
+    "anio": 2021
+   },
+   "semillas": [
+    "10.3928/01484834-20140325-02",
+    "10.1016/j.nedt.2015.12.010",
+    "10.1016/j.nedt.2019.05.033",
+    "10.1016/j.nepr.2014.12.001",
+    "10.1016/j.jneb.2014.08.008"
+   ],
+   "conocidos": [
+    {
+     "id": "W228428956",
+     "doi": "",
+     "titulo": "Flip your classroom : reach every student in every class every day",
+     "anio": 2012
+    },
+    {
+     "id": "W268575037",
+     "doi": "",
+     "titulo": "Educating nurses : a call for radical transformation",
+     "anio": 2010
+    },
+    {
+     "id": "W854053096",
+     "doi": "10.1016/j.apnu.2015.06.014",
+     "titulo": "Transforming Psychiatric Mental Health Nursing Education With Team Based Learning",
+     "anio": 2015
+    },
+    {
+     "id": "W1922233187",
+     "doi": "10.5430/jnep.v5n10p28",
+     "titulo": "Nursing students’ experiences, perceptions and behavior in a flipped-classroom anatomy and physiology course",
+     "anio": 2015
+    },
+    {
+     "id": "W1969507040",
+     "doi": "10.1016/j.iheduc.2015.02.002",
+     "titulo": "The use of flipped classrooms in higher education: A scoping review",
+     "anio": 2015
+    },
+    {
+     "id": "W1993796322",
+     "doi": "10.1016/j.ijnurstu.2005.10.013",
+     "titulo": "Is the introduction of a student-centred, problem-based curriculum associated with improvements in student nurse well-being and performance? An observational study of effect",
+     "anio": 2005
+    },
+    {
+     "id": "W2010229205",
+     "doi": "10.1080/21532974.2014.967420",
+     "titulo": "The Flipped Classroom Model of Learning in Higher Education: An Investigation of Preservice Teachers’ Perspectives and Achievement",
+     "anio": 2014
+    },
+    {
+     "id": "W2019664489",
+     "doi": "10.1097/nne.0b013e3182a0e56a",
+     "titulo": "Using the Flipped Classroom in Graduate Nursing Education",
+     "anio": 2013
+    },
+    {
+     "id": "W2027058496",
+     "doi": "10.1097/nne.0000000000000096",
+     "titulo": "The Flipped Classroom: Strategies for an Undergraduate Nursing Course",
+     "anio": 2014
+    },
+    {
+     "id": "W2037906022",
+     "doi": "10.1016/j.teln.2013.11.002",
+     "titulo": "Flipping the Classroom",
+     "anio": 2013
+    },
+    {
+     "id": "W2050782787",
+     "doi": "10.1097/nne.0000000000000162",
+     "titulo": "Flipping the Classroom: Strategies for Psychiatric-Mental Health Course",
+     "anio": 2015
+    },
+    {
+     "id": "W2076429036",
+     "doi": "10.5430/jnep.v5n6p25",
+     "titulo": "Implementation of a flipped classroom: Nursing students’ perspectives",
+     "anio": 2015
+    },
+    {
+     "id": "W2103815577",
+     "doi": "10.3928/01484834-20130919-03",
+     "titulo": "Flipping the Classroom to Improve Student Performance and Satisfaction",
+     "anio": 2013
+    },
+    {
+     "id": "W2104341633",
+     "doi": "10.1186/1472-6920-14-181",
+     "titulo": "A novel integration of online and flipped classroom instructional models in public health higher education",
+     "anio": 2014
+    },
+    {
+     "id": "W2117568347",
+     "doi": "10.5480/13-1292",
+     "titulo": "Flipped Versus Traditional Instruction and Achievement in a Baccalaureate Nursing Pharmacology Course",
+     "anio": 2015
+    },
+    {
+     "id": "W2138698132",
+     "doi": "10.1177/1076217513497579",
+     "titulo": "Technology: Differentiating Instruction by Flipping the Classroom",
+     "anio": 2013
+    },
+    {
+     "id": "W2147117340",
+     "doi": "10.1111/j.1524-475x.2004.04006.x",
+     "titulo": "A Process for Systematically Reviewing the Literature: Providing the Research Evidence for Public Health Nursing Interventions",
+     "anio": 2004
+    },
+    {
+     "id": "W2161074502",
+     "doi": "10.1097/acm.0000000000000086",
+     "titulo": "The Flipped Classroom: A Course Redesign to Foster Learning and Engagement in a Health Professions School",
+     "anio": 2013
+    },
+    {
+     "id": "W2162163297",
+     "doi": "10.1111/j.1365-2753.2010.01516.x",
+     "titulo": "Assessment of study quality for systematic reviews: a comparison of the Cochrane Collaboration Risk of Bias Tool and the Effective Public Health Practice Project Quality Assessment Tool: methodological research",
+     "anio": 2012
+    },
+    {
+     "id": "W2163204587",
+     "doi": "10.5480/13-1255",
+     "titulo": "Quantitative Outcomes for Nursing Students in a Flipped Classroom",
+     "anio": 2014
+    },
+    {
+     "id": "W2173816526",
+     "doi": "",
+     "titulo": "Nurse Educators' Transition to Flipped Classroom: An Interpretive Description Study",
+     "anio": 2015
+    },
+    {
+     "id": "W2179745570",
+     "doi": "10.1016/j.nepr.2015.09.001",
+     "titulo": "Surveying the experiences and perceptions of undergraduate nursing students of a flipped classroom approach to increase understanding of drug science and its application to clinical practice",
+     "anio": 2015
+    },
+    {
+     "id": "W2184073323",
+     "doi": "10.13189/nh.2014.020601",
+     "titulo": "Teaching the Millennial Nursing Student: Using a \"Flipping the Classroom\" Model",
+     "anio": 2014
+    },
+    {
+     "id": "W2254212634",
+     "doi": "10.1016/j.teln.2015.12.006",
+     "titulo": "“Flipping” a first-year medical–surgical associate degree registered nursing course: A 2-year pilot study",
+     "anio": 2016
+    },
+    {
+     "id": "W2255093967",
+     "doi": "10.4040/jkan.2015.45.6.939",
+     "titulo": "Applying the Flipped Learning Model to an English-Medium Nursing Course",
+     "anio": 2015
+    },
+    {
+     "id": "W2268283519",
+     "doi": "10.2505/4/jcst14_044_01_48",
+     "titulo": "A Comparative Study of Instructor- and Student-Led Learning in a Large Nonmajors Biology Course: Student Performance and Perceptions",
+     "anio": 2014
+    },
+    {
+     "id": "W2293125084",
+     "doi": "",
+     "titulo": "Using the Flipped Classroom to Bridge the Gap to Generation Y.",
+     "anio": 2016
+    },
+    {
+     "id": "W2302424442",
+     "doi": "10.2527/jas.2015-9087",
+     "titulo": "The flipped classroom stimulates greater learning and is a modern 21st century approach to teaching today's undergraduates",
+     "anio": 2015
+    },
+    {
+     "id": "W2345229193",
+     "doi": "10.3928/01484834-20160414-03",
+     "titulo": "The Flipped Learning Approach in Nursing Education: A Literature Review",
+     "anio": 2016
+    },
+    {
+     "id": "W2350851734",
+     "doi": "10.18689/mjn-1000102",
+     "titulo": "Is a flipped Classroom an effective Educational Method to meet Nursing Students Learning needs?",
+     "anio": 2016
+    },
+    {
+     "id": "W2381098827",
+     "doi": "10.1016/j.jpor.2016.04.003",
+     "titulo": "Comparison between flipped classroom and team-based learning in fixed prosthodontic education",
+     "anio": 2016
+    },
+    {
+     "id": "W2470468715",
+     "doi": "10.1097/sih.0000000000000126",
+     "titulo": "Evaluating the Impact of Classroom Education on the Management of Septic Shock Using Human Patient Simulation",
+     "anio": 2016
+    },
+    {
+     "id": "W2479380163",
+     "doi": "10.1016/j.profnurs.2016.07.001",
+     "titulo": "An Integrative Review of Flipped Classroom Teaching Models in Nursing Education",
+     "anio": 2016
+    },
+    {
+     "id": "W2550588704",
+     "doi": "10.1016/j.nedt.2016.11.016",
+     "titulo": "Moving toward heutagogical learning: Illuminating undergraduate nursing students' experiences in a flipped classroom",
+     "anio": 2016
+    },
+    {
+     "id": "W2579673151",
+     "doi": "10.1007/s10956-016-9683-8",
+     "titulo": "Investigating Flipped Learning: Student Self-Regulated Learning, Perceptions, and Achievement in an Introductory Biology Course",
+     "anio": 2017
+    },
+    {
+     "id": "W2622563170",
+     "doi": "10.3928/01484834-20170518-03",
+     "titulo": "Flipped Learning With Simulation in Undergraduate Nursing Education",
+     "anio": 2017
+    },
+    {
+     "id": "W2672472948",
+     "doi": "10.1016/j.nedt.2017.06.003",
+     "titulo": "Flipping around the classroom: Accelerated Bachelor of Science in Nursing students' satisfaction and achievement",
+     "anio": 2017
+    },
+    {
+     "id": "W2739363249",
+     "doi": "10.1111/ijn.12574",
+     "titulo": "Effectiveness of applying flipped learning to clinical nursing practicums for nursing students in Korea: A randomized controlled trial",
+     "anio": 2017
+    },
+    {
+     "id": "W2741969608",
+     "doi": "10.1007/s10639-017-9636-8",
+     "titulo": "Traditional and flipped classroom approaches delivered by two different teachers: the student perspective",
+     "anio": 2017
+    },
+    {
+     "id": "W2745862358",
+     "doi": "10.1111/jjns.12176",
+     "titulo": "Quasi‐experimental study on the effectiveness of a flipped classroom for teaching adult health nursing",
+     "anio": 2017
+    },
+    {
+     "id": "W2751704807",
+     "doi": "10.1016/j.nedt.2017.08.012",
+     "titulo": "Efficacy of empathy training in nursing students: A quasi-experimental study",
+     "anio": 2017
+    },
+    {
+     "id": "W2787287358",
+     "doi": "10.1007/s00216-018-0892-2",
+     "titulo": "Implementation and evaluation of flipped learning for delivery of analytical chemistry topics",
+     "anio": 2018
+    },
+    {
+     "id": "W2788382300",
+     "doi": "10.3991/ijet.v13i02.7816",
+     "titulo": "The Effect of Using Flipped Classroom Strategy on the Academic Achievement of Fourth Grade Students in Jordan",
+     "anio": 2018
+    },
+    {
+     "id": "W2792085427",
+     "doi": "10.3928/01484834-20180221-07",
+     "titulo": "Flipped Classroom: Do Students Perceive Readiness for Advanced Discussion?",
+     "anio": 2018
+    },
+    {
+     "id": "W2892487226",
+     "doi": "10.1016/j.nedt.2018.09.027",
+     "titulo": "Comparing the effects of traditional lecture and flipped classroom on nursing students' critical thinking disposition: A quasi-experimental study",
+     "anio": 2018
+    },
+    {
+     "id": "W2902097392",
+     "doi": "10.5336/nurses.2018-61334",
+     "titulo": "The Turkish Adaptation of a Quality Assessment Tool for Quantitative Studies: Validity and Reliability Analyses",
+     "anio": 2018
+    },
+    {
+     "id": "W2909818430",
+     "doi": "10.15448/2178-3640.2018.2.31963",
+     "titulo": "Affordances of Edmodo for the flipping and expansion of the L2 classroom",
+     "anio": 2019
+    },
+    {
+     "id": "W2910276558",
+     "doi": "10.1016/j.nepr.2019.01.004",
+     "titulo": "Nursing students studying physiology within a flipped classroom, self-regulation and off-campus activities",
+     "anio": 2019
+    },
+    {
+     "id": "W2913608111",
+     "doi": "10.1111/ijn.12724",
+     "titulo": "Outcomes and influential factors applying flipped learning methods in a clinical adult nursing practicum",
+     "anio": 2019
+    },
+    {
+     "id": "W2921137580",
+     "doi": "10.5204/ssj.v10i1.1098",
+     "titulo": "Evaluating nursing students' engagement in an online course using flipped virtual classrooms",
+     "anio": 2019
+    },
+    {
+     "id": "W2954106627",
+     "doi": "10.3928/01484834-20190614-07",
+     "titulo": "Addressing Social Determinants of Health Through Community Engagement: An Undergraduate Nursing Course",
+     "anio": 2019
+    },
+    {
+     "id": "W2985882511",
+     "doi": "10.1016/j.nedt.2019.104262",
+     "titulo": "Use of a flipped classroom in ophthalmology courses for nursing, dental and medical students: A quasi-experimental study using a mixed-methods approach",
+     "anio": 2019
+    }
+   ]
+  },
+  {
+   "tema": "Materiales: celdas solares de perovskita",
+   "particion": "reservada",
+   "revision": {
+    "doi": "10.1063/1.4961955",
+    "titulo": "Research Update: Overview of progress about efficiency and stability on perovskite solar cells",
+    "anio": 2016
+   },
+   "semillas": [
+    "10.1038/nature12340",
+    "10.1126/science.aaa9272",
+    "10.1002/anie.201503153",
+    "10.1002/cssc.201600933",
+    "10.1021/acs.chemmater.5b04107"
+   ],
+   "conocidos": [
+    {
+     "id": "W1026348989",
+     "doi": "10.1038/ncomms8497",
+     "titulo": "Ionic transport in hybrid lead iodide perovskite solar cells",
+     "anio": 2015
+    },
+    {
+     "id": "W1057224502",
+     "doi": "10.7567/jjap.54.08kf08",
+     "titulo": "Light stability tests of methylammonium and formamidinium Pb-halide perovskites for solar cell applications",
+     "anio": 2015
+    },
+    {
+     "id": "W1841829164",
+     "doi": "10.1039/c5cp03947a",
+     "titulo": "In situ ATR-FTIR study of H 2 O and D 2 O adsorption on TiO 2 under UV irradiation",
+     "anio": 2015
+    },
+    {
+     "id": "W1871453518",
+     "doi": "10.1039/c5ta03443d",
+     "titulo": "Pinhole-free hole transport layers significantly improve the stability of MAPbI 3 -based perovskite solar cells under operating conditions",
+     "anio": 2015
+    },
+    {
+     "id": "W1916611353",
+     "doi": "10.1002/aenm.201501310",
+     "titulo": "Formamidinium and Cesium Hybridization for Photo‐ and Moisture‐Stable Perovskite Solar Cell",
+     "anio": 2015
+    },
+    {
+     "id": "W1927627425",
+     "doi": "10.1126/science.aad1015",
+     "titulo": "Efficient and stable large-area perovskite solar cells with inorganic charge extraction layers",
+     "anio": 2015
+    },
+    {
+     "id": "W1937086777",
+     "doi": "10.1246/cl.150781",
+     "titulo": "Temperature Effects on the Photovoltaic Performance of Planar Structure Perovskite Solar Cells",
+     "anio": 2015
+    },
+    {
+     "id": "W1965080892",
+     "doi": "10.1021/acs.chemmater.5b00348",
+     "titulo": "Chemical and Electronic Structure Characterization of Lead Halide Perovskites and Stability Behavior under Different Exposures—A Photoelectron Spectroscopy Investigation",
+     "anio": 2015
+    },
+    {
+     "id": "W1965464747",
+     "doi": "10.1126/science.1228604",
+     "titulo": "Efficient Hybrid Solar Cells Based on Meso-Superstructured Organometal Halide Perovskites",
+     "anio": 2012
+    },
+    {
+     "id": "W1969815211",
+     "doi": "10.1126/science.267.5203.1473",
+     "titulo": "Conducting Layered Organic-inorganic Halides Containing 〈110〉-Oriented Perovskite Sheets",
+     "anio": 1995
+    },
+    {
+     "id": "W1985437522",
+     "doi": "10.1006/jssc.1997.7593",
+     "titulo": "Synthesis, Resistivity, and Thermal Properties of the Cubic Perovskite NH2CH=NH2SnI3and Related Systems",
+     "anio": 1997
+    },
+    {
+     "id": "W1986252415",
+     "doi": "10.1016/s0167-5729(02)00100-0",
+     "titulo": "The surface science of titanium dioxide",
+     "anio": 2003
+    },
+    {
+     "id": "W2003046453",
+     "doi": "10.1002/zaac.18930030124",
+     "titulo": "Über die Cäsium‐ und Kalium‐Bleihalogenide",
+     "anio": 1893
+    },
+    {
+     "id": "W2027441804",
+     "doi": "10.1246/cl.150238",
+     "titulo": "Substrate-preheating Effects on PbI2 Spin Coating for Perovskite Solar Cells via Sequential Deposition",
+     "anio": 2015
+    },
+    {
+     "id": "W2057327293",
+     "doi": "10.1021/ja809598r",
+     "titulo": "Organometal Halide Perovskites as Visible-Light Sensitizers for Photovoltaic Cells",
+     "anio": 2009
+    },
+    {
+     "id": "W2067910821",
+     "doi": "10.1126/science.1254763",
+     "titulo": "A hole-conductor–free, fully printable mesoscopic perovskite solar cell with high stability",
+     "anio": 2014
+    },
+    {
+     "id": "W2069492492",
+     "doi": "10.1039/c1nr10867k",
+     "titulo": "6.5% efficient perovskite quantum-dot-sensitized solar cell",
+     "anio": 2011
+    },
+    {
+     "id": "W2075511306",
+     "doi": "10.1038/nature14133",
+     "titulo": "Compositional engineering of perovskite materials for high-performance solar cells",
+     "anio": 2015
+    },
+    {
+     "id": "W2076208415",
+     "doi": "10.1002/ente.201500045",
+     "titulo": "Outdoor Performance and Stability under Elevated Temperatures and Long‐Term Light Soaking of Triple‐Layer Mesoporous Perovskite Photovoltaics",
+     "anio": 2015
+    },
+    {
+     "id": "W2081506514",
+     "doi": "10.1038/nmat4150",
+     "titulo": "Giant switchable photovoltaic effect in organometal trihalide perovskite devices",
+     "anio": 2014
+    },
+    {
+     "id": "W2081640113",
+     "doi": "10.1021/nl400349b",
+     "titulo": "Chemical Management for Colorful, Efficient, and Stable Inorganic–Organic Hybrid Nanostructured Solar Cells",
+     "anio": 2013
+    },
+    {
+     "id": "W2106706072",
+     "doi": "10.1002/anie.201405334",
+     "titulo": "A Fast Deposition‐Crystallization Procedure for Highly Efficient Lead Iodide Perovskite Thin‐Film Solar Cells",
+     "anio": 2014
+    },
+    {
+     "id": "W2125821514",
+     "doi": "10.1002/cphc.201301047",
+     "titulo": "Carbon‐Double‐Bond‐Free Printed Solar Cells from TiO2/CH3NH3PbI3/CuSCN/Au: Structural Control and Photoaging Effects",
+     "anio": 2014
+    },
+    {
+     "id": "W2136672396",
+     "doi": "10.1002/aenm.201500963",
+     "titulo": "Stability of Metal Halide Perovskite Solar Cells",
+     "anio": 2015
+    },
+    {
+     "id": "W2149243662",
+     "doi": "10.3390/photonics2041043",
+     "titulo": "Material Exchange Property of Organo Lead Halide Perovskite with Hole-Transporting Materials",
+     "anio": 2015
+    },
+    {
+     "id": "W2152034665",
+     "doi": "10.1002/anie.201406466",
+     "titulo": "A Layered Hybrid Perovskite Solar‐Cell Absorber with Enhanced Moisture Stability",
+     "anio": 2014
+    },
+    {
+     "id": "W2165020157",
+     "doi": "10.1002/aenm.201500615",
+     "titulo": "Photovoltaic Switching Mechanism in Lateral Structure Hybrid Perovskite Solar Cells",
+     "anio": 2015
+    },
+    {
+     "id": "W2169328609",
+     "doi": "10.1038/srep00591",
+     "titulo": "Lead Iodide Perovskite Sensitized All-Solid-State Submicron Thin Film Mesoscopic Solar Cell with Efficiency Exceeding 9%",
+     "anio": 2012
+    },
+    {
+     "id": "W2175416605",
+     "doi": "10.3390/photonics2041139",
+     "titulo": "Stability Issues on Perovskite Solar Cells",
+     "anio": 2015
+    },
+    {
+     "id": "W2197824282",
+     "doi": "10.1021/jacs.5b04930",
+     "titulo": "Highly Reproducible Perovskite Solar Cells with Average Efficiency of 18.3% and Best Efficiency of 19.7% Fabricated via Lewis Base Adduct of Lead(II) Iodide",
+     "anio": 2015
+    },
+    {
+     "id": "W2268497559",
+     "doi": "10.1126/sciadv.1501170",
+     "titulo": "Efficient luminescent solar cells based on tailored mixed-cation perovskites",
+     "anio": 2016
+    },
+    {
+     "id": "W2318514767",
+     "doi": "10.1021/nl501982b",
+     "titulo": "Carbon Nanotube/Polymer Composites as a Highly Stable Hole Collection Layer in Perovskite Solar Cells",
+     "anio": 2014
+    },
+    {
+     "id": "W2321732853",
+     "doi": "10.1021/jp500449z",
+     "titulo": "Effects of Surface Blocking Layer of Sb2S3 on Nanocrystalline TiO2 for CH3NH3PbI3 Perovskite Solar Cells",
+     "anio": 2014
+    },
+    {
+     "id": "W2337906917",
+     "doi": "10.1039/c6cp00721j",
+     "titulo": "Stability of solution-processed MAPbI 3 and FAPbI 3 layers",
+     "anio": 2016
+    },
+    {
+     "id": "W2344440394",
+     "doi": "10.1039/c6ta01074a",
+     "titulo": "HC(NH 2) 2 PbI 3 as a thermally stable absorber for efficient ZnO-based perovskite solar cells",
+     "anio": 2016
+    },
+    {
+     "id": "W2471523094",
+     "doi": "10.1039/c6cp03388a",
+     "titulo": "Light stability tests of CH 3 NH 3 PbI 3 perovskite solar cells using porous carbon counter electrodes",
+     "anio": 2016
+    }
+   ]
+  },
+  {
+   "tema": "Economía: transferencias monetarias condicionadas",
+   "particion": "reservada",
+   "revision": {
+    "doi": "10.1111/dpr.12416",
+    "titulo": "Conditional cash transfers: A critical review",
+    "anio": 2019
+   },
+   "semillas": [
+    "10.2105/ajph.2011.300140",
+    "10.1017/s1474746416000075",
+    "10.1177/1558689807302811",
+    "10.1016/j.jdeveco.2010.08.014",
+    "10.1093/heapol/czt060"
+   ],
+   "conocidos": [
+    {
+     "id": "W93020895",
+     "doi": "10.1007/978-94-007-7386-8_12",
+     "titulo": "Conditional Cash Transfers (CCTs): A Child Policy Strategy in Asia",
+     "anio": 2013
+    },
+    {
+     "id": "W1490475259",
+     "doi": "",
+     "titulo": "Conditional cash transfers in African countries",
+     "anio": 2005
+    },
+    {
+     "id": "W1607916610",
+     "doi": "",
+     "titulo": "From social safety net to social policy? The role of conditional cash transfers in welfare state development in Latin America",
+     "anio": 2009
+    },
+    {
+     "id": "W1712698925",
+     "doi": "",
+     "titulo": "From Rhetoric to Practice: Cash Transfers, Rights and Gender in Latin America",
+     "anio": 2014
+    },
+    {
+     "id": "W1827167646",
+     "doi": "10.1596/978-0-8213-7352-1",
+     "titulo": "Conditional Cash Transfers: Reducing Present and Future Poverty",
+     "anio": 2009
+    },
+    {
+     "id": "W1970236742",
+     "doi": "10.1016/j.worlddev.2008.10.005",
+     "titulo": "Opening Up Pandora’s Box: The Effect of Gender Targeting and Conditionality on Household Spending Behavior in Mexico’s Progresa Program",
+     "anio": 2009
+    },
+    {
+     "id": "W1970773308",
+     "doi": "10.1007/s11205-013-0255-5",
+     "titulo": "Multidimensional Targeting: Identifying Beneficiaries of Conditional Cash Transfer Programs",
+     "anio": 2013
+    },
+    {
+     "id": "W1976148931",
+     "doi": "10.1177/14680181090090020103",
+     "titulo": "Conditional Cash Transfer Programs: Achievements and Illusions",
+     "anio": 2009
+    },
+    {
+     "id": "W2001155061",
+     "doi": "10.1093/wbro/lki001",
+     "titulo": "Evaluating the Impact of Conditional Cash Transfer Programs",
+     "anio": 2005
+    },
+    {
+     "id": "W2001439992",
+     "doi": "10.1332/175982711x559136",
+     "titulo": "Behavioural conditionality: why the nudges must be stopped – an opinion piece",
+     "anio": 2011
+    },
+    {
+     "id": "W2003844382",
+     "doi": "10.1080/09540120903112351",
+     "titulo": "Social protection to support vulnerable children and families: the potential of cash transfers to protect education, health and nutrition",
+     "anio": 2009
+    },
+    {
+     "id": "W2025061261",
+     "doi": "10.1093/heapol/czu051",
+     "titulo": "Ten best resources on conditional cash transfers",
+     "anio": 2014
+    },
+    {
+     "id": "W2051247753",
+     "doi": "10.1111/spol.12111",
+     "titulo": "Between Poor Relief and Human Capital Investments – Paradoxes in Hybrid Social Assistance",
+     "anio": 2015
+    },
+    {
+     "id": "W2063471713",
+     "doi": "10.1080/19439342.2014.890362",
+     "titulo": "Conditional, Unconditional and Everything in Between : A Systematic Review of the Effects of Cash Transfer Programs on Schooling Outcomes",
+     "anio": 2014
+    },
+    {
+     "id": "W2071115306",
+     "doi": "10.1016/j.chiabu.2014.01.014",
+     "titulo": "Sticks or carrots? Conditional cash transfers and their effect on child abuse and neglect: Researchers observe both benefits and harms of CCT programs",
+     "anio": 2014
+    },
+    {
+     "id": "W2079132875",
+     "doi": "10.1080/17450120903111883",
+     "titulo": "Barriers and challenges in accessing social transfers and role of social welfare services in improving targeting efficiency: A study of conditional cash transfers",
+     "anio": 2009
+    },
+    {
+     "id": "W2080614934",
+     "doi": "10.1057/ejdr.2014.4",
+     "titulo": "Transforming Social Protection: Human Wellbeing and Social Justice",
+     "anio": 2014
+    },
+    {
+     "id": "W2094679111",
+     "doi": "10.1111/j.1759-5436.2007.tb00381.x",
+     "titulo": "Two Cheers for CCTs",
+     "anio": 2007
+    },
+    {
+     "id": "W2113741367",
+     "doi": "10.1177/14680181090090020106",
+     "titulo": "Conditional Cash Transfers: The Need for an Integrated and Historical Perspective",
+     "anio": 2009
+    },
+    {
+     "id": "W2118056463",
+     "doi": "10.1596/1813-9450-6340",
+     "titulo": "Cash Transfers and Child Schooling: Evidence from a Randomized Evaluation of the Role of Conditionality",
+     "anio": 2013
+    },
+    {
+     "id": "W2123338470",
+     "doi": "10.1111/j.1467-7679.2011.00548.x",
+     "titulo": "Cash Transfers, Children and the Crisis: Protecting Current and Future Investments",
+     "anio": 2011
+    },
+    {
+     "id": "W2129785147",
+     "doi": "10.1080/19439342.2012.658635",
+     "titulo": "Conditional versus unconditional cash: a commentary",
+     "anio": 2012
+    },
+    {
+     "id": "W2155300577",
+     "doi": "10.1176/appi.ps.201300009",
+     "titulo": "E-Mental Health: A Rapid Review of the Literature",
+     "anio": 2013
+    },
+    {
+     "id": "W2169140539",
+     "doi": "10.1111/j.1759-5436.2007.tb00382.x",
+     "titulo": "Superfluous, Pernicious, Atrocious and Abominable? The Case Against Conditional Cash Transfers",
+     "anio": 2007
+    },
+    {
+     "id": "W2170717140",
+     "doi": "10.1111/j.1467-7679.2006.00348.x",
+     "titulo": "Social Cash Transfers in Low‐Income African Countries: Conditional or Unconditional?",
+     "anio": 2006
+    },
+    {
+     "id": "W2170897459",
+     "doi": "10.1111/j.1468-2397.2011.00801.x",
+     "titulo": "Cash transfers, social protection and poverty reduction",
+     "anio": 2011
+    },
+    {
+     "id": "W2294671458",
+     "doi": "10.1177/1468018116633560",
+     "titulo": "From perspectives to policy contingencies: Conditional cash transfers as social investments",
+     "anio": 2016
+    },
+    {
+     "id": "W2326159232",
+     "doi": "10.1332/175982711x559127",
+     "titulo": "Conditions in antipoverty programmes",
+     "anio": 2011
+    },
+    {
+     "id": "W2381507107",
+     "doi": "10.1177/0032329215602894",
+     "titulo": "Social Protection for the Poorest: The Adoption of Antipoverty Cash Transfer Programs in the Global South",
+     "anio": 2015
+    },
+    {
+     "id": "W2473493918",
+     "doi": "",
+     "titulo": "Social Policy beyond Neoliberalism: From Conditional Cash Transfers to Pro-Poor Growth",
+     "anio": 2016
+    },
+    {
+     "id": "W2486565372",
+     "doi": "10.1596/1813-9450-5259",
+     "titulo": "Cash Or Condition ? Evidence From A Randomized Cash Transfer Program",
+     "anio": 2010
+    },
+    {
+     "id": "W2528345668",
+     "doi": "10.1136/medethics-2016-103386",
+     "titulo": "Which strings attached: ethical considerations for selecting appropriate conditionalities in conditional cash transfer programmes",
+     "anio": 2016
+    },
+    {
+     "id": "W2606163540",
+     "doi": "10.1080/19439342.2017.1305981",
+     "titulo": "The targeting effectiveness of social transfers",
+     "anio": 2017
+    }
+   ]
+  },
+  {
+   "tema": "Lingüística: bilingüismo y funciones ejecutivas",
+   "particion": "reservada",
+   "revision": {
+    "doi": "10.1017/s1366728916000249",
+    "titulo": "Executive control in bilinguals: A concise review on fMRI studies",
+    "anio": 2016
+   },
+   "semillas": [
+    "10.1177/1367006912456590",
+    "10.1002/brb3.246",
+    "10.1017/s1366728914000522",
+    "10.1523/jneurosci.2815-14.2014",
+    "10.1016/s0896-6273(01)00583-9"
+   ],
+   "conocidos": [
+    {
+     "id": "W1964930658",
+     "doi": "10.1093/cercor/bhv052",
+     "titulo": "Language Control in Bilinguals: Monitoring and Response Selection",
+     "anio": 2015
+    },
+    {
+     "id": "W1966501434",
+     "doi": "10.1016/j.bandl.2015.03.010",
+     "titulo": "Second language lexical development and cognitive control: A longitudinal fMRI study",
+     "anio": 2015
+    },
+    {
+     "id": "W1968732298",
+     "doi": "10.2307/1130197",
+     "titulo": "Experience and Brain Development",
+     "anio": 1987
+    },
+    {
+     "id": "W1973623884",
+     "doi": "10.1016/j.bandc.2010.09.004",
+     "titulo": "Distinct neural correlates for two types of inhibition in bilinguals: Response inhibition versus interference suppression",
+     "anio": 2010
+    },
+    {
+     "id": "W1990526138",
+     "doi": "10.1016/j.cortex.2011.05.022",
+     "titulo": "Structural plasticity of the left caudate in bimodal bilinguals",
+     "anio": 2011
+    },
+    {
+     "id": "W1998912534",
+     "doi": "10.1523/jneurosci.4563-11.2011",
+     "titulo": "Lifelong Bilingualism Maintains White Matter Integrity in Older Adults",
+     "anio": 2011
+    },
+    {
+     "id": "W2005043617",
+     "doi": "10.1016/j.neuropsychologia.2014.10.037",
+     "titulo": "Language and task switching in the bilingual brain: Bilinguals are staying, not switching, experts",
+     "anio": 2014
+    },
+    {
+     "id": "W2005409354",
+     "doi": "10.1080/01690960801920602",
+     "titulo": "Control mechanisms in bilingual language production: Neural evidence from language switching studies",
+     "anio": 2008
+    },
+    {
+     "id": "W2006947350",
+     "doi": "10.1016/j.neuropsychologia.2015.04.007",
+     "titulo": "Bilingualism alters brain functional connectivity between “control” regions and “language” regions: Evidence from bimodal bilinguals",
+     "anio": 2015
+    },
+    {
+     "id": "W2007733540",
+     "doi": "10.1038/nrn3709",
+     "titulo": "How does the bilingual experience sculpt the brain?",
+     "anio": 2014
+    },
+    {
+     "id": "W2008457707",
+     "doi": "10.1006/jmla.1994.1008",
+     "titulo": "Category Interference in Translation and Picture Naming: Evidence for Asymmetric Connections Between Bilingual Memory Representations",
+     "anio": 1994
+    },
+    {
+     "id": "W2009020653",
+     "doi": "10.1080/13803395.2014.990359",
+     "titulo": "Interference Control In Elderly Bilinguals: Appearances Can Be Misleading",
+     "anio": 2015
+    },
+    {
+     "id": "W2017682289",
+     "doi": "10.1523/jneurosci.3837-12.2013",
+     "titulo": "Lifelong Bilingualism Maintains Neural Efficiency for Cognitive Control in Aging",
+     "anio": 2013
+    },
+    {
+     "id": "W2032224999",
+     "doi": "10.1016/j.bandl.2015.03.004",
+     "titulo": "Language control in bilinguals: Intention to speak vs. execution of speech",
+     "anio": 2015
+    },
+    {
+     "id": "W2043797652",
+     "doi": "10.1016/s0926-6410(03)00108-3",
+     "titulo": "Competition for priority in processing increases prefrontal cortex’s involvement in top-down control: an event-related fMRI study of the stroop task",
+     "anio": 2003
+    },
+    {
+     "id": "W2049459548",
+     "doi": "10.1037/0096-3445.121.1.12",
+     "titulo": "The Stroop task: The \"gold standard\" of attentional measures.",
+     "anio": 1992
+    },
+    {
+     "id": "W2049534804",
+     "doi": "10.1016/j.neuroimage.2010.05.078",
+     "titulo": "Bridging language and attention: Brain basis of the impact of bilingualism on cognitive control",
+     "anio": 2010
+    },
+    {
+     "id": "W2059888987",
+     "doi": "10.1371/journal.pone.0073028",
+     "titulo": "Bilinguals Use Language-Control Brain Areas More Than Monolinguals to Perform Non-Linguistic Switching Tasks",
+     "anio": 2013
+    },
+    {
+     "id": "W2072723335",
+     "doi": "10.1016/j.neuroimage.2013.12.049",
+     "titulo": "Domain-general inhibition areas of the brain are involved in language switching: FMRI evidence from trilingual speakers",
+     "anio": 2014
+    },
+    {
+     "id": "W2099356077",
+     "doi": "10.1162/jocn_a_00817",
+     "titulo": "Brain Circuit for Cognitive Control Is Shared by Task and Language Switching",
+     "anio": 2015
+    },
+    {
+     "id": "W2101139357",
+     "doi": "10.1017/s1366728998000133",
+     "titulo": "Mental control of the bilingual lexico-semantic system",
+     "anio": 1998
+    },
+    {
+     "id": "W2105337517",
+     "doi": "10.1016/j.tics.2004.10.003",
+     "titulo": "Conflict monitoring and anterior cingulate cortex: an update",
+     "anio": 2004
+    },
+    {
+     "id": "W2110830643",
+     "doi": "10.1523/jneurosci.0519-07.2007",
+     "titulo": "Triangulating a Cognitive Control Network Using Diffusion-Weighted Magnetic Resonance Imaging (MRI) and Functional MRI",
+     "anio": 2007
+    },
+    {
+     "id": "W2116658855",
+     "doi": "10.1523/jneurosci.5587-06.2007",
+     "titulo": "Dissociable Intrinsic Connectivity Networks for Salience Processing and Executive Control",
+     "anio": 2007
+    },
+    {
+     "id": "W2119669313",
+     "doi": "10.1093/cercor/bhr287",
+     "titulo": "Bilingualism Tunes the Anterior Cingulate Cortex for Conflict Monitoring",
+     "anio": 2011
+    },
+    {
+     "id": "W2126677177",
+     "doi": "10.1016/j.tics.2012.03.001",
+     "titulo": "Bilingualism: consequences for mind and brain",
+     "anio": 2012
+    },
+    {
+     "id": "W2128376159",
+     "doi": "10.1080/01690965.2011.613209",
+     "titulo": "Cognitive control for language switching in bilinguals: A quantitative meta-analysis of functional neuroimaging studies",
+     "anio": 2011
+    },
+    {
+     "id": "W2128442137",
+     "doi": "10.1080/20445911.2013.796377",
+     "titulo": "Language control in bilinguals: The adaptive control hypothesis",
+     "anio": 2013
+    },
+    {
+     "id": "W2141151755",
+     "doi": "10.1016/j.neuropsychologia.2014.10.042",
+     "titulo": "Brain network activity in monolingual and bilingual older adults",
+     "anio": 2014
+    },
+    {
+     "id": "W2144421443",
+     "doi": "10.1162/jocn.2008.21029",
+     "titulo": "The Common Neural Basis of Autobiographical Memory, Prospection, Navigation, Theory of Mind, and the Default Mode: A Quantitative Meta-analysis",
+     "anio": 2009
+    },
+    {
+     "id": "W2148883990",
+     "doi": "10.1017/s1366728913000564",
+     "titulo": "Cognitive control in bilinguals: Advantages in Stimulus–Stimulus inhibition",
+     "anio": 2013
+    },
+    {
+     "id": "W2150077036",
+     "doi": "10.1016/j.bandl.2014.08.009",
+     "titulo": "Neural basis of language switching in the brain: fMRI evidence from Korean–Chinese early bilinguals",
+     "anio": 2014
+    },
+    {
+     "id": "W2156466649",
+     "doi": "10.1162/jocn_a_00281",
+     "titulo": "Intrinsic Architecture Underlying the Relations among the Default, Dorsal Attention, and Frontoparietal Control Networks of the Human Brain",
+     "anio": 2013
+    },
+    {
+     "id": "W2159192118",
+     "doi": "10.1037/0882-7974.19.2.290",
+     "titulo": "Bilingualism, Aging, and Cognitive Control: Evidence From the Simon Task.",
+     "anio": 2004
+    },
+    {
+     "id": "W2205106629",
+     "doi": "10.1017/s1366728915000656",
+     "titulo": "Neuroimaging studies of reading in bilinguals",
+     "anio": 2015
+    },
+    {
+     "id": "W2265742037",
+     "doi": "10.1017/s1366728915000644",
+     "titulo": "Neuroimaging of phonetic perception in bilinguals",
+     "anio": 2015
+    },
+    {
+     "id": "W2287177386",
+     "doi": "10.1017/s1366728915000188",
+     "titulo": "The functional overlap of executive control and language processing in bilinguals",
+     "anio": 2015
+    },
+    {
+     "id": "W2306759966",
+     "doi": "10.1523/jneurosci.2234-15.2016",
+     "titulo": "Intrinsic Functional Connectivity in the Adult Brain and Success in Second-Language Learning",
+     "anio": 2016
+    },
+    {
+     "id": "W2332215767",
+     "doi": "10.1017/s1366728916000225",
+     "titulo": "Neuroimaging of language control in bilinguals: neural adaptation and reserve",
+     "anio": 2016
+    },
+    {
+     "id": "W2427255235",
+     "doi": "10.1523/jneurosci.1960-15.2016",
+     "titulo": "Effects of Early and Late Bilingualism on Resting-State Functional Connectivity",
+     "anio": 2016
+    },
+    {
+     "id": "W2471131918",
+     "doi": "10.1017/s1366728915000413",
+     "titulo": "What does neuroimaging tell us about morphosyntactic processing in the brain of second language learners?",
+     "anio": 2015
+    },
+    {
+     "id": "W4210993030",
+     "doi": "10.1177/1529100610387084",
+     "titulo": "Bilingual Minds",
+     "anio": 2009
+    },
+    {
+     "id": "W4256080580",
+     "doi": "10.51242/saka-tjer.2020.3",
+     "titulo": "Bilingualism: Language and Cognition",
+     "anio": 2020
+    }
+   ]
+  },
+  {
+   "tema": "América Latina: diagnóstico nutricional de cultivos, DRIS (en español)",
+   "particion": "reservada",
+   "revision": {
+    "doi": "10.19053/01228420.v18.n3.2021.12933",
+    "titulo": "Sistema Integrado de Diagnóstico y Recomendación, su aplicación y utilidad en la agricultura. Una Revisión",
+    "anio": 2021
+   },
+   "semillas": [
+    "10.21273/hortsci.48.11.1403",
+    "10.1080/01904167.2011.538116",
+    "10.1080/01904167.2020.1750643",
+    "10.21475/ajcs.18.12.06.pne1147",
+    "10.1590/18069657rbcs20140813"
+   ],
+   "conocidos": [
+    {
+     "id": "W136912817",
+     "doi": "10.1007/978-1-4612-4682-4_4",
+     "titulo": "The Diagnosis and Recommendation Integrated System (DRIS)",
+     "anio": 1987
+    },
+    {
+     "id": "W1544867244",
+     "doi": "10.31910/rudca.v16.n1.2013.865",
+     "titulo": "Dris norms for the rubber clone fx3864 in the eastern plains of Colombia",
+     "anio": 2013
+    },
+    {
+     "id": "W1911210363",
+     "doi": "",
+     "titulo": "Establecimiento de la norma de DRIS para el diagnóstico nutricional del caucho (Hevea brasiliensis Muell Arg.) clon RRIM 600 en la altillanura de Colombia",
+     "anio": 2013
+    },
+    {
+     "id": "W1921485909",
+     "doi": "10.18227/1982-8470ragro.v9i3.2451",
+     "titulo": "Obtenção de normas DRIS preliminares e faixas de suficiência para bananeira do subgrupo prata na região do Baixo Jaguaribe, CE, Brasil",
+     "anio": 2015
+    },
+    {
+     "id": "W1964956513",
+     "doi": "10.1590/s0100-06832014000300017",
+     "titulo": "Avaliação nutricional de feijoeiro irrigado pelos métodos CND, DRIS e faixas de suficiência",
+     "anio": 2014
+    },
+    {
+     "id": "W1969221944",
+     "doi": "10.1080/00103624.2014.907914",
+     "titulo": "Spatial Variability Studies in Banana for Identification of Nutrient Imbalance Using Diagnosis and Recommendation Integrated System",
+     "anio": 2014
+    },
+    {
+     "id": "W1970863956",
+     "doi": "10.1080/01904167.2012.724492",
+     "titulo": "DIAGNOSIS AND RECOMMENDATION INTEGRATED SYSTEM: A TOOL FOR DETECTING NUTRIENT DEFICIENCIES IN YAM",
+     "anio": 2012
+    },
+    {
+     "id": "W1980067603",
+     "doi": "10.1590/s0100-29452013000400028",
+     "titulo": "Avaliação nutricional, produção e incidência do mal-do-panamá em bananeira 'Prata-Anã' (AAB) adubada com K, no quarto ciclo",
+     "anio": 2013
+    },
+    {
+     "id": "W2002546407",
+     "doi": "10.1016/j.scienta.2012.08.015",
+     "titulo": "Effects of Fe–EDDHA application on iron chlorosis of citrus trees and comparison of evaluations on nutrient balance with three approaches",
+     "anio": 2012
+    },
+    {
+     "id": "W2006080611",
+     "doi": "10.1590/s0100-204x2013001100008",
+     "titulo": "Estabelecimento de normas DRIS para o algodoeiro com diferentes critérios de seleção da população de referência",
+     "anio": 2013
+    },
+    {
+     "id": "W2037721081",
+     "doi": "10.1590/s0044-59672013000300001",
+     "titulo": "Níveis críticos e faixas de suficiência nutricional em laranjeira-pêra na Amazônia Central obtidas pelo método DRIS",
+     "anio": 2013
+    },
+    {
+     "id": "W2058716434",
+     "doi": "10.1080/01904167.2012.754031",
+     "titulo": "MAIZE NUTRIENT ASSESSMENT IN BENIN REPUBLIC: CASE OF UPPER OUÉMÉ CATCHMENT",
+     "anio": 2012
+    },
+    {
+     "id": "W2090469027",
+     "doi": "10.1080/00103624.2013.745388",
+     "titulo": "Preliminary Diagnosis and Recommendation Integrated System Norms for Leaf Nutrient Diagnosis of Tempranillo Grapevine in the Rioja Appellation",
+     "anio": 2012
+    },
+    {
+     "id": "W2121000189",
+     "doi": "10.1080/01904167.2015.1017050",
+     "titulo": "Assessment of Nutritional Status of Guava Seedlings using Preliminary DRIS Norms and Sufficiency Ranges",
+     "anio": 2015
+    },
+    {
+     "id": "W2133421721",
+     "doi": "10.1590/s0103-84782014000400007",
+     "titulo": "Nutritional balance and yield for green manure orange trees",
+     "anio": 2014
+    },
+    {
+     "id": "W2208670469",
+     "doi": "10.1590/1983-21252015v28n411rc",
+     "titulo": "NORMAS DRIS PARA A CULTURA DO COQUEIRO HÍBRIDO NO ESTADO DO PARÁ",
+     "anio": 2015
+    },
+    {
+     "id": "W2287307443",
+     "doi": "",
+     "titulo": "Determinación de normas para la aplicación del sistema DRIS en cultivo de trigo de la región semiárida bonaerense",
+     "anio": 1997
+    },
+    {
+     "id": "W2289297976",
+     "doi": "10.1016/j.agwat.2016.02.017",
+     "titulo": "Crop development based assessment framework for guiding the conjunctive use of fresh water and sewage water for cropping practice—A case study",
+     "anio": 2016
+    },
+    {
+     "id": "W2302529405",
+     "doi": "10.1080/00103624.2015.1118120",
+     "titulo": "Soil Nutrient Status and Leaf Nutrient Norms in Oil Palm (Elaeis Guineensis Jacq.) Plantations Grown in the West Coastal Area of India",
+     "anio": 2015
+    },
+    {
+     "id": "W2339838404",
+     "doi": "10.1590/18069657rbcs20140771",
+     "titulo": "Diagnosis of the Nutritional Status of Garlic Crops",
+     "anio": 2016
+    },
+    {
+     "id": "W2511029321",
+     "doi": "10.1016/j.scienta.2016.08.012",
+     "titulo": "Nutrient imbalance indices are closely related with susceptibility of pomegranate to bacterial blight disease",
+     "anio": 2016
+    },
+    {
+     "id": "W2591935612",
+     "doi": "",
+     "titulo": "Sistema integrado de diagnóstico y recomendación (DRIS): Herramienta para la interpretación del análisis foliar",
+     "anio": 2011
+    },
+    {
+     "id": "W2594665144",
+     "doi": "10.1590/0103-8478cr20160613",
+     "titulo": "DRIS standard and normal ranges of foliar nutrients for the culture of ‘Thompson’ atemoya",
+     "anio": 2017
+    },
+    {
+     "id": "W2595741905",
+     "doi": "10.1590/1983-40632016v4742449",
+     "titulo": "DRIS indices in three phenological stages of the carrot crop",
+     "anio": 2017
+    },
+    {
+     "id": "W2599711044",
+     "doi": "10.1590/18069657rbcs20150466",
+     "titulo": "The Use of DRIS for Nutritional Diagnosis in Oil Palm in the State of Pará",
+     "anio": 2017
+    },
+    {
+     "id": "W2618890706",
+     "doi": "10.1371/journal.pone.0178500",
+     "titulo": "Determination of diagnostic standards on saturated soil extracts for cut roses grown in greenhouses",
+     "anio": 2017
+    },
+    {
+     "id": "W2733165551",
+     "doi": "10.1080/01904167.2016.1267209",
+     "titulo": "Identifying nutrient imbalances in pomegranate (Cv. Bhagwa) at different phonological stages by the diagnosis and recommendation integrated system",
+     "anio": 2017
+    },
+    {
+     "id": "W2744809152",
+     "doi": "10.21750/refor.3.02.26",
+     "titulo": "Nutritional diagnoses of oriental beech trees in damaged Caspian forest sites, using the diagnosis and recommendation integrated system (DRIS)",
+     "anio": 2016
+    },
+    {
+     "id": "W2762157463",
+     "doi": "10.1080/00103624.2017.1374396",
+     "titulo": "Diagnostic Leaf Nutrient Norms and Identification of Yield-Limiting Nutrients of Mango in Eastern Plateau and Hill Region of India",
+     "anio": 2017
+    },
+    {
+     "id": "W2766552492",
+     "doi": "",
+     "titulo": "Aplicación de N, Zn, Mn, y B y su efecto sobre el rendimiento y nutrición del cultivo de arroz Oryza sativa L.",
+     "anio": 2017
+    },
+    {
+     "id": "W2794171465",
+     "doi": "10.1016/j.hpj.2018.03.009",
+     "titulo": "Soil Nutrient Status and Leaf Nutrient Diagnosis in the Main Apple Producing Regions in China",
+     "anio": 2018
+    },
+    {
+     "id": "W2804897151",
+     "doi": "10.1590/1678-4324-2019180340",
+     "titulo": "Seasonal Variation of Plant Mineral Nutrition in Fruit Trees",
+     "anio": 2019
+    },
+    {
+     "id": "W2894711188",
+     "doi": "10.17584/rcch.2018v12i2.7387",
+     "titulo": "Sistema Integrado de Diagnóstico y Recomendación (DRIS) para piña (Ananas comosus), variedad Oro Miel (MD-2)",
+     "anio": 2018
+    },
+    {
+     "id": "W2897161701",
+     "doi": "10.1080/00103624.2018.1526951",
+     "titulo": "Assessment of the limiting nutrients for wheat(Triticum aestivum L.) growth using Diagnosis and Recommendation Integrated System (DRIS)",
+     "anio": 2018
+    },
+    {
+     "id": "W2899622654",
+     "doi": "10.1080/01904167.2018.1510513",
+     "titulo": "Nutritional standards and nutritional diagnosis of the Conilon coffee plants in phenological growth stages",
+     "anio": 2018
+    },
+    {
+     "id": "W2901904998",
+     "doi": "10.31018/jans.v8i4.1134",
+     "titulo": "Diagnosis and Recommendation Integrated System (DRIS) approach on Nutritional Diagnosis in Fruit crops- A Review",
+     "anio": 2016
+    },
+    {
+     "id": "W2910798851",
+     "doi": "10.1080/21580103.2018.1544935",
+     "titulo": "The identification of macro nutrient status of superior teak plantation (Tectona grandis Lin.F) by means of DRIS norms (Diagnosis and Recommendation Integrated System) in Indonesia",
+     "anio": 2019
+    },
+    {
+     "id": "W2967702513",
+     "doi": "10.21475/ajcs.19.13.06.p1381",
+     "titulo": "Productivity and establishment of DRIS indexes for cultivation of potato cultivar Asterix tubers in a dystrophic Red Latosol",
+     "anio": 2019
+    },
+    {
+     "id": "W2973004539",
+     "doi": "10.1080/01904167.2019.1659327",
+     "titulo": "Preliminary nutrient diagnosis norms and optimum ranges in potted ornamental plants grown under saline conditions",
+     "anio": 2019
+    },
+    {
+     "id": "W2976381898",
+     "doi": "10.1590/0103-8478cr20180686",
+     "titulo": "Soil patterns and foliar standards for two cocoa clones in the States of Espírito Santo and Bahia, Brazil",
+     "anio": 2019
+    },
+    {
+     "id": "W3000178886",
+     "doi": "10.1016/j.scienta.2019.109094",
+     "titulo": "Validating integrative nutrient diagnostic norms for greenhouse cut-roses",
+     "anio": 2020
+    },
+    {
+     "id": "W3002403821",
+     "doi": "10.1590/1983-21252019v32n411rc",
+     "titulo": "ESTABLISHMENT OF DRIS NORMS FOR CACTUS PEAR GROWN UNDER ORGANIC FERTILIZATION IN SEMIARID CONDITIONS",
+     "anio": 2019
+    },
+    {
+     "id": "W3006950571",
+     "doi": "10.29298/rmcf.v11i58.594",
+     "titulo": "Concentraciones críticas nutrimentales y normas DRIS para árboles de medio turno de Cedrela odorata L.",
+     "anio": 2020
+    },
+    {
+     "id": "W3013521983",
+     "doi": "",
+     "titulo": "Diagnóstico integrado y rangos de nutrientes en el suelo para el cultivo del frijol (Phaseolus vulgaris) en la región de Cerrado",
+     "anio": 2019
+    },
+    {
+     "id": "W3041373760",
+     "doi": "10.1080/01904167.2020.1793183",
+     "titulo": "DRIS norms and limiting nutrients in banana cultivation in the South of Ecuador",
+     "anio": 2020
+    },
+    {
+     "id": "W3046933379",
+     "doi": "",
+     "titulo": "Establecimiento de índices DRIS para la soya (Glycine max L. Merr.) en función de la aplicación de micronutrientes",
+     "anio": 2019
+    },
+    {
+     "id": "W3086623008",
+     "doi": "10.1590/s0102-053620200311",
+     "titulo": "Rapid NPK diagnosis in tomato using petiole sap analysis with the DRIS method",
+     "anio": 2020
+    },
+    {
+     "id": "W3090419811",
+     "doi": "10.1590/01047760202026022693",
+     "titulo": "CONTROLLED RELEASE FERTILIZER IN THE ROOTING AND PERFORMANCE OF CLONES OF Paratecoma peroba",
+     "anio": 2020
+    },
+    {
+     "id": "W3099169632",
+     "doi": "10.1080/10889868.2020.1841727",
+     "titulo": "Diagnosis and recommendation integrated system and nutritional balance index reveal Cd-induced nutritional disorders in Panicum maximum assayed for Cd phytoextraction",
+     "anio": 2020
+    },
+    {
+     "id": "W3102190186",
+     "doi": "10.1590/1807-1929/agriambi.v24n12p834-839",
+     "titulo": "Nutritional balance and its relationship to yield in a coffee field: Inferences from geospatial analysis",
+     "anio": 2020
+    },
+    {
+     "id": "W3109744602",
+     "doi": "10.1080/00103624.2020.1845360",
+     "titulo": "Soybean Seed Analysis as a Nutritional Diagnostic Tool",
+     "anio": 2020
+    },
+    {
+     "id": "W3112805030",
+     "doi": "10.13140/rg.2.2.19836.18569",
+     "titulo": "El Sistema Integrado de Diagnóstico y Recomendación (DRIS) para conocer el balance nutricional del trigo",
+     "anio": 2018
+    },
+    {
+     "id": "W3127422979",
+     "doi": "10.36783/18069657rbcs20200120",
+     "titulo": "Universality of Kenworthy and DRIS norms for prata and cavendish bananas grown in two environments",
+     "anio": 2021
+    },
+    {
+     "id": "W3132105973",
+     "doi": "10.1080/00103624.2021.1885690",
+     "titulo": "Limitation Due to Nutritional Deficiency and Excess in Sugarcane Using the Integral Diagnosis and Recommendation System (DRIS) and Nutritional Composition Diagnosis (CND)",
+     "anio": 2021
+    },
+    {
+     "id": "W3134925795",
+     "doi": "10.1080/01904167.2021.1889591",
+     "titulo": "Nutrient balance in sugarcane in Brazil: diagnosis, use and application in modern agriculture",
+     "anio": 2021
+    },
+    {
+     "id": "W3135002042",
+     "doi": "10.1016/j.foreco.2021.119062",
+     "titulo": "Wood ash application in sugar maple stands rapidly improves nutritional status and growth at various developmental stages",
+     "anio": 2021
+    },
+    {
+     "id": "W3158929631",
+     "doi": "",
+     "titulo": "Diagnóstico nutricional en el cultivo de trigo: Aplicación de la metodología DRIS en la región semiárida bonaerense de Argentina",
+     "anio": 2016
+    },
+    {
+     "id": "W3162595123",
+     "doi": "",
+     "titulo": "Obtención del sistema integrado de diagnóstico y recomendación integral (DRIS) en el cultivo de palma de aceite (Elaeis guineensis Jacq.)",
+     "anio": 2015
+    }
+   ]
+  }
+ ]
+}

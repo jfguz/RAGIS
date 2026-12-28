@@ -1,0 +1,11 @@
+1
+00:00:01,000 --> 00:00:04,200
+Buenos días. Gracias por venir.
+
+2
+00:00:04,500 --> 00:00:07,000
+De nada, aquí estamos.
+
+3
+01:02:03,450 --> 01:02:06,000
+Y eso es todo.

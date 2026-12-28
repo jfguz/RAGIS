@@ -1,0 +1,7 @@
+{"header": {"type": "esummary"}, "result": {"uids": ["1001", "1002"],
+ "1001": {"uid": "1001", "pubdate": "2026 Sep 24", "source": "Rev Imag Prueba", "fulljournalname": "Revista Imaginaria de Prueba", "volume": "9", "issue": "4", "pages": "123-30", "lang": ["spa"],
+  "title": "Un estudio inventado sobre el sentido de la vida.",
+  "authors": [{"name": "Ficticia AB", "authtype": "Author"}, {"name": "Van der Prueba L", "authtype": "Author"}, {"name": "Grupo Inventado", "authtype": "Author"}, {"name": "Colaborador Z", "authtype": "CollectiveName"}],
+  "articleids": [{"idtype": "pubmed", "value": "1001"}, {"idtype": "doi", "value": "10.5555/RAGIS.PM.1"}, {"idtype": "pmc", "value": "PMC1111111"}]},
+ "1002": {"uid": "1002", "pubdate": "2019", "source": "Rev Imag", "volume": "", "issue": "", "pages": "", "lang": ["eng"], "title": "Otro estudio inventado.",
+  "authors": [], "articleids": [{"idtype": "pubmed", "value": "1002"}]}}}

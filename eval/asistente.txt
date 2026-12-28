@@ -1,0 +1,235 @@
+# Frases para probar qué entiende el asistente: destino|idioma|pantalla|frase. Las usa scripts/eval_asistente.py.
+# Sirvieron para ajustarlo: la cifra que den no dice cuánto acierta con frases nuevas.
+contenido|es|Biblioteca|¿Qué dice Frankl sobre el vacío existencial?
+contenido|es|Matriz|¿Qué escalas de propósito se validaron en español?
+contenido|es|Inicio|¿El propósito reduce la mortalidad?
+contenido|es|Análisis|¿Qué alfa tuvo el PIL en muestras clínicas?
+contenido|es|Preguntar|Resúmeme lo que se sabe de intervenciones en mayores
+contenido|es|Mapa|¿Cuál es la diferencia entre sentido y propósito según los autores?
+contenido|en|Library|What sample sizes did the longitudinal studies use?
+contenido|en|Home|Does purpose in life predict dementia?
+contenido|es|Verificar|¿Quién propuso la logoterapia?
+contenido|es|Mi investigación|dame evidencia de que la soledad afecta el sentido de vida
+g:empezar|es|Inicio|¿Por dónde empiezo?
+g:matriz|es|Matriz|quiero comparar cinco estudios, ¿qué hago?
+g:zotero|es|Biblioteca|¿Se pueden traer las referencias de Zotero?
+g:segunda-persona|es|Revisión|no sé cómo cribar con otra persona
+g:puntuacion|es|Análisis|necesito calcular la puntuación total de una escala
+g:presentar|es|Mi investigación|¿Cómo preparo una presentación para un congreso?
+g:metaanalisis|en|Matrix|What do I need to do to run a meta-analysis?
+g:copia|en|Settings|How do I make a backup?
+g:verificar|es|Verificar|enséñame a comprobar las citas de mi artículo
+g:etica|es|Proyecto|¿Dónde escribo el protocolo de ética?
+i:#biblioteca|es|Inicio|Llévame a la biblioteca
+i:#investigacion/codigos|es|Biblioteca|muéstrame los códigos
+i:#ajustes|es|Revisión|vamos a los ajustes
+i:#mapa/huecos|es|Mapa|enséñame los huecos
+i:#mapa/citas|en|Home|show me the citation map
+i:#matriz/escalas|es|Matriz|abre las escalas
+i:#investigacion/memos|es|Inicio|quiero ver mis memos, llévame
+i:#ajustes|en|Library|take me to the settings
+t:i2|es|Metaanálisis|¿Qué significa I²?
+t:amarillo|es|Matriz|¿Por qué esta celda está en amarillo?
+t:p|es|Análisis|¿Qué quiere decir este valor p?
+pantalla/t:prisma|es|Revisión · PRISMA|no entiendo este diagrama
+t:respaldo/pantalla|es|Preguntar|¿Por qué esta frase tiene un aviso?
+pantalla|en|Analysis|What does this table mean?
+t:colores|es|Mapa|¿Qué representan los colores?
+t:i2|en|Meta-analysis|Is this heterogeneity high?
+revisar|es|Matriz|¿Está bien así?
+revisar|es|Mi investigación|¿Qué me falta?
+revisar|es|Revisión|revisa mi trabajo y dime qué corregir
+revisar|en|My research|What should I fix next?
+revisar|es|Inicio|¿qué tengo pendiente?
+revisar|es|Verificar|repasa mi manuscrito
+s:fiable|es|Inicio|¿Puedo fiarme de lo que respondes?
+s:internet|es|Ajustes|¿Mis artículos se envían a internet?
+s:limites|es|Inicio|¿Qué cosas no haces bien?
+s:fiable|en|Home|How often are the answers wrong?
+s:quien|es|Preguntar|¿Quién hizo RAGIS?
+s:sistematica|es|Inicio|¿Sirve para una revisión sistemática de verdad o es un juguete?
+s:participantes|en|Settings|Is my participants' data safe here?
+s:r|es|Análisis|¿Los análisis dan lo mismo que R?
+contenido|es|Inicio|que autores hablan de sentido de vida en cuidadores
+contenido|es|Preguntar|hay algun estudio con pacientes oncologicos?
+contenido|es|Biblioteca|cuantos participantes tuvo el estudio de Ryff
+contenido|es|Matriz|¿la espiritualidad se asocia con menos depresión?
+contenido|es|Mi investigación|dime en qué se diferencian el PIL y el MLQ
+contenido|es|Análisis|¿Qué instrumentos se usaron en Argentina?
+contenido|en|Home|Is there evidence that meaning protects against burnout?
+contenido|en|Matrix|which studies were longitudinal
+contenido|es|Mapa|¿existen contradicciones entre los autores sobre la edad y el propósito?
+contenido|es|Inicio|necesito una definición de sentido de la vida que pueda citar
+contenido|es|Verificar|¿alguien ha replicado los hallazgos de Steger?
+contenido|en|Ask|what did Hill and Turiano find about mortality
+g:anadir-pdf|es|Biblioteca|como meto mis pdfs
+g:referencias|es|Inicio|tengo un archivo de EndNote, ¿puedo cargarlo?
+g:muestra|es|Análisis|quiero saber cuánta gente necesito encuestar
+g:revision|es|Revisión|¿de qué manera saco el prisma?
+g:revisores|es|Verificar|me piden responder a los revisores de la revista, ¿por dónde voy?
+g:codificar|es|Mi investigación|como codifico una entrevista
+g:modelo|es|Ajustes|¿cómo cambio el modelo que contesta?
+g:datos|es|Análisis|¿Cómo subo mi base de datos de SPSS?
+g:zotero|en|Library|how can I bring my Zotero stuff here
+g:segunda-persona|en|Review|I need a second person to screen with me
+g:declarar-ia|en|Project|where do I write down that I used AI
+g:vigilar|es|Literatura|quiero que me avise cuando salga algo nuevo de mi tema
+g:exportar|es|Matriz|¿se puede sacar la tabla a Excel?
+g:paquete|es|Proyecto|deseo compartir mis datos y análisis para que otro los repita
+i:#mapa|es|Inicio|ábreme el mapa
+i:#inicio|es|Matriz|vuelve al inicio
+i:#investigacion/codigos|es|Biblioteca|llevame donde estan mis entrevistas
+i:#analisis|es|Análisis|enséñame los datos
+i:#biblioteca|en|Home|bring me to the library
+i:#literatura|en|Library|go to literature
+i:#verificar|es|Inicio|quiero ir a verificar
+i:#mapa/historia|es|Mapa|muéstrame la cronología
+i:#revision|es|Inicio|pasa a la revisión
+i:#ajustes|es|Preguntar|abre los ajustes por favor
+pantalla|es|Análisis|¿esto que significa?
+t:alfa|es|Análisis|¿Es bueno este alfa?
+t:noconsta|es|Matriz|¿por qué hay celdas vacías aquí?
+pantalla|es|Análisis|explicame la tabla
+t:colores|es|Mapa|que son los puntitos
+t:kappa|es|Revisión|¿qué es el kappa?
+t:ic|en|Analysis|What is a confidence interval?
+t:amarillo|en|Matrix|why is this cell yellow
+t:bosque|es|Metaanálisis|¿qué es el rombo de abajo?
+t:de|es|Análisis|¿Qué diferencia hay entre desviación típica y error estándar?
+t:bosque|en|Meta-analysis|what does the diamond mean
+t:respaldo|es|Preguntar|¿qué quiere decir sin respaldo?
+revisar|es|Matriz|¿voy bien?
+revisar|es|Mi investigación|dime si mi plan está completo
+revisar|es|Metaanálisis|¿hay algo mal en este metaanálisis?
+revisar|es|Verificar|chequea mi texto
+revisar|en|Review|did I forget anything?
+revisar|en|Home|what should I do next
+revisar|es|Inicio|¿qué sigue ahora?
+s:fiable|es|Inicio|¿te inventas cosas?
+s:internet|es|Ajustes|¿mis datos los ve alguien más?
+s:asistente|es|Inicio|¿para qué sirves?
+s:internet|en|Settings|Does this work offline?
+s:quien|en|Home|who is behind this program
+contenido|es|Inicio|¿Hay relación entre tener un propósito y dormir mejor?
+contenido|es|Biblioteca|quiénes son los autores más importantes de este campo
+contenido|es|Matriz|¿la logoterapia sirve en pacientes con cáncer?
+contenido|es|Preguntar|cuál es la definición de vacío existencial
+contenido|es|Análisis|qué fiabilidad tiene el MLQ en población latinoamericana
+contenido|es|Mapa|En qué países se ha investigado esto?
+contenido|es|Mi investigación|necesito saber si alguien midió sentido de vida en presos
+contenido|en|Home|How is purpose in life measured in older people?
+contenido|en|Library|any randomized trials on logotherapy?
+contenido|en|Matrix|does meaning change with age
+contenido|es|Verificar|¿Qué recomienda la literatura para medir sentido en jóvenes?
+contenido|es|Inicio|Explícame la teoría de Frankl
+g:etica|es|Inicio|mi universidad me exige pasar por un comité, ¿me ayudas con eso?
+g:matriz|es|Preguntar|Mi tutora quiere un cuadro con la muestra y el diseño de cada artículo
+g:exportar|es|Matriz|¿cómo me llevo esto a Word?
+g:zotero|es|Inicio|ya tengo todo en Zotero
+g:codificar|es|Biblioteca|tengo diez entrevistas transcriptas y quiero analizarlas
+g:muestra|en|Home|is a sample of 80 enough for my study?
+g:revisores|en|Verify|reviewer 2 wants more analyses, how should I reply here
+g:citar|es|Verificar|la revista usa Vancouver y yo tengo todo en APA
+g:segunda-persona|es|Revisión|mi compañera va a decidir por separado qué artículos entran
+g:copia|es|Ajustes|tengo miedo de perder todo
+g:vigilar|en|Literature|can it tell me when a new paper on my topic comes out?
+g:quitar|es|Biblioteca|este artículo está repetido, lo quiero sacar
+g:puntuacion|es|Análisis|algunas preguntas del cuestionario están al revés
+g:metaanalisis|es|Matriz|tengo ocho estudios con medias y desviaciones, quiero juntarlos
+g:declarar-ia|es|Verificar|el editor pregunta si usé ChatGPT o algo así, ¿qué pongo?
+g:corregir-ficha|en|Library|the author names are misspelled in one paper
+i:#biblioteca|es|Inicio|a la biblioteca
+i:#matriz|es|Inicio|ver mis matrices
+i:#analisis|es|Mapa|abrí análisis
+i:#ajustes/copias|es|Inicio|dónde están las copias, llévame
+i:#investigacion|en|Home|open my research
+i:#mapa/huecos|en|Map|let me see the gaps
+i:#investigacion/memos|es|Inicio|abre memos
+i:#verificar|en|Home|go to the verify section please
+pantalla|es|Análisis|¿Y esto qué quiere decir?
+pantalla|es|Matriz|¿me explicas lo que estoy viendo?
+t:p|es|Análisis|el p me dio 0,03, ¿eso es bueno?
+t:alfa|es|Análisis|me salió un alfa de 0,55, ¿qué hago?
+t:i2|en|Meta-analysis|heterogeneity is 85%, should I worry?
+t:prisma|es|Revisión|no entiendo las cajitas del prisma
+t:noconsta|es|Matriz|¿por qué dice no consta si el dato está en el artículo?
+t:kappa|en|Review|our kappa came out at 0.4, is that ok
+t:retractado|es|Biblioteca|¿qué es eso de retractado?
+t:regresion|en|Analysis|what is beta here
+revisar|es|Matriz|¿qué te parece mi matriz?
+revisar|es|Mi investigación|¿cómo voy?
+revisar|es|Verificar|¿puedo entregarlo ya?
+revisar|en|Review|is my review ready to be published
+revisar|es|Análisis|¿hice bien el análisis?
+revisar|en|Home|anything left to do?
+s:fiable|es|Preguntar|¿cómo sé que esto es verdad?
+s:internet|es|Ajustes|¿Anthropic o Google leen mis cosas?
+s:participantes|es|Mi investigación|las entrevistas tienen nombres reales, ¿hay problema?
+s:escribe|en|My research|write my discussion section
+s:lento|es|Preguntar|¿por qué tarda tanto en contestar?
+s:idiomas|es|Biblioteca|¿lee artículos en alemán?
+programa|es|Ajustes|¿lo puedo instalar en una PC con Windows?
+s:asistente|en|Home|hi, what can you do?
+contenido|es|Inicio|¿Tener hijos aumenta el sentido de vida?
+contenido|es|Matriz|cuales son los factores que predicen el bienestar en jubilados
+contenido|es|Preguntar|según la literatura, ¿el trabajo da sentido?
+contenido|en|Home|what are the main theories of meaning in life
+contenido|es|Verificar|qué dijo Crumbaugh sobre su test
+contenido|en|Library|has anyone looked at purpose and heart disease?
+contenido|es|Mapa|resumime qué se sabe del duelo
+contenido|es|Análisis|¿cuántos ítems tiene el cuestionario de Steger?
+g:anadir-pdf|es|Inicio|quiero poner un libro en pdf que bajé
+g:anadir-pdf|en|Home|drag and drop my files where?
+g:buscar-literatura|es|Biblioteca|necesito más bibliografía sobre resiliencia familiar
+g:contradicciones|es|Matriz|me gustaría ver dónde chocan los resultados de los distintos trabajos
+g:sesgo|es|Revisión|cómo evalúo si un ensayo está bien hecho
+g:certeza|en|Review|I have to grade the evidence
+g:huecos|es|Mapa|mi director dice que justifique la novedad del tema
+g:mapa|en|Library|can I see how my papers are connected
+g:plan|es|Mi investigación|me cuesta ordenar los capítulos
+g:tribunal|es|Verificar|en un mes defiendo y estoy nervioso
+g:guia-reporte|en|Verify|the journal requires the PRISMA checklist
+g:presentar|es|Inicio|tengo 15 minutos para exponer en un congreso
+g:modelo|es|Ajustes|tengo cuenta de OpenAI, ¿la puedo usar acá?
+g:equipo|en|Settings|my supervisor needs to see this project
+g:mixto|es|Análisis|tengo encuestas y también entrevistas de las mismas personas
+g:prerregistro|en|Project|where can I preregister
+g:datos|es|Análisis|quiero ver si hombres y mujeres puntúan distinto
+g:aspecto|en|Settings|too bright, can it be dark?
+i:#biblioteca|en|Map|back to my papers
+i:#literatura/novedades/|es|Inicio|a ver las novedades
+i:#ajustes/modelos|es|Inicio|abre la parte de los modelos
+i:#investigacion/codigos|en|Home|take me to my interviews
+t:potencia|es|Análisis|¿qué es eso de la potencia?
+t:efecto|en|Analysis|is an effect of 0.2 small?
+t:publicacion|es|Metaanálisis|el embudo salió torcido, ¿qué quiere decir?
+t:ic|es|Análisis|el intervalo va de 0,9 a 1,3, ¿qué significa?
+t:grade|es|Revisión|¿por qué la certeza salió muy baja?
+pantalla|en|Matrix|explain what's on this page
+pantalla|es|Análisis|no entiendo nada de esta pantalla
+revisar|es|Matriz|échale un vistazo a mi tabla y dime si hay errores
+revisar|en|My research|does my plan have any holes?
+revisar|es|Revisión|¿me salté algún paso?
+s:limites|es|Inicio|¿en qué no debería usarte?
+s:internet|en|Settings|does OpenAI get my documents?
+s:participantes|es|Análisis|mi base tiene los DNI de la gente, ¿la puedo cargar?
+s:fiable|es|Preguntar|¿puedo copiar tu respuesta directamente en mi artículo?
+s:licencia|en|Home|is this free
+s:lento|en|Ask|why are you so slow
+programa|es|Ajustes|¿en qué carpeta quedan guardadas las cosas?
+programa|en|Home|does it open Word documents?
+# de la revisión independiente de primera hora y otras parecidas, escritas después de los ejemplos
+i:#revision|es|Inicio|llévame a donde se criban los artículos
+hazlo|es|Inicio|ponme la biblioteca ordenada por el nombre del autor
+t:colores|es|Mapa|¿qué quiere decir el circulito de color que sale al lado?
+g:citar|es|Biblioteca|enséñame cómo saco la bibliografía en el formato de mi facultad
+i:#revision|es|Inicio|quiero ir al sitio en el que voy aceptando y rechazando artículos
+i:#investigacion/codigos|es|Biblioteca|vamos a la parte de las entrevistas que transcribí
+i:#verificar|es|Inicio|llévame a donde me dicen si cité bien
+i:#analisis|es|Inicio|ir a la parte de estadística para cargar la encuesta
+i:#mapa/huecos|en|Home|take me to the place that shows what is missing in the field
+i:#ajustes|es|Mapa|dónde está lo de cambiar los colores de la pantalla, llévame
+i:#literatura|en|Library|bring me to the page for looking up new papers online
+hazlo|es|Inicio|ordéname la biblioteca del más viejo al más nuevo
+g:citar|en|Library|how can I turn my papers into a formatted bibliography
+g:citar|es|Verificar|necesito la lista de fuentes como la pide mi universidad

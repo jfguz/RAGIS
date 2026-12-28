@@ -1,0 +1,5 @@
+{
+  "nombre": { "message": "Save to RAGIS" },
+  "descripcion": { "message": "Saves the article you are viewing to your RAGIS, which runs on this computer. It only reads the page when you click the icon." },
+  "boton": { "message": "Save to RAGIS" }
+}

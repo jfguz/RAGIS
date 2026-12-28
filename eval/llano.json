@@ -1,0 +1,103 @@
+{
+ "nota": "Preguntas con palabras de la calle, escritas por la IA que desarrolla RAGIS. «docs» son los números de los artículos que contestan en la biblioteca de prueba, que no se distribuye.",
+ "casos": [
+  {
+   "pregunta": "¿Sentirse solo acorta la vida porque se pierden las ganas de vivir?",
+   "docs": [
+    2
+   ]
+  },
+  {
+   "pregunta": "¿Los viejos que saben para qué viven se quedan menos apartados de internet?",
+   "docs": [
+    9
+   ]
+  },
+  {
+   "pregunta": "¿Qué le pasa al cuerpo de la gente con metas al cabo de diez años?",
+   "docs": [
+    12
+   ]
+  },
+  {
+   "pregunta": "¿Los chavales con un rumbo claro se hunden menos de mayores?",
+   "docs": [
+    15
+   ]
+  },
+  {
+   "pregunta": "¿Qué ayuda a los enfermos terminales a encontrarle algo a la vida?",
+   "docs": [
+    14,
+    130
+   ]
+  },
+  {
+   "pregunta": "¿Que te dejen de lado hace que la vida parezca no valer nada?",
+   "docs": [
+    20
+   ]
+  },
+  {
+   "pregunta": "¿El trabajador quemado es también el que no ve para qué hace lo que hace?",
+   "docs": [
+    25
+   ]
+  },
+  {
+   "pregunta": "¿Se puede ver venir al empleado que va a traicionar a la empresa?",
+   "docs": [
+    129
+   ]
+  },
+  {
+   "pregunta": "Enganchados a los vídeos del móvil: ¿influye tener amigos?",
+   "docs": [
+    127
+   ]
+  },
+  {
+   "pregunta": "¿Cómo van cambiando las ganas de quitarse la vida en los abuelos con el ánimo por los suelos?",
+   "docs": [
+    22
+   ]
+  },
+  {
+   "pregunta": "¿Da reparo atender a moribundos?",
+   "docs": [
+    124,
+    11
+   ]
+  },
+  {
+   "pregunta": "¿Puede un ordenador saber si a un alumno le falta rumbo leyendo lo que escribe?",
+   "docs": [
+    4
+   ]
+  },
+  {
+   "pregunta": "¿Rezar ayuda a las mujeres con un tumor de pecho?",
+   "docs": [
+    6
+   ]
+  },
+  {
+   "pregunta": "¿La gente ordenada se mete más en los estudios?",
+   "docs": [
+    26
+   ]
+  },
+  {
+   "pregunta": "¿Contar la propia vida alivia a quien está con quimio?",
+   "docs": [
+    130
+   ]
+  },
+  {
+   "pregunta": "¿Cómo se rehace alguien después de una guerra?",
+   "docs": [
+    128
+   ]
+  }
+ ]
+}

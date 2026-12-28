@@ -1,0 +1,606 @@
+{
+ "estado": "BORRADOR: etiquetas puestas a ciegas por el asistente (sin ver el veredicto del verificador). Deben revisarlas una o dos personas; la kappa frente a etiquetas de una IA no sustituye a la de personas.",
+ "criterio": "respaldada = todo lo que afirma está en los pasajes citados; parcial = lo esencial está pero añade o desplaza algo; no = lo esencial no está en lo citado",
+ "frases": [
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "El estudio sobre soledad, propósito en la vida y mortalidad incluyó a 8351 adultos con una edad media de 67.9 años [2].",
+   "id": "q01-1",
+   "pasajes": [
+    107
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Este porcentaje se distribuye significativamente según la lengua materna, siendo el 19% correspondiente a hispanohablantes y contrastando con solo un 2% de estudiantes bilingües [1].",
+   "id": "q03-2",
+   "pasajes": [
+    186
+   ],
+   "verificador": "respaldada",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Es importante destacar que el porcentaje de estudiantes bilingües en comparación con los hispanohablantes que manifiestan vacío existencial es significativamente menor, lo que requiere atención psicopedagógica específica para este grupo [2].",
+   "id": "q03-4",
+   "pasajes": [
+    193
+   ],
+   "verificador": "respaldada",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Según el análisis de validación interna realizado en el estudio, cinco ítems específicos fueron identificados como mostrando correlaciones débiles o incluso negativas con la puntuación general del índice: los ítems 4, 6, 7, 9 y 16 [1].",
+   "id": "q05-1",
+   "pasajes": [
+    284
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Aunque los ítems 4 y 6 siguen siendo relevantes para propósitos estadísticos generales según expertos en salud mental, se sugirió que los ítems 9 y 16 debieran ser sustituidos en una versión actualizada del COI [1].",
+   "id": "q05-3",
+   "pasajes": [
+    284
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "La eliminación de estos ítems específicos representa un paso preliminar hacia una transición desde un marco exploratorio hacia diseños más robustos de estudio descriptivo o explicativo en futuras investigaciones con grupos más grandes y métodos de muestreo probabilísticos [1].",
+   "id": "q05-6",
+   "pasajes": [
+    284
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "La edad media de estos sujetos fue de 36,20 años [3].",
+   "id": "q07-2",
+   "pasajes": [
+    781
+   ],
+   "verificador": "respaldada",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Esta asociación inversa permaneció significativa después de ajustar por variables demográficas y otras indicaciones de bienestar psicológico potencialmente asociadas con costos fisiológicos acumulados [4].",
+   "id": "q09-2",
+   "pasajes": [
+    859
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Cuando se consideraron conjuntamente, solo el SHLC se encontró como mediador de la relación entre el propósito y la carga alostática, explicando parcialmente la asociación inversa mediante una asociación positiva entre propósito y SHLC y una negativa entre SHLC y carga alostática [4].",
+   "id": "q09-4",
+   "pasajes": [
+    859
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "La conclusión del estudio respalda la hipótesis de que el locus de control en salud actúa como un mecanismo psicológico proximal a través del cual el propósito se vincula con resultados biológicos positivos a largo plazo [1].",
+   "id": "q09-6",
+   "pasajes": [
+    823
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Estos resultados sugieren que el confusión o la mediación por parte de la salud basal explica gran parte de la relación aparente entre el propósito de vida y la longevidad, indicando que las fuertes asociaciones reportadas en la literatura podrían reflejar principalmente una medición inadecuada de la salud basal más que un efecto causal del propósito [3].",
+   "id": "q11-4",
+   "pasajes": [
+    886
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Este número reduce ligeramente el poder estadístico en el análisis ajustado por APOE E4, pero permitió encontrar asociaciones significativas entre el propósito de vida y el deterioro cognitivo en grupos raciales específicos [2].",
+   "id": "q13-2",
+   "pasajes": [
+    1102
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "La hipótesis inicial establece que la exclusión social está negativamente relacionada con el sentido de la vida [1].",
+   "id": "q15-1",
+   "pasajes": [
+    1402
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Esta relación se alinea con investigaciones previas que demuestran que la exclusión precipita sentimientos intensos de depresión, impotencia e inutilidad [2].",
+   "id": "q15-3",
+   "pasajes": [
+    1449
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "En el contexto de adolescentes en etapas de vulnerabilidad física y psicológica, estas experiencias excluyentes pueden fomentar la alienación social y erosionar la valentía para enfrentar los desafíos de la vida [2].",
+   "id": "q15-5",
+   "pasajes": [
+    1449
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Las representaciones sociales construyen el sentido de la vida al proporcionar creencias y valores que permiten interpretar la realidad y organizar la existencia, funcionando como un sentido común grupal influenciado por el entorno social y cultural [6].",
+   "id": "q15-8",
+   "pasajes": [
+    165
+   ],
+   "verificador": "respaldada",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Se compararon tres grupos: practicantes de CrossFit, personas que entrenan en gimnasio y un grupo sedentario [1].",
+   "id": "q17-2",
+   "pasajes": [
+    1473
+   ],
+   "verificador": "respaldada",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "En España, un estudio específico con estudiantes universitarios encontró una prevalencia de ideación suicida del 9.9% [2].",
+   "id": "q21-2",
+   "pasajes": [
+    1772
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "parcial",
+   "frase": "Es importante destacar que la prevalencia encontrada en una muestra de estudiantes universitarios españoles (9.9%) es similar a lo reportado en investigaciones nacionales realizadas en diferentes universidades españolas [1].",
+   "id": "q21-4",
+   "pasajes": [
+    1804
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "parcial",
+   "frase": "Este resultado se considera de ajuste aceptable según los criterios referenciales establecidos en la literatura (Brown, 2006) [4].",
+   "id": "q23-2",
+   "pasajes": [
+    591
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Este valor es inferior al reportado para la escala original, pero se mantiene por encima del umbral aceptado comúnmente de .70 [1].",
+   "id": "q25-2",
+   "pasajes": [
+    2338
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "La eliminación de cualquier ítem no mejoró la consistencia interna ni del medida global ni de sus respectivos factores [1].",
+   "id": "q25-4",
+   "pasajes": [
+    2338
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Este valor fue superior al de otras soluciones probadas, como la de cuatro perfiles que obtuvo una entropía de 0.967 [5].",
+   "id": "q27-2",
+   "pasajes": [
+    2400
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "parcial",
+   "frase": "Aunque los textos mencionan que factores sociodemográficos y psicosociales compartidos entre participantes blancos y negros están fuertemente asociados con el Propósito en la Vida (PiL) [6], no especifican cuál es el grupo racial con un mayor nivel de propósito ni detallan las diferencias específicas entre grupos raciales en este estudio.",
+   "id": "q31-2",
+   "pasajes": [
+    1315
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "El Sentido de la Vida (PIL) original consta de 20 ítems diseñados en escala de Likert para medir la percepción del propósito vital, la dirección existencial, las metas claras y la satisfacción personal [8].",
+   "id": "q33-1",
+   "pasajes": [
+    243
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "En estos estudios de HRS, los participantes deben responder al menos 4 de los 7 ítems disponibles en la versión validada de Ryff, que utiliza una escala de respuesta de 6 niveles [6].",
+   "id": "q33-5",
+   "pasajes": [
+    1080
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "no",
+   "frase": "La subescala de presencia de sentido (MLQ-P) incluye los ítems 1, 4, 5, 6 y 9 del cuestionario [2].",
+   "id": "q35-1",
+   "pasajes": [
+    1853
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "no",
+   "frase": "Los ítems se evalúan mediante una escala de Likert de siete puntos, con un rango de puntuación posible para la subescala entre 5 y 35 puntos [2].",
+   "id": "q35-3",
+   "pasajes": [
+    1853
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "parcial",
+   "frase": "El propósito en la vida mitiga la desconexión digital en adultos mayores al actuar como un recurso psicológico que reduce la soledad más allá del nivel estadístico esperado según su nivel de engagement digital [1].",
+   "id": "q37-1",
+   "pasajes": [
+    651
+   ],
+   "verificador": "débil",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Esta heterogeneidad implica que las intervenciones que solo se centran en el acceso o la frecuencia del uso tecnológico pueden tener eficacia limitada si no abordan los correlatos psicológicos como el propósito [2].",
+   "id": "q37-3",
+   "pasajes": [
+    696
+   ],
+   "verificador": "parcial",
+   "particion": "ajuste"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Según un estudio prospectivo realizado con 8351 participantes, el propósito en la vida explica una estimación del 88 % de la asociación entre la soledad y el riesgo de muerte futura [1].",
+   "id": "q02-1",
+   "pasajes": [
+    95
+   ],
+   "verificador": "parcial",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Este efecto indirecto es robusto incluso después de ajustar por depresión, aislamiento social y neuroticismo, y se mantiene significativo al controlar por condiciones crónicas [5].",
+   "id": "q02-2",
+   "pasajes": [
+    126
+   ],
+   "verificador": "parcial",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Sin embargo, los modelos estadísticos indican que gran parte del camino mediador opera a través de los cambios residuales en el propósito en la vida a lo largo del tiempo [5].",
+   "id": "q02-4",
+   "pasajes": [
+    126
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Es importante señalar que, aunque se ha encontrado un riesgo relativo de 3.15 veces mayor para morir en aquellos con niveles más bajos de propósito comparados con los más altos, la literatura aún reconoce que es necesario determinar si el propósito es realmente un contribuyente causal o simplemente correlacionado [4].",
+   "id": "q02-5",
+   "pasajes": [
+    480
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "En el estudio realizado con mujeres uruguayas, se encontró que existe un incremento estadísticamente significativo en el nivel de sentido de vida a lo largo del ciclo vital [2].",
+   "id": "q06-1",
+   "pasajes": [
+    329
+   ],
+   "verificador": "respaldada",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Los resultados mostraron que el nivel general de sentido de vida en la muestra fue medio, pero se detectaron variaciones significativas dependiendo del grupo de edad asociado a cada crisis normativa [2].",
+   "id": "q06-3",
+   "pasajes": [
+    329
+   ],
+   "verificador": "respaldada",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Este hallazgo permite concluir que el PIL-Test es una escala válida y confiable para evaluar estas diferencias en el contexto uruguayo [2].",
+   "id": "q06-4",
+   "pasajes": [
+    329
+   ],
+   "verificador": "respaldada",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Este factor tiene la mayor carga factorial en los ítems 5, 4 y 6 de la escala SC-DWS. [1]",
+   "id": "q08-2",
+   "pasajes": [
+    782
+   ],
+   "verificador": "respaldada",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "La estructura factorial rotada de esta escala se presenta en la Tabla 1 del documento. [5]",
+   "id": "q08-3",
+   "pasajes": [
+    783
+   ],
+   "verificador": "respaldada",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Aunque el estudio de Li (2026) menciona una muestra de 1,056 estudiantes chinos de universidad que completaron cuestionarios validados en un diseño cuantitativo de tres oleadas [1], no se especifica cuántas personas participaron específicamente en la \"primera fase\" del estudio ni los detalles sobre el reclutamiento inicial.",
+   "id": "q16-2",
+   "pasajes": [
+    1384
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "En el estudio mencionado por Zuidersma (2025), se incluyeron inicialmente 376 personas mayores con depresión [3].",
+   "id": "q18-1",
+   "pasajes": [
+    1636
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "parcial",
+   "frase": "Sin embargo, los datos sobre la evolución a los seis años muestran que solo 149 de estos participantes permanecieron en el grupo remitido y 42 en el grupo depresivo al final del seguimiento [2].",
+   "id": "q18-2",
+   "pasajes": [
+    1619
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "El sentido de la vida actúa como un predictor clave para evitar trastornos como la ansiedad y la depresión, especialmente en contextos clínicos donde se evalúa su impacto en la salud mental [8].",
+   "id": "q20-1",
+   "pasajes": [
+    711
+   ],
+   "verificador": "respaldada",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "parcial",
+   "frase": "Además, la falta de propósitos o dirección hacia sí mismos puede llevar a una crisis existencial en estudiantes universitarios, manifestándose emocionalmente con síntomas como apatía, tristeza y ansiedad [3].",
+   "id": "q20-3",
+   "pasajes": [
+    1722
+   ],
+   "verificador": "respaldada",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "parcial",
+   "frase": "En adolescentes universitarios, la percepción de que su vida carece de un sentido real se asocia con una crisis existencial donde el destino o las circunstancias toman el control, exacerbando síntomas emocionales severos [3].",
+   "id": "q20-5",
+   "pasajes": [
+    1722
+   ],
+   "verificador": "parcial",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "no",
+   "frase": "Finalmente, se ha documentado que la falta de sentido de vida en estudiantes universitarios está asociada con el vacío existencial y puede influir en el bienestar psicológico y la felicidad general [1].",
+   "id": "q20-7",
+   "pasajes": [
+    70
+   ],
+   "verificador": "parcial",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Esta relación se registró con un coeficiente de correlación parcial (r) de 0.369 y un valor de significancia estadística inferior a 0.001 [5].",
+   "id": "q22-2",
+   "pasajes": [
+    1994
+   ],
+   "verificador": "parcial",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "no",
+   "frase": "Los resultados indican que este rasgo psicológico se asocia positivamente con el sentido de la vida, lo cual es consistente con las hipótesis teóricas sobre la organización y la estructura como recursos psicológicos [8].",
+   "id": "q22-4",
+   "pasajes": [
+    1960
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "parcial",
+   "frase": "Es importante destacar que estos hallazgos provienen de un diseño transversal en una muestra conveniencia, por lo que las asociaciones indirectas observadas deben interpretarse como correlaciones estadísticas sin implicar relaciones temporales o causales directas entre las variables [8].",
+   "id": "q22-5",
+   "pasajes": [
+    1960
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Esta disminución fue más pronunciada en países como Hong Kong, India, Kenia y Nigeria, mientras que en Polonia hubo un ligero aumento [2].",
+   "id": "q24-2",
+   "pasajes": [
+    2236
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Además, al comparar a los participantes retenidos con aquellos que abandonaron el estudio, se sugirió que quienes permanecieron tenían un florecimiento ligeramente más alto en la Ola 1, lo que indicaría que la disminución reportada podría ser incluso mayor de lo indicado [2].",
+   "id": "q24-4",
+   "pasajes": [
+    2236
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "documentaron que un deterioro en la salud dentro de un periodo de cuatro años se asocia con una disminución del propósito durante el mismo periodo, lo cual respalda la hipótesis I [2].",
+   "id": "q30-2",
+   "pasajes": [
+    515
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Sin embargo, también se observó que existe la posibilidad de que esta relación surja porque un descenso en el propósito causa un aumento casi inmediato en la probabilidad de desarrollar una condición médica seria [2].",
+   "id": "q30-4",
+   "pasajes": [
+    515
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Bajo un modelo simple donde el descenso del propósito aumenta la probabilidad de un evento negativo de salud durante los siguientes 3 años sin efecto posterior, se predice que el descenso del propósito en los años 1–4 estaría tan fuertemente relacionado con un evento negativo en los años 5–8 como un evento negativo en los años 1–4 [4].",
+   "id": "q30-5",
+   "pasajes": [
+    516
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "(2021) identificó los correlatos más importantes del PIL mediante un análisis de *machine learning* [2].",
+   "id": "q32-2",
+   "pasajes": [
+    339
+   ],
+   "verificador": "respaldada",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Martela y Steger (2016) distinguen tres dimensiones operativas del significado: coherencia, que se refiere a la inteligibilidad de la experiencia; propósito, orientado a metas que confieren dirección; y significatividad, que implica sentir que la vida importa [1].",
+   "id": "q34-1",
+   "pasajes": [
+    1184
+   ],
+   "verificador": "respaldada",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Estas dimensiones también se describen como componentes cognitivo-afectivos donde la coherencia es el componente cognitivo relacionado con la percepción de un mundo organizado y explicable, mientras que el propósito y la significatividad corresponden a las dimensiones motivacional y afectiva respectivamente [2].",
+   "id": "q34-2",
+   "pasajes": [
+    1776
+   ],
+   "verificador": "parcial",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Según los estudios longitudinales sobre el burnout, el sentido en la vida se compone de dos facetas que pueden operar independientemente: la **presencia** (tener significado) y la **búsqueda** (buscar significado). [2]",
+   "id": "q38-1",
+   "pasajes": [
+    1829
+   ],
+   "verificador": "parcial",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "Estas dos dimensiones se asocian con resultados diferentes en relación al agotamiento profesional. [2]",
+   "id": "q38-2",
+   "pasajes": [
+    1829
+   ],
+   "verificador": "débil",
+   "particion": "reservada"
+  },
+  {
+   "etiqueta_humana": "respaldada",
+   "frase": "indica que el propósito medido en la adultez media puede ser demasiado distal como predictor de demencia para detectarse, sugiriendo que estos procesos son más relevantes cuando los adultos transitan de la adultez media a la mayor edad [1].",
+   "id": "q40-2",
+   "pasajes": [
+    1281
+   ],
+   "verificador": "parcial",
+   "particion": "reservada"
+  }
+ ]
+}
